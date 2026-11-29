@@ -35380,5 +35380,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1795990578002,
+    "title": "Frank Viele, Stephen Peter Rodgers",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "venue": "Park Theater",
+    "venueUrl": "https://parktheaterhudson.com/events/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/rumcuWciwQhFjQRr8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795990574662-pic20520edt.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
