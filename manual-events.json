@@ -35394,5 +35394,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1795990822088,
+    "title": "Austin Bonk",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "venue": "RMV Cellars",
+    "venueUrl": "https://www.redmaplevineyard.com/rmvcellars",
+    "location": "West Park, NY",
+    "mapsUrl": "https://maps.app.goo.gl/YKDAq1q7vWCf2mNd9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795990822226-13466265-10153698293028601-2881869903633480670-n-jpg.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
