@@ -35520,5 +35520,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1795992709153,
+    "title": "Holiday Sing-Along",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "venue": "The Half Moon",
+    "venueUrl": "https://www.thehalfmoonhudson.com/events",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/2xtXkdDVa2REhf9VA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795992707236-unnamed-12.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
