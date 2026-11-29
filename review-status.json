@@ -148,10 +148,6 @@
     "status": "rejected",
     "hiddenAt": 1786963910184
   },
-  "Assembly Kingston||2026-11-28||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787003938592
-  },
   "Assembly Kingston||2026-12-05||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1787020676559
@@ -1609,10 +1605,6 @@
   "Towne Crier Café||2026-12-19||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1794310406749
-  },
-  "Tubby's||2026-11-28||1:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794310415764
   },
   "Tubby's||2026-12-20||": {
     "status": "rejected",
