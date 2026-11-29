@@ -2294,5 +2294,10 @@
     "status": "rejected",
     "hiddenAt": 1795989857700
   },
-  "Tubby's||2027-02-10||20:00": "approved"
+  "Tubby's||2027-02-10||20:00": "approved",
+  "Unicorn Bar||2026-12-12||9:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1795990015439
+  },
+  "Unicorn Bar||2026-12-12||21:00": "approved"
 }
