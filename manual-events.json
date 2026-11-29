@@ -35323,5 +35323,20 @@
     "_source": "scraped",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795608509189-unnamed-7.jpg",
     "_manual": true
+  },
+  {
+    "id": 324,
+    "date": "2026-12-18",
+    "title": "Todd Alsup's Piano Bar",
+    "venue": "Unicorn Bar",
+    "venueUrl": "https://unicornkingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
+    "time": "18:30",
+    "price": "See website",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795990092052-website.webp",
+    "_manual": true
   }
 ]
