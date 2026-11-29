@@ -9188,16 +9188,17 @@
   },
   {
     "id": 322,
-    "date": "2026-09-27",
-    "title": "Twin Spirits (classical)",
-    "venue": "Tempo Arts",
-    "venueUrl": "https://tempokingston.org/events/",
+    "date": "2026-12-18",
+    "title": "Spiral Editions Zine Fair! + Dreamhouse Release",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar/spiral-editions-zine-fair-dreamhouse-release",
     "location": "Kingston, NY",
-    "mapsUrl": "https://maps.google.com/?q=Tempo+Kingston+NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
     "time": "15:00",
-    "price": "$25-$50",
+    "price": "See website",
     "free": false,
     "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795989682927-tubbys-logo.svg",
     "_manual": true
   },
   {
