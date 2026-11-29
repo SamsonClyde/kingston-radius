@@ -2239,5 +2239,9 @@
   "Upstate Films' Orpheum Theatre||2026-12-07||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795608538706
+  },
+  "Keegan Ales||2026-12-13||2:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1795989251381
   }
 }
