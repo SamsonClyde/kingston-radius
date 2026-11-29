@@ -35366,5 +35366,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1795990440267,
+    "title": "Revival (CCR Cover Band)",
+    "date": "2027-05-07",
+    "time": "20:00",
+    "venue": "Paramount Theater",
+    "venueUrl": "https://paramounthudsonvalley.com/events/",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/K4BUTXiZQQFsneUD7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795990433694-27-05-07-1920x1080-revival.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
