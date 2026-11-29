@@ -2259,5 +2259,9 @@
   "Stissing Center||2026-12-04||7:30 PM": {
     "status": "rejected",
     "hiddenAt": 1795989438078
+  },
+  "Stissing Center||2026-12-13||": {
+    "status": "rejected",
+    "hiddenAt": 1795989442196
   }
 }
