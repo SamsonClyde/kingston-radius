@@ -35506,5 +35506,19 @@
     "price": "$20",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1795992621666,
+    "title": "Snark Juice",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "venue": "Night Swim",
+    "venueUrl": "https://www.instagram.com/nightswimkingston/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/sZe9CAVM8vJMB9UL6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1795992621609-unnamed-11.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
