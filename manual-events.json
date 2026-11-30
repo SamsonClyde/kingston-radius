@@ -35576,5 +35576,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796037631368,
+    "title": "Grinchmas - Live Music",
+    "date": "2026-12-13",
+    "time": "11:00",
+    "venue": "Robibero Winery",
+    "venueUrl": "https://www.robiberofamilyvineyards.com/events",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://www.robiberofamilyvineyards.com/events",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796037625829-0-1de36791-0dbd-4de1-b7cb-9ef4a8240abf-1795254310841-dm7xe-i.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
