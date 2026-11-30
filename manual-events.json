@@ -35828,5 +35828,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796040086224,
+    "title": "Bobby Edge, Turf n' Turf, Dan Pitt",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "venue": "Snapper McGee's",
+    "venueUrl": "https://www.instagram.com/snappermagees/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cjXnAPfsLHZ7XD8c9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796040084967-unnamed-1.jpg",
+    "price": "$15",
+    "free": false,
+    "_manual": true
   }
 ]
