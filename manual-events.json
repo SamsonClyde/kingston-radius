@@ -35814,5 +35814,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796040022529,
+    "title": "Dick Pinchers",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "venue": "Snapper McGee's",
+    "venueUrl": "https://www.instagram.com/snappermagees/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cjXnAPfsLHZ7XD8c9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796039987615-unnamed.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
