@@ -35744,5 +35744,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796038730470,
+    "title": "Mark Phillips & Friends",
+    "date": "2026-12-27",
+    "time": "17:00",
+    "venue": "Roe Jan Brewing Co",
+    "venueUrl": "https://roejanbrewing.com/",
+    "location": "Hillsdale, NY",
+    "mapsUrl": "https://maps.app.goo.gl/gFZHMJd4BnhB6pwZ6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796038722431-mark-phillips-ig-2.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
