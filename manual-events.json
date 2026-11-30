@@ -35590,5 +35590,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796037681297,
+    "title": "NYE Party - Live Music",
+    "date": "2026-12-31",
+    "time": "14:00",
+    "venue": "Robibero Winery",
+    "venueUrl": "https://www.robiberofamilyvineyards.com/events",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://www.robiberofamilyvineyards.com/events",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796037679054-0-img-2472-1795254315770-crob0zxh.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
