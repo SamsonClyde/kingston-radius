@@ -1126,10 +1126,6 @@
     "status": "rejected",
     "hiddenAt": 1792148473195
   },
-  "The Falcon||2026-11-29||See website": {
-    "status": "rejected",
-    "hiddenAt": 1792148641564
-  },
   "The Falcon||2026-11-29||19:30": "approved",
   "The Falcon||2026-12-04||See website": {
     "status": "rejected",
@@ -1430,10 +1426,6 @@
   "Towne Crier Café||2026-12-18||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1793706867056
-  },
-  "Ulster Performing Arts Center (UPAC)||2026-11-29||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793706878485
   },
   "Unicorn Bar||2026-11-21||9:00 pm": {
     "status": "rejected",
@@ -1953,10 +1945,6 @@
     "hiddenAt": 1795605556365
   },
   "Keegan Ales||2026-11-27||20:00": "approved",
-  "Keegan Ales||2026-11-29||11:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1795605688519
-  },
   "Keegan Ales||2026-12-01||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1795605691965
@@ -2118,14 +2106,6 @@
   "Towne Crier Café||2026-11-28||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795607434673
-  },
-  "Towne Crier Café||2026-11-29||11:30 am": {
-    "status": "rejected",
-    "hiddenAt": 1795607446134
-  },
-  "Towne Crier Café||2026-11-29||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795607453242
   },
   "Towne Crier Café||2026-12-03||6:30 pm": {
     "status": "rejected",
