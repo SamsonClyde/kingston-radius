@@ -35870,5 +35870,19 @@
     "price": "$10",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796040460724,
+    "title": "Inlimerence, Withoutherspoon, Hans Vollman",
+    "date": "2026-12-01",
+    "time": "21:00",
+    "venue": "Snug Harbor",
+    "venueUrl": "https://www.instagram.com/snugsnpz_38main/",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://maps.app.goo.gl/UxtL3uvDoYHidUS4A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796040458339-unnamed-4.jpg",
+    "price": "$5",
+    "free": false,
+    "_manual": true
   }
 ]
