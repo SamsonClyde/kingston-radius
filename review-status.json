@@ -2284,5 +2284,9 @@
   "Unicorn Bar||2026-12-19||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795990119785
+  },
+  "Glen Falls House||2026-12-31||": {
+    "status": "rejected",
+    "hiddenAt": 1796123648485
   }
 }
