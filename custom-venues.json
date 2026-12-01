@@ -1354,5 +1354,11 @@
     "location": "Kingston, NY",
     "mapsUrl": "https://www.instagram.com/portraitureplatform/",
     "drive": 5
+  },
+  "Deer Mountain Inn": {
+    "venueUrl": "https://www.instagram.com/deermountaininn/",
+    "location": "Tannersville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/tYodKGDjLkeUiNALA",
+    "drive": 37
   }
 }
