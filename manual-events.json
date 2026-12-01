@@ -35957,5 +35957,19 @@
     "price": "$50",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796125769816,
+    "title": "Natalie Forteza Christmas",
+    "date": "2026-12-21",
+    "time": "17:30",
+    "venue": "Deer Mountain Inn",
+    "venueUrl": "https://www.instagram.com/deermountaininn/",
+    "location": "Tannersville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/tYodKGDjLkeUiNALA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796125763801-1791974703780-6a62a3494d0a82e668fe9824-4-19-natalie-forteza-.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
