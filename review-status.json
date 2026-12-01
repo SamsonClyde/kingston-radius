@@ -888,10 +888,6 @@
   "Unicorn Bar||2026-11-20||19:30": "approved",
   "Tubby's||2026-11-12||20:00": "approved",
   "Tubby's||2026-11-19||20:00": "approved",
-  "Tubby's||2026-11-28||4:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790283397654
-  },
   "Tubby's||2026-11-28||20:00": "approved",
   "Tubby's||2026-12-02||7:00 pm": {
     "status": "rejected",
@@ -1045,10 +1041,6 @@
     "hiddenAt": 1791628171480
   },
   "Tempo Arts||2026-11-14||20:00": "approved",
-  "The Falcon||2026-11-25||See website": {
-    "status": "rejected",
-    "hiddenAt": 1791628453250
-  },
   "The Falcon||2026-11-25||19:30": "approved",
   "Tompkins Corners Cultural Center||2027-04-05||7:30 pm": {
     "status": "rejected",
@@ -1186,14 +1178,6 @@
     "status": "rejected",
     "hiddenAt": 1792499818729
   },
-  "Towne Crier Café||2026-11-27||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1792499976229
-  },
-  "Towne Crier Café||2026-11-28||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1792499981517
-  },
   "Daryl's House Club||2027-01-03||19:00": {
     "status": "rejected",
     "hiddenAt": 1792539548328
@@ -1212,10 +1196,6 @@
     "hiddenAt": 1792666966894
   },
   "Tubby's||2026-11-25||16:00": "approved",
-  "Tubby's||2026-11-26||": {
-    "status": "rejected",
-    "hiddenAt": 1792667243517
-  },
   "Tubby's||2026-12-31||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1792667352163
@@ -1239,10 +1219,6 @@
   "Towne Crier Café||2026-12-06||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1793011237473
-  },
-  "Bard College Conservatory||2026-11-25||": {
-    "status": "rejected",
-    "hiddenAt": 1793108381151
   },
   "The Falcon||2026-12-16||See website": {
     "status": "rejected",
