@@ -2293,5 +2293,10 @@
     "status": "rejected",
     "hiddenAt": 1796123787937
   },
-  "Keegan Ales||2026-12-17||18:00": "approved"
+  "Keegan Ales||2026-12-17||18:00": "approved",
+  "Keegan Ales||2026-12-18||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796123827215
+  },
+  "Keegan Ales||2026-12-18||20:00": "approved"
 }
