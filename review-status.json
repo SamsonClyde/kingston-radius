@@ -2298,5 +2298,10 @@
     "status": "rejected",
     "hiddenAt": 1796123827215
   },
-  "Keegan Ales||2026-12-18||20:00": "approved"
+  "Keegan Ales||2026-12-18||20:00": "approved",
+  "The Local Saugerties||2026-12-20||": {
+    "status": "rejected",
+    "hiddenAt": 1796124015827
+  },
+  "The Local Saugerties||2026-12-20||19:30": "approved"
 }
