@@ -2307,5 +2307,10 @@
   "Towne Crier Café||2026-12-11||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1796124046779
-  }
+  },
+  "Towne Crier Café||2026-12-12||6:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796124099809
+  },
+  "Towne Crier Café||2026-12-12||18:00": "approved"
 }
