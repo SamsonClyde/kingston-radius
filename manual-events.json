@@ -35885,5 +35885,19 @@
     "price": "$5",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796123940838,
+    "title": "Soul Purpose",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "venue": "Keegan Ales",
+    "venueUrl": "https://www.keeganales.com/events/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=20+Saint+James+Street+Kingston+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796123924219-sp-keeganales-1-1024x1024-1.jpg",
+    "price": "free",
+    "free": false,
+    "_manual": true
   }
 ]
