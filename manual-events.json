@@ -35999,5 +35999,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796126363198,
+    "title": "A Christmas Wish",
+    "date": "2026-12-20",
+    "time": "17:00",
+    "venue": "The Egg",
+    "venueUrl": "https://theegg.org/events/",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yqnSr2KY4AQYXPuM6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796126352736-christmas-wish-graphic-2-980x613.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
