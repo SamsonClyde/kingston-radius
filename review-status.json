@@ -2303,5 +2303,9 @@
     "status": "rejected",
     "hiddenAt": 1796124015827
   },
-  "The Local Saugerties||2026-12-20||19:30": "approved"
+  "The Local Saugerties||2026-12-20||19:30": "approved",
+  "Towne Crier Café||2026-12-11||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796124046779
+  }
 }
