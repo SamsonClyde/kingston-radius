@@ -35929,5 +35929,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796124962149,
+    "title": "Ablaye Cissoko & Cyrille Brotto",
+    "date": "2027-01-20",
+    "time": "19:30",
+    "venue": "Tempo Arts",
+    "venueUrl": "https://tempokingston.org/events/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=Tempo+Kingston+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796124915715-ablaye-viewcy-copy-1080x593.jpg",
+    "price": "$44",
+    "free": false,
+    "_manual": true
   }
 ]
