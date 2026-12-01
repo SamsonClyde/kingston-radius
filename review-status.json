@@ -2288,5 +2288,10 @@
   "Glen Falls House||2026-12-31||": {
     "status": "rejected",
     "hiddenAt": 1796123648485
-  }
+  },
+  "Keegan Ales||2026-12-17||6:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796123787937
+  },
+  "Keegan Ales||2026-12-17||18:00": "approved"
 }
