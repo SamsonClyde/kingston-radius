@@ -36252,5 +36252,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796213029743,
+    "title": "Santa Speedo Party with Nickopotamus",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "venue": "The Eleven",
+    "venueUrl": "https://www.eventbrite.com/o/lark-hall-albany-32943154085",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/aqdL8wtJdNAHwLoB7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796213024197-https-cdn-evbuc-com-images-1198918421-449002030048-1-origina.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
