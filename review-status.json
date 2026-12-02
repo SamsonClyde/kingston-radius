@@ -2284,5 +2284,10 @@
   "Castaways Bar & Grill||2026-12-04||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796210247047
-  }
+  },
+  "The Half Moon||2026-12-05||9:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796210329380
+  },
+  "The Half Moon||2026-12-05||20:00": "approved"
 }
