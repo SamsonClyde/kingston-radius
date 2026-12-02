@@ -2334,5 +2334,9 @@
     "status": "rejected",
     "hiddenAt": 1796210587421
   },
-  "Assembly Kingston||2027-02-14||20:00": "approved"
+  "Assembly Kingston||2027-02-14||20:00": "approved",
+  "Assembly Kingston||2027-02-14||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796210654123
+  }
 }
