@@ -36294,5 +36294,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796213220859,
+    "title": "A Very Jerry Christmas with John Hill",
+    "date": "2026-12-23",
+    "time": "18:00",
+    "venue": "The Eleven",
+    "venueUrl": "https://www.eventbrite.com/o/lark-hall-albany-32943154085",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/aqdL8wtJdNAHwLoB7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796213218705-https-cdn-evbuc-com-images-1198920923-449002030048-1-origina.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
