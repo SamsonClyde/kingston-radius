@@ -2325,5 +2325,9 @@
   "Time & Space Limited||2026-12-19||1:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796210495220
+  },
+  "Unicorn Bar||2026-12-10||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796210500028
   }
 }
