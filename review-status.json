@@ -2367,5 +2367,9 @@
   "The Half Moon||2026-12-04||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796210921680
+  },
+  "The Grand||2026-12-19||21:00": {
+    "status": "rejected",
+    "hiddenAt": 1796210952902
   }
 }
