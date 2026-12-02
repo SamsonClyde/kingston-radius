@@ -2346,5 +2346,9 @@
   "The Grand||2026-12-05||4:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796210746596
+  },
+  "The Grand||2026-12-18||": {
+    "status": "rejected",
+    "hiddenAt": 1796210809730
   }
 }
