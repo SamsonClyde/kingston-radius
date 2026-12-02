@@ -2329,5 +2329,10 @@
   "Unicorn Bar||2026-12-10||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1796210500117
-  }
+  },
+  "Assembly Kingston||2027-02-14||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796210587421
+  },
+  "Assembly Kingston||2027-02-14||20:00": "approved"
 }
