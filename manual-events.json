@@ -36014,5 +36014,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796211283794,
+    "title": "Kelly Moran featuring Figure Skater Liz Schmidt",
+    "date": "2027-01-10",
+    "time": "16:00",
+    "venue": "The Egg",
+    "venueUrl": "https://theegg.org/events/",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yqnSr2KY4AQYXPuM6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796211278734-r63-6163-max-11zon-980x551.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
