@@ -2280,5 +2280,9 @@
   "The Grand||2026-12-02||5:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796210242862
+  },
+  "Castaways Bar & Grill||2026-12-04||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796210247047
   }
 }
