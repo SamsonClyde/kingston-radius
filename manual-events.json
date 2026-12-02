@@ -36070,5 +36070,19 @@
     "price": "$9",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796211805667,
+    "title": "Bugs with Kaki King & GLITCH (For School Groups)",
+    "date": "2027-03-19",
+    "time": "13:00",
+    "venue": "The Egg",
+    "venueUrl": "https://theegg.org/events/",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yqnSr2KY4AQYXPuM6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796211800429-f892ea12-46ea-424d-883e-4ac4be44c2df.jpg",
+    "price": "$9",
+    "free": false,
+    "_manual": true
   }
 ]
