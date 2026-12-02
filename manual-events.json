@@ -36112,5 +36112,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796212096057,
+    "title": "José James Sings Sinatra",
+    "date": "2027-04-08",
+    "time": "20:00",
+    "venue": "The Egg",
+    "venueUrl": "https://theegg.org/events/",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yqnSr2KY4AQYXPuM6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796212091719-adobe-express-file-2-11zon-980x697.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
