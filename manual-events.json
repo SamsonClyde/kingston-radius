@@ -36042,5 +36042,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796211529524,
+    "title": "Blackberry Smoke",
+    "date": "2027-03-16",
+    "time": "19:00",
+    "venue": "The Egg",
+    "venueUrl": "https://theegg.org/events/",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yqnSr2KY4AQYXPuM6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796211526768-sapp0191-11zon-scaled-e1794847237223-980x551.jpg",
+    "price": "$56+",
+    "free": false,
+    "_manual": true
   }
 ]
