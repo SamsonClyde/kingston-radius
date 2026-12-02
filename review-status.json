@@ -2371,5 +2371,9 @@
   "The Grand||2026-12-19||21:00": {
     "status": "rejected",
     "hiddenAt": 1796210952902
+  },
+  "Lark Hall||2026-12-05||18:00": {
+    "status": "rejected",
+    "hiddenAt": 1796212460118
   }
 }
