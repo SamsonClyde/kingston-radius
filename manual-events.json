@@ -36505,5 +36505,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796298962674,
+    "title": "High Frequency Sound Experience",
+    "date": "2026-12-12",
+    "time": "14:00",
+    "venue": "The Ellis",
+    "venueUrl": "https://www.theellisnewburgh.com/",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/r8BMC6j6N8u7Y8Y97",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796298960028-https-3a-2f-2fcdn-3.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
