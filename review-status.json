@@ -2351,5 +2351,9 @@
   "Tinker Street Tavern||2026-12-13||20:00": {
     "status": "rejected",
     "hiddenAt": 1796296661357
+  },
+  "Tinker Street Tavern||2026-12-20||20:00": {
+    "status": "rejected",
+    "hiddenAt": 1796296667822
   }
 }
