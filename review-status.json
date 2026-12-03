@@ -2347,5 +2347,9 @@
   "Lark Hall||2026-12-05||18:00": {
     "status": "rejected",
     "hiddenAt": 1796212460118
+  },
+  "Tinker Street Tavern||2026-12-13||20:00": {
+    "status": "rejected",
+    "hiddenAt": 1796296661357
   }
 }
