@@ -36378,5 +36378,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796297838027,
+    "title": "The Little Carly's",
+    "date": "2026-12-05",
+    "time": "20:30",
+    "venue": "Tinker Street Tavern",
+    "venueUrl": "https://www.instagram.com/tinkerstreettavern/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.app.goo.gl/3CHPZ32vyEMKDYXLA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796297833061-unnamed-10.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
