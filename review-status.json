@@ -2355,5 +2355,9 @@
   "Tinker Street Tavern||2026-12-20||20:00": {
     "status": "rejected",
     "hiddenAt": 1796296667822
+  },
+  "Arts Society of Kingston (ASK)||2026-12-06||7:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796297399591
   }
 }
