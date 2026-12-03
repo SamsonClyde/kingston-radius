@@ -2376,5 +2376,9 @@
     "status": "rejected",
     "hiddenAt": 1796298747261
   },
-  "Assembly Kingston||2027-02-27||20:00": "approved"
+  "Assembly Kingston||2027-02-27||20:00": "approved",
+  "Bard College Conservatory||2026-12-10||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796298748056
+  }
 }
