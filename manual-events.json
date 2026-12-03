@@ -36561,5 +36561,19 @@
     "price": "sold out",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796299250519,
+    "title": "Idiota, Buoy Decibel System, Orangutwins",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "venue": "Happy Valley Arcade",
+    "venueUrl": "https://happyvalleybeacon.com/events",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LAGZJ318ZdvL9AvC6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796299248752-unnamed-13.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
