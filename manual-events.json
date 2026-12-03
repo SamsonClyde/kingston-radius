@@ -36476,5 +36476,20 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 300,
+    "date": "2026-12-12",
+    "title": "DIY Kingston Presents: Syncope, Hide and Shine, Photon Beam",
+    "venue": "Keegan Ales",
+    "venueUrl": "https://www.keeganales.com/event/diy-kingston-presents-syncope-hide-and-shine-photon-beam/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=20+Saint+James+Street+Kingston+NY",
+    "time": "19:00",
+    "price": "free",
+    "free": true,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796298800251-unnamed-819x1024.jpg",
+    "_manual": true
   }
 ]
