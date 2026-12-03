@@ -36322,5 +36322,19 @@
     "price": "$15",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796297517116,
+    "title": "Alejandra Maciel, Aaron J. Morales, Alessandra Gonzalez",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "venue": "Tilda's Kitchen",
+    "venueUrl": "https://www.instagram.com/tildas_kitchen_and_market/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/NDYDWUJJ8GLabmDZ7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796297513792-unnamed-6.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
