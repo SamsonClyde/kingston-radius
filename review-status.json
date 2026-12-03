@@ -2371,5 +2371,10 @@
   "Assembly Kingston||2027-02-27||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796298473958
-  }
+  },
+  "Assembly Kingston||2027-02-27||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796298743287
+  },
+  "Assembly Kingston||2027-02-27||20:00": "approved"
 }
