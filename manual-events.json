@@ -36491,5 +36491,19 @@
     "_source": "scraped",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796298800251-unnamed-819x1024.jpg",
     "_manual": true
+  },
+  {
+    "id": 1796298905501,
+    "title": "Toys For Tots",
+    "date": "2026-12-05",
+    "time": "19:00",
+    "venue": "The Ellis",
+    "venueUrl": "https://www.theellisnewburgh.com/",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/r8BMC6j6N8u7Y8Y97",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796298903596-https-3a-2f-2fcdn-2.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
