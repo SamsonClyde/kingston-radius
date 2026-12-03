@@ -36350,5 +36350,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796297675602,
+    "title": "Freakout Spot DJ Set & Night Market",
+    "date": "2026-12-04",
+    "time": "21:00",
+    "venue": "The Hereafter",
+    "venueUrl": "https://www.instagram.com/thehereafterhudson/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/iEmJv63r2H8CjjKb8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796297673488-unnamed-8.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
