@@ -36336,5 +36336,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796297611282,
+    "title": "Former Birds, Pizza Party, Stickerboy and Friends",
+    "date": "2026-12-18",
+    "time": "19:30",
+    "venue": "Night Swim",
+    "venueUrl": "https://www.instagram.com/nightswimkingston/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/sZe9CAVM8vJMB9UL6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796297605398-unnamed-7.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
