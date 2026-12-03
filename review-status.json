@@ -2380,5 +2380,9 @@
   "Bard College Conservatory||2026-12-10||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796298748056
+  },
+  "Keegan Ales||2026-12-08||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796298750127
   }
 }
