@@ -36575,5 +36575,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796388641427,
+    "title": "KJ Denhert & The NY Unit",
+    "date": "2026-12-06",
+    "time": "19:00",
+    "venue": "The Falcon",
+    "venueUrl": "https://www.liveatthefalcon.com/",
+    "location": "Marlboro, NY",
+    "mapsUrl": "https://maps.google.com/?q=1348+Route+9W+Marlboro+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796388637199-682face7a75e93e903dcc269-kj-denhert-sq.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
