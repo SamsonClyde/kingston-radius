@@ -36897,5 +36897,19 @@
     "price": "$30+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391188910,
+    "title": "Jazz Upstate: Aaron Parks Little Big",
+    "date": "2027-03-18",
+    "time": "19:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391184079-df4f723c-0123-4869-bec7-58bac980a948.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
