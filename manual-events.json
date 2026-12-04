@@ -36757,5 +36757,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796390406904,
+    "title": "Elizabeth Clark, Kenny Wessel, Michael Bisio, Joakim Lartey",
+    "date": "2026-12-06",
+    "time": "16:00",
+    "venue": "The Lace Mill",
+    "venueUrl": "https://thelacemillarts.com/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/8k3T7UXQT5Lzeqke9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796390404839-64467b01080a2b72c7ff7ad5ff27ab70.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
