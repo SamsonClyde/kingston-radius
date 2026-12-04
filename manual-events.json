@@ -37065,5 +37065,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796392430066,
+    "title": "Victorian Stroll Concerts",
+    "date": "2026-12-06",
+    "time": "11:00",
+    "venue": "The Troy Savings Bank Music Hall",
+    "venueUrl": "https://www.troymusichall.org/events/",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/d1sEZHn665erYpuc8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796392427512-image-26111610102685.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
