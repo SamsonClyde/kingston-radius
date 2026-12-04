@@ -36673,5 +36673,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796389802271,
+    "title": "Bob Meyer Trio",
+    "date": "2027-01-13",
+    "time": "21:30",
+    "venue": "The Grand",
+    "venueUrl": "https://thegrandcroton.com/happening",
+    "location": "Croton-On-Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/siSD9xiXMswFGDfp8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796389795655-1796210880514-1794397722541-logo-oct6-white.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
