@@ -36995,5 +36995,19 @@
     "price": "$33+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391697995,
+    "title": "Korean Bluegrass: Country Gongbang",
+    "date": "2027-04-25",
+    "time": "19:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391693498-0fb1c0aa-2920-44af-a857-35bd232311ad.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
