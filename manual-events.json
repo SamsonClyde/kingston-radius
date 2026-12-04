@@ -37037,5 +37037,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796392202155,
+    "title": "Santallica",
+    "date": "2026-12-20",
+    "time": "18:00",
+    "venue": "The Silk Factory",
+    "venueUrl": "https://www.silkfcty.com/event-list",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/H5x6iXtWrSQHFo5q6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796392189189-3981da-14fa4ad33c434f9dbdd8ef22a0a5af73-mv2.avif",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
