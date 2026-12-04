@@ -37079,5 +37079,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796392570731,
+    "title": "Jane Monheit",
+    "date": "2027-02-17",
+    "time": "19:30",
+    "venue": "The Troy Savings Bank Music Hall",
+    "venueUrl": "https://www.troymusichall.org/events/",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/d1sEZHn665erYpuc8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796392568511-image-26112510470700.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
