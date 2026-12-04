@@ -36827,5 +36827,19 @@
     "price": "$33+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796390898641,
+    "title": "Martha Spencer & Wonderland Country Band",
+    "date": "2027-02-18",
+    "time": "19:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796390896490-75614634-c4cf-47f8-b067-bbbdf5a8b494.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
