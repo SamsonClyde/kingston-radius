@@ -37093,5 +37093,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796392650839,
+    "title": "The Secret Sisters",
+    "date": "2027-03-04",
+    "time": "19:30",
+    "venue": "The Troy Savings Bank Music Hall",
+    "venueUrl": "https://www.troymusichall.org/events/",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/d1sEZHn665erYpuc8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796392643986-image-261116083119191.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
