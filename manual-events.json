@@ -36603,5 +36603,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796388789916,
+    "title": "The Analog Jazz Orchestra’s “Christmas Swing-A-Long”",
+    "date": "2026-12-20",
+    "time": "19:30",
+    "venue": "The Falcon",
+    "venueUrl": "https://www.liveatthefalcon.com/",
+    "location": "Marlboro, NY",
+    "mapsUrl": "https://maps.google.com/?q=1348+Route+9W+Marlboro+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796388787981-653c22d85a9f76df36440443-ajosanta.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
