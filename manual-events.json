@@ -36813,5 +36813,19 @@
     "price": "$55+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796390846306,
+    "title": "Mardi Gras Celebration: Charlie & the Tropicales",
+    "date": "2027-02-13",
+    "time": "20:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796390838332-836feded-8b34-4497-998e-624a3a0c7933.jpg",
+    "price": "$33+",
+    "free": false,
+    "_manual": true
   }
 ]
