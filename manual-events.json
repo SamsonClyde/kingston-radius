@@ -37051,5 +37051,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796392317320,
+    "title": "Lopato, Pleninger, Helias, Altschul",
+    "date": "2027-01-02",
+    "time": "19:00",
+    "venue": "The Tavern",
+    "venueUrl": "https://tavernstoneridge.org/events.html",
+    "location": "Stone Ridge, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cnCcaEUgbrMj1ai26",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796392307450-tavern-banner.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
