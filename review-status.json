@@ -1338,7 +1338,10 @@
     "status": "rejected",
     "hiddenAt": 1793706726543
   },
-  "The Falcon||2027-01-29||19:30": "approved",
+  "The Falcon||2027-01-29||19:30": {
+    "status": "rejected",
+    "hiddenAt": 1796388894311
+  },
   "The Local Saugerties||2026-11-11||7:30 PM": {
     "status": "rejected",
     "hiddenAt": 1793706744289
