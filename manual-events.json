@@ -36645,5 +36645,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796389686448,
+    "title": "Yvonnick Prene",
+    "date": "2026-12-23",
+    "time": "21:30",
+    "venue": "The Grand",
+    "venueUrl": "https://thegrandcroton.com/happening",
+    "location": "Croton-On-Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/siSD9xiXMswFGDfp8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796389678761-1796210880514-1794397722541-logo-oct6-white.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
