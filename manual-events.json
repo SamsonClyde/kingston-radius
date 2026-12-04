@@ -36785,5 +36785,19 @@
     "price": "$30+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796390728614,
+    "title": "The Soul of Persian Music: Kayhan Kalhor",
+    "date": "2027-02-04",
+    "time": "19:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796390724480-b16cb90d-4a97-4566-a959-1bd4bcf40f53.jpg",
+    "price": "$55+",
+    "free": false,
+    "_manual": true
   }
 ]
