@@ -2383,5 +2383,9 @@
   "Towne Crier Café||2026-12-10||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1796388056531
+  },
+  "Unicorn Bar||2026-12-12||7:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796388064763
   }
 }
