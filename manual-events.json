@@ -36967,5 +36967,19 @@
     "price": "$30+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391621176,
+    "title": "Jazz Upstate: Allison Miller's Boom Tic Boom",
+    "date": "2027-04-17",
+    "time": "20:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391610649-2a01969f-0933-4157-8b9d-37e7bf620c2e.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
