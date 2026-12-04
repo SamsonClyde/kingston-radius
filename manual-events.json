@@ -37205,5 +37205,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796425469979,
+    "title": "Mona Freaka, Blair Baldwin, DJ Scott Harris, DJ Stregsis",
+    "date": "2026-12-06",
+    "time": "17:00",
+    "venue": "Tinker Street Tavern",
+    "venueUrl": "https://www.instagram.com/tinkerstreettavern/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.app.goo.gl/3CHPZ32vyEMKDYXLA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796425467023-screen-shot-2026-12-04-at-6-02-46-pm.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
