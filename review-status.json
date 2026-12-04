@@ -525,10 +525,6 @@
   "Old Dutch Church||2026-10-25||16:00": "approved",
   "Tompkins Corners Cultural Center||2026-09-12||19:30": "approved",
   "Tompkins Corners Cultural Center||2026-09-27||14:00": "approved",
-  "Tompkins Corners Cultural Center||2026-12-03||3:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787576088266
-  },
   "Tompkins Corners Cultural Center||2026-12-13||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1787576090422
@@ -734,10 +730,6 @@
   "The Falcon||2026-11-07||19:30": "approved",
   "The Falcon||2026-11-21||19:30": "approved",
   "The Falcon||2026-11-22||19:30": "approved",
-  "The Falcon||2026-12-03||See website": {
-    "status": "rejected",
-    "hiddenAt": 1789389440766
-  },
   "The Falcon||2026-12-03||19:30": "approved",
   "The Falcon||2026-12-11||See website": {
     "status": "rejected",
@@ -769,10 +761,6 @@
   "Create x Wave Farm x Soundshare||2026-09-29||18:00": {
     "status": "rejected",
     "hiddenAt": 1789413343710
-  },
-  "The Egg||2026-12-03||19:30": {
-    "status": "rejected",
-    "hiddenAt": 1789478305017
   },
   "The Egg||2026-12-18||20:00": {
     "status": "rejected",
@@ -882,10 +870,6 @@
   "Tubby's||2026-11-19||20:00": "approved",
   "Tubby's||2026-11-28||20:00": "approved",
   "Tubby's||2026-12-02||20:00": "approved",
-  "Tubby's||2026-12-03||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790283785225
-  },
   "Tubby's||2026-12-03||20:00": "approved",
   "Tubby's||2026-12-04||7:00 pm": {
     "status": "rejected",
@@ -1249,10 +1233,6 @@
     "status": "rejected",
     "hiddenAt": 1793184952960
   },
-  "Bardavon||2026-12-03||7:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1793269351991
-  },
   "Bardavon||2026-12-03||19:30": "approved",
   "Bardavon||2026-12-12||2:00 PM, 7:30 PM": {
     "status": "rejected",
@@ -1275,10 +1255,6 @@
     "hiddenAt": 1793704914409
   },
   "Assembly Kingston||2027-01-16||20:00": "approved",
-  "Bard College Conservatory||2026-12-03||": {
-    "status": "rejected",
-    "hiddenAt": 1793704931760
-  },
   "Bard College Conservatory||2026-12-04||10:00 am": {
     "status": "rejected",
     "hiddenAt": 1793704938191
@@ -1403,10 +1379,6 @@
     "status": "rejected",
     "hiddenAt": 1793837510937
   },
-  "Bardavon||2026-12-03||": {
-    "status": "rejected",
-    "hiddenAt": 1794052692694
-  },
   "Colony Woodstock||2026-11-11||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1794309237650
@@ -1505,10 +1477,6 @@
   "The Local Saugerties||2026-11-14||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1794310368135
-  },
-  "The Local Saugerties||2026-12-03||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1794310373404
   },
   "The Local Saugerties||2026-12-05||": {
     "status": "rejected",
@@ -1701,10 +1669,6 @@
     "status": "rejected",
     "hiddenAt": 1794657496708
   },
-  "Unicorn Bar||2026-12-03||7:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794657505168
-  },
   "Unicorn Bar||2026-12-04||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1794657507476
@@ -1793,10 +1757,6 @@
     "status": "rejected",
     "hiddenAt": 1795001770051
   },
-  "The Grand||2026-12-03||": {
-    "status": "rejected",
-    "hiddenAt": 1795001797524
-  },
   "The Grand||2026-12-12||": {
     "status": "rejected",
     "hiddenAt": 1795001801317
@@ -1837,10 +1797,6 @@
   "Tompkins Corners Cultural Center||2027-05-18||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795087885916
-  },
-  "Bard College Conservatory||2026-12-03||8:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795177191724
   },
   "Assembly Kingston||2026-12-31||10:00 pm": {
     "status": "rejected",
@@ -1893,10 +1849,6 @@
     "hiddenAt": 1795605556365
   },
   "Keegan Ales||2026-11-27||20:00": "approved",
-  "Keegan Ales||2026-12-03||7:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795605694456
-  },
   "Keegan Ales||2026-12-04||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795605732826
@@ -2050,10 +2002,6 @@
   "Towne Crier Café||2026-11-28||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795607434673
-  },
-  "Towne Crier Café||2026-12-03||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795607456145
   },
   "Towne Crier Café||2026-12-04||6:00 pm": {
     "status": "rejected",
