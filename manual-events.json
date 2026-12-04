@@ -36939,5 +36939,19 @@
     "price": "$30+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391320485,
+    "title": "Sinkane: Pop, Punk, Funk and Sudan",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391316537-96d829df-297f-4e0f-adfa-8a5396f4676c.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
