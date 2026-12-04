@@ -37177,5 +37177,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796425110212,
+    "title": "United Music Science",
+    "date": "2026-12-11",
+    "time": "19:30",
+    "venue": "Tilda's Kitchen",
+    "venueUrl": "https://www.instagram.com/tildas_kitchen_and_market/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/NDYDWUJJ8GLabmDZ7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796425104387-screen-shot-2026-12-04-at-5-56-58-pm.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
