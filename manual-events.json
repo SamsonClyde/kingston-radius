@@ -37009,5 +37009,19 @@
     "price": "$30+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391746347,
+    "title": "Layla",
+    "date": "2027-05-08",
+    "time": "20:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391742849-38447fc5-3f12-47ad-a487-034d232191c1.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
