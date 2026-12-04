@@ -37471,5 +37471,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796426646960,
+    "title": "Brunch with EAST COAST JAZZ – Salon Stage",
+    "date": "2027-03-07",
+    "time": "11:30",
+    "venue": "Towne Crier Café",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796426644179-east-coast-jazz1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
