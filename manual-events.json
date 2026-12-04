@@ -36869,5 +36869,19 @@
     "price": "$35+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391069597,
+    "title": "Jazz Upstate: Jenny Scheinman's One Hundred Years Today",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391063658-0580b8bd-5bac-4efa-81c7-65c2965652de.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
