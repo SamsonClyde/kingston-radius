@@ -37499,5 +37499,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796426721786,
+    "title": "Ballads of Tom Waits with Eddie Skuller – Salon Stage",
+    "date": "2027-04-18",
+    "time": "18:30",
+    "venue": "Towne Crier Café",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796426718455-eddie-skuller-tom-waits-web.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
