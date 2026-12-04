@@ -36925,5 +36925,19 @@
     "price": "$30+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796391273293,
+    "title": "Nik Bärtsch & Ronin",
+    "date": "2027-04-07",
+    "time": "19:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796391270974-fab5ca86-1d30-44ae-96a2-3fb1853e502b.jpg",
+    "price": "$30+",
+    "free": false,
+    "_manual": true
   }
 ]
