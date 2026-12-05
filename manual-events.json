@@ -37695,5 +37695,19 @@
     "price": "$10",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796472643817,
+    "title": "Jen Zimberg",
+    "date": "2026-12-05",
+    "time": "19:00",
+    "venue": "Lightforms Art Center",
+    "venueUrl": "https://www.instagram.com/lightformsartcenter/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/RsNfgSFzbLsyp7Fn7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796472542789-unnamed-7.jpg",
+    "price": "$15+",
+    "free": false,
+    "_manual": true
   }
 ]
