@@ -37569,5 +37569,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796470274126,
+    "title": "Nightwave with DJ Tryst",
+    "date": "2026-12-18",
+    "time": "21:00",
+    "venue": "Unicorn Bar",
+    "venueUrl": "https://unicornkingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796470263416-nightwave20banner203.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
