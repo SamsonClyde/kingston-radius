@@ -1366,5 +1366,11 @@
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.app.goo.gl/JYUpjtwy3mVqnT1BA",
     "drive": 5
+  },
+  "Lightforms Art Center": {
+    "venueUrl": "https://www.instagram.com/lightformsartcenter/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/RsNfgSFzbLsyp7Fn7",
+    "drive": 37
   }
 }
