@@ -37513,5 +37513,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796469295565,
+    "title": "Caithlin De Marrais, Holotypes, Datachoir",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796469286028-63432646-8b4e-421e-9d14-1957f9fdbd8c.avif",
+    "price": "$19",
+    "free": false,
+    "_manual": true
   }
 ]
