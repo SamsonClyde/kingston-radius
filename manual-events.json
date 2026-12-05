@@ -37667,5 +37667,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796470643364,
+    "title": "Sundae Suki, MLE, Mister Cleo",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "venue": "Glen Falls House",
+    "venueUrl": "https://glenfallshouse.com/event-calendar",
+    "location": "Round Top, NY",
+    "mapsUrl": "https://maps.app.goo.gl/e5cQbFy9xvXC6EaKA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796470642751-unnamed-5.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
