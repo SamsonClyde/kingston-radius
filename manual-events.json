@@ -37597,5 +37597,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796470384393,
+    "title": "Mirrorball NYE - DJ Jams Bond, Unicorn Brass Band, Marvin the Professor",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "venue": "Unicorn Bar",
+    "venueUrl": "https://unicornkingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796470379009-mirrorball20nye20-201231204.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
