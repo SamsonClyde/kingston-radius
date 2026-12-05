@@ -871,10 +871,6 @@
   "Tubby's||2026-11-28||20:00": "approved",
   "Tubby's||2026-12-02||20:00": "approved",
   "Tubby's||2026-12-03||20:00": "approved",
-  "Tubby's||2026-12-04||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790283814197
-  },
   "Tubby's||2026-12-04||20:00": "approved",
   "Tubby's||2026-12-05||6:00 pm": {
     "status": "rejected",
@@ -1003,10 +999,6 @@
     "status": "rejected",
     "hiddenAt": 1791369167910
   },
-  "Assembly Kingston||2026-12-04||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1791628114329
-  },
   "Assembly Kingston||2026-12-04||20:00": "approved",
   "Christ the King Episcopal Church||2027-03-07||": {
     "status": "rejected",
@@ -1066,10 +1058,6 @@
   "Keegan Ales||2026-10-23||19:00": "approved",
   "Keegan Ales||2026-10-24||19:00": "approved",
   "Keegan Ales||2026-10-25||14:00": "approved",
-  "Love, Velma||2026-12-04||11:55 pm": {
-    "status": "rejected",
-    "hiddenAt": 1792148419625
-  },
   "Love, Velma||2027-02-13||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1792148426277
@@ -2287,10 +2275,6 @@
     "hiddenAt": 1796210911946
   },
   "The Grand||2027-02-11||20:00": "approved",
-  "The Half Moon||2026-12-04||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796210921680
-  },
   "The Grand||2026-12-19||21:00": {
     "status": "rejected",
     "hiddenAt": 1796210952902
