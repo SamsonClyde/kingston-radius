@@ -109,6 +109,18 @@
   },
   {
     "id": 10,
+    "date": "2026-01-01",
+    "title": "Artist Residencies",
+    "venue": "WildHeart Center",
+    "venueUrl": "https://www.wildheartcenter.art/event/artist-residency-2/",
+    "location": "Windsor, NY",
+    "mapsUrl": "https://maps.app.goo.gl/qXUfx51mMunywtwM9",
+    "time": "12:00 am",
+    "price": "See website",
+    "free": false
+  },
+  {
+    "id": 11,
     "date": "2026-01-24",
     "title": "Saturday, January 24, 2026Stevenson Athletic Center - Aquatics Center, 1 pmDvo?\u00e1k and the Music of Ukraine",
     "venue": "Bard College Conservatory",
@@ -120,7 +132,7 @@
     "free": true
   },
   {
-    "id": 11,
+    "id": 12,
     "date": "2026-01-25",
     "title": "Sunday, January 25, 2026FreeUse (Kappa Garage), 12\u20131 pmCANCELLED: Guest Artist Recital: Laurie Smukler, violin\u00a0and Qing Jiang, piano",
     "venue": "Bard College Conservatory",
@@ -132,7 +144,7 @@
     "free": true
   },
   {
-    "id": 12,
+    "id": 13,
     "date": "2026-01-30",
     "title": "Friday, January 30, 2026Charles P. Stevenson Jr. Library, Room 402, 3:30\u20135 pmStudent Recital: Katherine Chernyak, viola",
     "venue": "Bard College Conservatory",
@@ -144,7 +156,7 @@
     "free": true
   },
   {
-    "id": 13,
+    "id": 14,
     "date": "2026-02-13",
     "title": "Lover's Lounge (Membership Required)",
     "venue": "Love, Velma",
@@ -156,7 +168,7 @@
     "free": false
   },
   {
-    "id": 14,
+    "id": 15,
     "date": "2026-02-14",
     "title": "Molly Tigre (Membership Required)",
     "venue": "Love, Velma",
@@ -168,7 +180,7 @@
     "free": false
   },
   {
-    "id": 15,
+    "id": 16,
     "date": "2026-03-07",
     "title": "Sophia Kickhofel Quartet (Membership Required)",
     "venue": "Love, Velma",
@@ -180,7 +192,7 @@
     "free": false
   },
   {
-    "id": 16,
+    "id": 17,
     "date": "2026-03-08",
     "title": "An Evening with Chris Smither",
     "venue": "Levon Helm Studios",
@@ -192,7 +204,7 @@
     "free": false
   },
   {
-    "id": 17,
+    "id": 18,
     "date": "2026-03-21",
     "title": "Fred Thomas of the JBs (Membership Required)",
     "venue": "Love, Velma",
@@ -204,7 +216,7 @@
     "free": false
   },
   {
-    "id": 18,
+    "id": 19,
     "date": "2026-03-27",
     "title": "Lover's Lounge featuring DJ LEAH BETH (Membership Required)",
     "venue": "Love, Velma",
@@ -216,7 +228,7 @@
     "free": false
   },
   {
-    "id": 19,
+    "id": 20,
     "date": "2026-04-03",
     "title": "James Brandon Lewis (Membership Required)",
     "venue": "Love, Velma",
@@ -228,7 +240,7 @@
     "free": false
   },
   {
-    "id": 20,
+    "id": 21,
     "date": "2026-04-10",
     "title": "An Evening With Maya Hawke / The Maitreya Corso Tour",
     "venue": "Levon Helm Studios",
@@ -240,7 +252,7 @@
     "free": false
   },
   {
-    "id": 21,
+    "id": 22,
     "date": "2026-04-11",
     "title": "Fantastic Cat",
     "venue": "Levon Helm Studios",
@@ -252,7 +264,7 @@
     "free": false
   },
   {
-    "id": 22,
+    "id": 23,
     "date": "2026-04-17",
     "title": "Soul Asylum Acoustic",
     "venue": "Levon Helm Studios",
@@ -264,7 +276,7 @@
     "free": false
   },
   {
-    "id": 23,
+    "id": 24,
     "date": "2026-04-24",
     "title": "Lover's Lounge f/JOSH DRUCKMAN (Membership Required)",
     "venue": "Love, Velma",
@@ -276,7 +288,7 @@
     "free": false
   },
   {
-    "id": 24,
+    "id": 25,
     "date": "2026-05-02",
     "title": "Dave Alvin & Jimmie Dale Gilmore \u2013 Almost Acoustic Duo",
     "venue": "Levon Helm Studios",
@@ -288,7 +300,7 @@
     "free": false
   },
   {
-    "id": 25,
+    "id": 26,
     "date": "2026-05-03",
     "title": "John Doe & David Lowery",
     "venue": "Levon Helm Studios",
@@ -300,7 +312,7 @@
     "free": false
   },
   {
-    "id": 26,
+    "id": 27,
     "date": "2026-05-08",
     "title": "Kevin Morby",
     "venue": "Levon Helm Studios",
@@ -312,7 +324,7 @@
     "free": false
   },
   {
-    "id": 27,
+    "id": 28,
     "date": "2026-05-09",
     "title": "spring Thaw saturday",
     "venue": "Glen Falls House",
@@ -324,7 +336,7 @@
     "free": false
   },
   {
-    "id": 28,
+    "id": 29,
     "date": "2026-05-10",
     "title": "Railroad Earth",
     "venue": "Levon Helm Studios",
@@ -336,7 +348,7 @@
     "free": false
   },
   {
-    "id": 29,
+    "id": 30,
     "date": "2026-05-22",
     "title": "swim club w/ Good Bar at Glen Falls House",
     "venue": "Glen Falls House",
@@ -348,7 +360,7 @@
     "free": false
   },
   {
-    "id": 30,
+    "id": 31,
     "date": "2026-05-22",
     "title": "Lover's Lounge f/DJ Harlan (Membership Required)",
     "venue": "Love, Velma",
@@ -360,7 +372,7 @@
     "free": false
   },
   {
-    "id": 31,
+    "id": 32,
     "date": "2026-05-23",
     "title": "The Helm Family Midnight Ramble - Levon Helm's Birthday Weekend (Night 1) ft. Chaney Sims & Jackson Speller",
     "venue": "Levon Helm Studios",
@@ -372,7 +384,7 @@
     "free": false
   },
   {
-    "id": 32,
+    "id": 33,
     "date": "2026-05-24",
     "title": "The Helm Family Midnight Ramble - Levon Helm's Birthday Weekend (Night 2) ft. Jon Gries with Mal Not Bad",
     "venue": "Levon Helm Studios",
@@ -384,7 +396,7 @@
     "free": false
   },
   {
-    "id": 33,
+    "id": 34,
     "date": "2026-05-24",
     "title": "Jim E Brown w Andy Burns",
     "venue": "The Half Moon",
@@ -396,7 +408,7 @@
     "free": false
   },
   {
-    "id": 34,
+    "id": 35,
     "date": "2026-05-29",
     "title": "NRBQ (Night 1)",
     "venue": "Levon Helm Studios",
@@ -408,7 +420,7 @@
     "free": false
   },
   {
-    "id": 35,
+    "id": 36,
     "date": "2026-05-29",
     "title": "SWIM CLUB w/ Good Bar at Glen Falls House",
     "venue": "Glen Falls House",
@@ -420,7 +432,7 @@
     "free": false
   },
   {
-    "id": 36,
+    "id": 37,
     "date": "2026-05-29",
     "title": "Kolumbo (Membership Required)",
     "venue": "Love, Velma",
@@ -432,7 +444,7 @@
     "free": false
   },
   {
-    "id": 37,
+    "id": 38,
     "date": "2026-05-30",
     "title": "NRBQ (Night 2)",
     "venue": "Levon Helm Studios",
@@ -444,7 +456,7 @@
     "free": false
   },
   {
-    "id": 38,
+    "id": 39,
     "date": "2026-06-03",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -456,7 +468,7 @@
     "free": false
   },
   {
-    "id": 39,
+    "id": 40,
     "date": "2026-06-05",
     "title": "Neon Moons /Wilson Springs Hotel",
     "venue": "The Half Moon",
@@ -468,7 +480,7 @@
     "free": false
   },
   {
-    "id": 40,
+    "id": 41,
     "date": "2026-06-06",
     "title": "POSTPONED, NEW DATE TBD - The Helm Family Midnight Ramble ft. Jay Collins & Northern Resistance",
     "venue": "Levon Helm Studios",
@@ -480,7 +492,7 @@
     "free": false
   },
   {
-    "id": 41,
+    "id": 42,
     "date": "2026-06-11",
     "title": "Habibi",
     "venue": "The Half Moon",
@@ -492,7 +504,7 @@
     "free": false
   },
   {
-    "id": 42,
+    "id": 43,
     "date": "2026-06-12",
     "title": "Futurebirds",
     "venue": "Levon Helm Studios",
@@ -504,7 +516,7 @@
     "free": false
   },
   {
-    "id": 43,
+    "id": 44,
     "date": "2026-06-18",
     "title": "She Keeps Bees",
     "venue": "The Half Moon",
@@ -516,7 +528,7 @@
     "free": false
   },
   {
-    "id": 44,
+    "id": 45,
     "date": "2026-06-19",
     "title": "PRIDE WEEKEND KICKOFF PARTY",
     "venue": "The Half Moon",
@@ -528,7 +540,7 @@
     "free": false
   },
   {
-    "id": 45,
+    "id": 46,
     "date": "2026-06-20",
     "title": "The Noplace Nowhere Band Honky Tonk Party and Dance Class",
     "venue": "The Half Moon",
@@ -540,7 +552,7 @@
     "free": false
   },
   {
-    "id": 46,
+    "id": 47,
     "date": "2026-06-20",
     "title": "WAYNE TUCKER & the BAD MOTHAS (Membership Required)",
     "venue": "Love, Velma",
@@ -552,7 +564,7 @@
     "free": false
   },
   {
-    "id": 47,
+    "id": 48,
     "date": "2026-06-26",
     "title": "S.G. Goodman",
     "venue": "Levon Helm Studios",
@@ -564,7 +576,7 @@
     "free": false
   },
   {
-    "id": 48,
+    "id": 49,
     "date": "2026-06-26",
     "title": "5 Year anniversary party with DJ Bailey (Membership Required)",
     "venue": "Love, Velma",
@@ -576,7 +588,7 @@
     "free": false
   },
   {
-    "id": 49,
+    "id": 50,
     "date": "2026-06-27",
     "title": "Upcoming events",
     "venue": "Station Bar & Curio",
@@ -588,7 +600,7 @@
     "free": false
   },
   {
-    "id": 50,
+    "id": 51,
     "date": "2026-06-27",
     "title": "A Ghost Within, Flesh Without after Party",
     "venue": "The Half Moon",
@@ -600,7 +612,7 @@
     "free": false
   },
   {
-    "id": 51,
+    "id": 52,
     "date": "2026-07-01",
     "title": "Half Moon Karaoke )",
     "venue": "The Half Moon",
@@ -612,7 +624,7 @@
     "free": false
   },
   {
-    "id": 52,
+    "id": 53,
     "date": "2026-07-09",
     "title": "Charlie Parr",
     "venue": "Levon Helm Studios",
@@ -624,7 +636,7 @@
     "free": false
   },
   {
-    "id": 53,
+    "id": 54,
     "date": "2026-07-10",
     "title": "Richard Thompson (Night 1)",
     "venue": "Levon Helm Studios",
@@ -636,7 +648,7 @@
     "free": false
   },
   {
-    "id": 54,
+    "id": 55,
     "date": "2026-07-10",
     "title": "Lover's Lounge f/DJ Catsilk (Membership Required)",
     "venue": "Love, Velma",
@@ -648,7 +660,7 @@
     "free": false
   },
   {
-    "id": 55,
+    "id": 56,
     "date": "2026-07-10",
     "title": "hannah marks quartet (Membership Required)",
     "venue": "Love, Velma",
@@ -660,7 +672,7 @@
     "free": false
   },
   {
-    "id": 56,
+    "id": 57,
     "date": "2026-07-11",
     "title": "Richard Thompson (Night 2)",
     "venue": "Levon Helm Studios",
@@ -672,7 +684,7 @@
     "free": false
   },
   {
-    "id": 57,
+    "id": 58,
     "date": "2026-07-11",
     "title": "Mario Rincon",
     "venue": "Westwind Orchard",
@@ -684,7 +696,7 @@
     "free": false
   },
   {
-    "id": 58,
+    "id": 59,
     "date": "2026-07-11",
     "title": "New York Night Train Soul Clap & Dance Off with Jonathan Toubin",
     "venue": "The Half Moon",
@@ -696,7 +708,7 @@
     "free": false
   },
   {
-    "id": 59,
+    "id": 60,
     "date": "2026-07-12",
     "title": "Alejandro Escovedo",
     "venue": "Levon Helm Studios",
@@ -708,7 +720,7 @@
     "free": false
   },
   {
-    "id": 60,
+    "id": 61,
     "date": "2026-07-15",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -720,7 +732,7 @@
     "free": false
   },
   {
-    "id": 61,
+    "id": 62,
     "date": "2026-07-17",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -732,7 +744,7 @@
     "free": false
   },
   {
-    "id": 62,
+    "id": 63,
     "date": "2026-07-17",
     "title": "Neon Moons / the Champagne Poneys",
     "venue": "The Half Moon",
@@ -744,7 +756,7 @@
     "free": false
   },
   {
-    "id": 63,
+    "id": 64,
     "date": "2026-07-17",
     "title": "Sam Fribush Organ Trio (Membership Required)",
     "venue": "Love, Velma",
@@ -756,7 +768,7 @@
     "free": false
   },
   {
-    "id": 64,
+    "id": 65,
     "date": "2026-07-19",
     "title": "Limited Release Trio",
     "venue": "Westwind Orchard",
@@ -768,7 +780,7 @@
     "free": false
   },
   {
-    "id": 65,
+    "id": 66,
     "date": "2026-07-22",
     "title": "CANCELED - An Evening with Haley Heynderickx and Max Garc\u00eca Conover",
     "venue": "Levon Helm Studios",
@@ -780,7 +792,7 @@
     "free": false
   },
   {
-    "id": 66,
+    "id": 67,
     "date": "2026-07-23",
     "title": "CANCELED - Shovels & Rope",
     "venue": "Levon Helm Studios",
@@ -792,7 +804,7 @@
     "free": false
   },
   {
-    "id": 67,
+    "id": 68,
     "date": "2026-07-24",
     "title": "CANCELED - Searows",
     "venue": "Levon Helm Studios",
@@ -804,7 +816,7 @@
     "free": false
   },
   {
-    "id": 68,
+    "id": 69,
     "date": "2026-07-24",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -816,7 +828,7 @@
     "free": false
   },
   {
-    "id": 69,
+    "id": 70,
     "date": "2026-07-24",
     "title": "Taraka (DJ set)",
     "venue": "The Half Moon",
@@ -828,7 +840,7 @@
     "free": false
   },
   {
-    "id": 70,
+    "id": 71,
     "date": "2026-07-25",
     "title": "Noah Gundersen",
     "venue": "Levon Helm Studios",
@@ -840,7 +852,7 @@
     "free": false
   },
   {
-    "id": 71,
+    "id": 72,
     "date": "2026-07-25",
     "title": "James Jorge & One of His Bands",
     "venue": "Westwind Orchard",
@@ -852,7 +864,7 @@
     "free": false
   },
   {
-    "id": 72,
+    "id": 73,
     "date": "2026-07-29",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -864,7 +876,7 @@
     "free": false
   },
   {
-    "id": 73,
+    "id": 74,
     "date": "2026-07-31",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -876,7 +888,7 @@
     "free": false
   },
   {
-    "id": 74,
+    "id": 75,
     "date": "2026-08-01",
     "title": "CANCELED - Sun Records Midnight Ramble (Night 1)",
     "venue": "Levon Helm Studios",
@@ -888,7 +900,7 @@
     "free": false
   },
   {
-    "id": 75,
+    "id": 76,
     "date": "2026-08-01",
     "title": "Adam Fitch",
     "venue": "Westwind Orchard",
@@ -900,7 +912,7 @@
     "free": false
   },
   {
-    "id": 76,
+    "id": 77,
     "date": "2026-08-02",
     "title": "CANCELED - Sun Records Midnight Ramble (Night 2)",
     "venue": "Levon Helm Studios",
@@ -912,7 +924,7 @@
     "free": false
   },
   {
-    "id": 77,
+    "id": 78,
     "date": "2026-08-06",
     "title": "CANCELLED: An Evening with Paul Cauthen",
     "venue": "Levon Helm Studios",
@@ -924,7 +936,7 @@
     "free": false
   },
   {
-    "id": 78,
+    "id": 79,
     "date": "2026-08-07",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -936,7 +948,7 @@
     "free": false
   },
   {
-    "id": 79,
+    "id": 80,
     "date": "2026-08-07",
     "title": "Swim Club w/ Good Bar at Glen Falls House",
     "venue": "Glen Falls House",
@@ -948,7 +960,7 @@
     "free": false
   },
   {
-    "id": 80,
+    "id": 81,
     "date": "2026-08-08",
     "title": "CANCELED - Lola Kirke",
     "venue": "Levon Helm Studios",
@@ -960,7 +972,7 @@
     "free": false
   },
   {
-    "id": 81,
+    "id": 82,
     "date": "2026-08-08",
     "title": "Alex Castle",
     "venue": "Westwind Orchard",
@@ -972,7 +984,7 @@
     "free": false
   },
   {
-    "id": 82,
+    "id": 83,
     "date": "2026-08-08",
     "title": "JUMA SULTAN ABORIGINAL MUSIC SOCIETY (Membership Required)",
     "venue": "Love, Velma",
@@ -984,7 +996,7 @@
     "free": false
   },
   {
-    "id": 83,
+    "id": 84,
     "date": "2026-08-12",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -996,7 +1008,7 @@
     "free": false
   },
   {
-    "id": 84,
+    "id": 85,
     "date": "2026-08-13",
     "title": "CANCELED - Tim O\u2019Brien, Sam Grisman & Victor Furtado Trio ft. Jan Fabricius (Night 1)",
     "venue": "Levon Helm Studios",
@@ -1008,7 +1020,7 @@
     "free": false
   },
   {
-    "id": 85,
+    "id": 86,
     "date": "2026-08-14",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1020,7 +1032,7 @@
     "free": false
   },
   {
-    "id": 86,
+    "id": 87,
     "date": "2026-08-14",
     "title": "Sabine McCalla & Anna Moss",
     "venue": "The Half Moon",
@@ -1032,7 +1044,7 @@
     "free": false
   },
   {
-    "id": 87,
+    "id": 88,
     "date": "2026-08-15",
     "title": "Limited Release Trio",
     "venue": "Westwind Orchard",
@@ -1044,7 +1056,7 @@
     "free": false
   },
   {
-    "id": 88,
+    "id": 89,
     "date": "2026-08-21",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1056,7 +1068,7 @@
     "free": false
   },
   {
-    "id": 89,
+    "id": 90,
     "date": "2026-08-22",
     "title": "James Jorge & One of His Bands",
     "venue": "Westwind Orchard",
@@ -1068,7 +1080,7 @@
     "free": false
   },
   {
-    "id": 90,
+    "id": 91,
     "date": "2026-08-22",
     "title": "Baile Tropid\u00e9lico w/ Chances with Wolves",
     "venue": "The Half Moon",
@@ -1080,7 +1092,7 @@
     "free": false
   },
   {
-    "id": 91,
+    "id": 92,
     "date": "2026-08-26",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -1092,7 +1104,7 @@
     "free": false
   },
   {
-    "id": 92,
+    "id": 93,
     "date": "2026-08-28",
     "title": "Djam Gong",
     "venue": "Rail Trail Cafe",
@@ -1104,7 +1116,7 @@
     "free": false
   },
   {
-    "id": 93,
+    "id": 94,
     "date": "2026-08-28",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1116,7 +1128,7 @@
     "free": false
   },
   {
-    "id": 94,
+    "id": 95,
     "date": "2026-08-28",
     "title": "Kassa Overall (Membership Required)",
     "venue": "Love, Velma",
@@ -1128,7 +1140,7 @@
     "free": false
   },
   {
-    "id": 95,
+    "id": 96,
     "date": "2026-08-29",
     "title": "Kalina",
     "venue": "Rail Trail Cafe",
@@ -1140,7 +1152,7 @@
     "free": false
   },
   {
-    "id": 96,
+    "id": 97,
     "date": "2026-08-29",
     "title": "Lisa Klotz, Mark Dann and Friends",
     "venue": "Rail Trail Cafe",
@@ -1152,7 +1164,7 @@
     "free": false
   },
   {
-    "id": 97,
+    "id": 98,
     "date": "2026-08-30",
     "title": "Pulso De Barro",
     "venue": "Rail Trail Cafe",
@@ -1164,7 +1176,7 @@
     "free": false
   },
   {
-    "id": 98,
+    "id": 99,
     "date": "2026-08-30",
     "title": "Nick Collins",
     "venue": "Rail Trail Cafe",
@@ -1176,7 +1188,7 @@
     "free": false
   },
   {
-    "id": 99,
+    "id": 100,
     "date": "2026-09-04",
     "title": "Pancake Breakfast",
     "venue": "Rail Trail Cafe",
@@ -1188,7 +1200,7 @@
     "free": false
   },
   {
-    "id": 100,
+    "id": 101,
     "date": "2026-09-04",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1200,7 +1212,7 @@
     "free": false
   },
   {
-    "id": 101,
+    "id": 102,
     "date": "2026-09-04",
     "title": "SWIM CLUB w/ Good Bar At Glen Falls House",
     "venue": "Glen Falls House",
@@ -1212,7 +1224,7 @@
     "free": false
   },
   {
-    "id": 102,
+    "id": 103,
     "date": "2026-09-04",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -1224,7 +1236,7 @@
     "free": false
   },
   {
-    "id": 103,
+    "id": 104,
     "date": "2026-09-05",
     "title": "Kate Prascher",
     "venue": "Rail Trail Cafe",
@@ -1236,7 +1248,7 @@
     "free": false
   },
   {
-    "id": 104,
+    "id": 105,
     "date": "2026-09-05",
     "title": "Women's Drumsong Orchestra of the Hudson Valley",
     "venue": "Rail Trail Cafe",
@@ -1248,7 +1260,7 @@
     "free": false
   },
   {
-    "id": 105,
+    "id": 106,
     "date": "2026-09-05",
     "title": "Live Wire Panic",
     "venue": "Westwind Orchard",
@@ -1260,7 +1272,7 @@
     "free": false
   },
   {
-    "id": 106,
+    "id": 107,
     "date": "2026-09-06",
     "title": "Malerie Day",
     "venue": "Rail Trail Cafe",
@@ -1272,7 +1284,7 @@
     "free": false
   },
   {
-    "id": 107,
+    "id": 108,
     "date": "2026-09-06",
     "title": "Julia Haines and Matoaka Little Eagle",
     "venue": "Rail Trail Cafe",
@@ -1284,7 +1296,7 @@
     "free": false
   },
   {
-    "id": 108,
+    "id": 109,
     "date": "2026-09-06",
     "title": "Anatole Trio",
     "venue": "Westwind Orchard",
@@ -1296,7 +1308,7 @@
     "free": false
   },
   {
-    "id": 109,
+    "id": 110,
     "date": "2026-09-07",
     "title": "Gamelan Kingston!",
     "venue": "Rail Trail Cafe",
@@ -1308,7 +1320,7 @@
     "free": false
   },
   {
-    "id": 110,
+    "id": 111,
     "date": "2026-09-09",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -1320,7 +1332,7 @@
     "free": false
   },
   {
-    "id": 111,
+    "id": 112,
     "date": "2026-09-11",
     "title": "Levanta",
     "venue": "Rail Trail Cafe",
@@ -1332,7 +1344,7 @@
     "free": false
   },
   {
-    "id": 112,
+    "id": 113,
     "date": "2026-09-11",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1344,7 +1356,7 @@
     "free": false
   },
   {
-    "id": 113,
+    "id": 114,
     "date": "2026-09-11",
     "title": "New Jazz Underground (Membership Required)",
     "venue": "Love, Velma",
@@ -1356,7 +1368,7 @@
     "free": false
   },
   {
-    "id": 114,
+    "id": 115,
     "date": "2026-09-12",
     "title": "Craig's Soundscapes",
     "venue": "Rail Trail Cafe",
@@ -1368,7 +1380,7 @@
     "free": false
   },
   {
-    "id": 115,
+    "id": 116,
     "date": "2026-09-12",
     "title": "Limited Release Trio",
     "venue": "Westwind Orchard",
@@ -1380,7 +1392,7 @@
     "free": false
   },
   {
-    "id": 116,
+    "id": 117,
     "date": "2026-09-13",
     "title": "Aaron Jaquez",
     "venue": "Rail Trail Cafe",
@@ -1392,7 +1404,7 @@
     "free": false
   },
   {
-    "id": 117,
+    "id": 118,
     "date": "2026-09-13",
     "title": "TimbreTree Cancelled!",
     "venue": "Rail Trail Cafe",
@@ -1404,7 +1416,7 @@
     "free": false
   },
   {
-    "id": 118,
+    "id": 119,
     "date": "2026-09-18",
     "title": "Paper Dolls: A Midnight Ballet in the Hudson Valley",
     "venue": "Assembly Kingston",
@@ -1416,7 +1428,7 @@
     "free": false
   },
   {
-    "id": 119,
+    "id": 120,
     "date": "2026-09-18",
     "title": "M'Bollo",
     "venue": "Rail Trail Cafe",
@@ -1428,7 +1440,7 @@
     "free": false
   },
   {
-    "id": 120,
+    "id": 121,
     "date": "2026-09-18",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1440,7 +1452,7 @@
     "free": false
   },
   {
-    "id": 121,
+    "id": 122,
     "date": "2026-09-19",
     "title": "Donna The Buffalo",
     "venue": "Assembly Kingston",
@@ -1452,7 +1464,7 @@
     "free": false
   },
   {
-    "id": 122,
+    "id": 123,
     "date": "2026-09-19",
     "title": "Lyraccord",
     "venue": "Rail Trail Cafe",
@@ -1464,7 +1476,7 @@
     "free": false
   },
   {
-    "id": 123,
+    "id": 124,
     "date": "2026-09-19",
     "title": "Peter Peter",
     "venue": "Rail Trail Cafe",
@@ -1476,7 +1488,7 @@
     "free": false
   },
   {
-    "id": 124,
+    "id": 125,
     "date": "2026-09-19",
     "title": "James Jorge & One of His Bands",
     "venue": "Westwind Orchard",
@@ -1488,7 +1500,7 @@
     "free": false
   },
   {
-    "id": 125,
+    "id": 126,
     "date": "2026-09-20",
     "title": "David Nihill",
     "venue": "Assembly Kingston",
@@ -1500,7 +1512,7 @@
     "free": false
   },
   {
-    "id": 126,
+    "id": 127,
     "date": "2026-09-21",
     "title": "Lemonade Blessing",
     "venue": "Assembly Kingston",
@@ -1512,7 +1524,7 @@
     "free": false
   },
   {
-    "id": 127,
+    "id": 128,
     "date": "2026-09-23",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -1524,11 +1536,11 @@
     "free": false
   },
   {
-    "id": 128,
+    "id": 129,
     "date": "2026-09-24",
     "title": "Drum Circle",
     "venue": "Athens Cultural Center",
-    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
+    "venueUrl": "https://www.rehercenter.org",
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.google.com/?q=Athens%20Cultural%20Center%20Kingston%2C%20NY",
     "time": "6:00 pm",
@@ -1536,7 +1548,7 @@
     "free": false
   },
   {
-    "id": 129,
+    "id": 130,
     "date": "2026-09-25",
     "title": "An Intimate Weekend w/ Laith Al-Saadi (Friday, Night 1)",
     "venue": "Levon Helm Studios",
@@ -1548,7 +1560,7 @@
     "free": false
   },
   {
-    "id": 130,
+    "id": 131,
     "date": "2026-09-25",
     "title": "Moon Turtle Medicine Wheel Project Fundraiser : Drumming at 430!",
     "venue": "Rail Trail Cafe",
@@ -1560,7 +1572,7 @@
     "free": false
   },
   {
-    "id": 131,
+    "id": 132,
     "date": "2026-09-25",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1572,7 +1584,7 @@
     "free": false
   },
   {
-    "id": 132,
+    "id": 133,
     "date": "2026-09-25",
     "title": "Lover's Lounge f/DJ Harlan (Membership Required)",
     "venue": "Love, Velma",
@@ -1584,7 +1596,7 @@
     "free": false
   },
   {
-    "id": 133,
+    "id": 134,
     "date": "2026-09-26",
     "title": "Am\u00e9lie Farren, Lilith Max, Rabbitology",
     "venue": "Assembly Kingston",
@@ -1596,7 +1608,7 @@
     "free": false
   },
   {
-    "id": 134,
+    "id": 135,
     "date": "2026-09-26",
     "title": "An Intimate Weekend w/ Laith Al-Saadi (Saturday, Night 2)",
     "venue": "Levon Helm Studios",
@@ -1608,7 +1620,7 @@
     "free": false
   },
   {
-    "id": 135,
+    "id": 136,
     "date": "2026-09-26",
     "title": "Shokoloko",
     "venue": "Rail Trail Cafe",
@@ -1620,7 +1632,7 @@
     "free": false
   },
   {
-    "id": 136,
+    "id": 137,
     "date": "2026-09-26",
     "title": "Something in the Hills",
     "venue": "The Half Moon",
@@ -1632,7 +1644,7 @@
     "free": false
   },
   {
-    "id": 137,
+    "id": 138,
     "date": "2026-09-27",
     "title": "Cate Le Bon, Destroyer (solo), Woods",
     "venue": "Assembly Kingston",
@@ -1644,7 +1656,7 @@
     "free": false
   },
   {
-    "id": 138,
+    "id": 139,
     "date": "2026-09-27",
     "title": "Mole in the Ground",
     "venue": "Rail Trail Cafe",
@@ -1656,7 +1668,7 @@
     "free": false
   },
   {
-    "id": 139,
+    "id": 140,
     "date": "2026-10-02",
     "title": "Start Making Sense: Talking Heads Tribute",
     "venue": "Assembly Kingston",
@@ -1668,7 +1680,7 @@
     "free": false
   },
   {
-    "id": 140,
+    "id": 141,
     "date": "2026-10-02",
     "title": "Cafe Closed for Private Wedding Celebration!",
     "venue": "Rail Trail Cafe",
@@ -1680,7 +1692,7 @@
     "free": false
   },
   {
-    "id": 141,
+    "id": 142,
     "date": "2026-10-02",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1692,7 +1704,7 @@
     "free": false
   },
   {
-    "id": 142,
+    "id": 143,
     "date": "2026-10-03",
     "title": "Margaret Glaspy",
     "venue": "Assembly Kingston",
@@ -1704,7 +1716,7 @@
     "free": false
   },
   {
-    "id": 143,
+    "id": 144,
     "date": "2026-10-03",
     "title": "Adam Fitch",
     "venue": "Westwind Orchard",
@@ -1716,7 +1728,7 @@
     "free": false
   },
   {
-    "id": 144,
+    "id": 145,
     "date": "2026-10-03",
     "title": "DJ Ephraim Asili",
     "venue": "The Half Moon",
@@ -1728,7 +1740,7 @@
     "free": false
   },
   {
-    "id": 145,
+    "id": 146,
     "date": "2026-10-03",
     "title": "ARMO (Membership Required)",
     "venue": "Love, Velma",
@@ -1740,7 +1752,7 @@
     "free": false
   },
   {
-    "id": 146,
+    "id": 147,
     "date": "2026-10-04",
     "title": "Cafe closed for private Wedding event.",
     "venue": "Rail Trail Cafe",
@@ -1752,7 +1764,7 @@
     "free": false
   },
   {
-    "id": 147,
+    "id": 148,
     "date": "2026-10-04",
     "title": "Fall Orchard & Cidery Tour & Tasting",
     "venue": "Westwind Orchard",
@@ -1764,7 +1776,7 @@
     "free": false
   },
   {
-    "id": 148,
+    "id": 149,
     "date": "2026-10-04",
     "title": "Hudson Jazz Festival Presents : Lady Moon",
     "venue": "The Half Moon",
@@ -1776,7 +1788,7 @@
     "free": false
   },
   {
-    "id": 149,
+    "id": 150,
     "date": "2026-10-07",
     "title": "Angelo De Augustine",
     "venue": "Assembly Kingston",
@@ -1788,7 +1800,7 @@
     "free": false
   },
   {
-    "id": 150,
+    "id": 151,
     "date": "2026-10-07",
     "title": "Half Moon Karaoke",
     "venue": "The Half Moon",
@@ -1800,7 +1812,7 @@
     "free": false
   },
   {
-    "id": 151,
+    "id": 152,
     "date": "2026-10-08",
     "title": "Karla Bonoff",
     "venue": "Assembly Kingston",
@@ -1812,7 +1824,7 @@
     "free": false
   },
   {
-    "id": 152,
+    "id": 153,
     "date": "2026-10-09",
     "title": "Accordion in the Trees: Peter Wetzler",
     "venue": "Rail Trail Cafe",
@@ -1824,7 +1836,7 @@
     "free": false
   },
   {
-    "id": 153,
+    "id": 154,
     "date": "2026-10-09",
     "title": "Salsa with Dojo Dance Co.",
     "venue": "Westwind Orchard",
@@ -1836,7 +1848,7 @@
     "free": false
   },
   {
-    "id": 154,
+    "id": 155,
     "date": "2026-10-09",
     "title": "Echo in the Glen",
     "venue": "Glen Falls House",
@@ -1848,7 +1860,7 @@
     "free": false
   },
   {
-    "id": 155,
+    "id": 156,
     "date": "2026-10-10",
     "title": "O+ Festival",
     "venue": "Assembly Kingston",
@@ -1860,7 +1872,7 @@
     "free": false
   },
   {
-    "id": 156,
+    "id": 157,
     "date": "2026-10-10",
     "title": "The Levins Trio",
     "venue": "Rail Trail Cafe",
@@ -1872,7 +1884,7 @@
     "free": false
   },
   {
-    "id": 157,
+    "id": 158,
     "date": "2026-10-10",
     "title": "Catskill Mountain Gamelan",
     "venue": "Rail Trail Cafe",
@@ -1884,7 +1896,7 @@
     "free": false
   },
   {
-    "id": 158,
+    "id": 159,
     "date": "2026-10-10",
     "title": "Limited Release Trio",
     "venue": "Westwind Orchard",
@@ -1896,7 +1908,7 @@
     "free": false
   },
   {
-    "id": 159,
+    "id": 160,
     "date": "2026-10-11",
     "title": "Rachel Loshak and Niall Connolly: Canceled!",
     "venue": "Rail Trail Cafe",
@@ -1908,7 +1920,7 @@
     "free": false
   },
   {
-    "id": 160,
+    "id": 161,
     "date": "2026-10-11",
     "title": "Gabriel Dresdale with special guest Matthew Gustafson: Canceled!",
     "venue": "Rail Trail Cafe",
@@ -1920,7 +1932,7 @@
     "free": false
   },
   {
-    "id": 161,
+    "id": 162,
     "date": "2026-10-12",
     "title": "Art & MusicIn The Woods",
     "venue": "Rail Trail Cafe",
@@ -1932,7 +1944,7 @@
     "free": true
   },
   {
-    "id": 162,
+    "id": 163,
     "date": "2026-10-14",
     "title": "Lunatic Dreamers: The Felice Brothers",
     "venue": "Assembly Kingston",
@@ -1942,18 +1954,6 @@
     "time": "7:00 pm",
     "price": "See website",
     "free": false
-  },
-  {
-    "id": 163,
-    "date": "2026-10-16",
-    "title": "LIVING LANGUAGE + DJ BUSQUELO + FREAKOUT SPOT DJS (FELA KUTI BIRTHDAY NIGHT)",
-    "venue": "Tubby's",
-    "venueUrl": "https://www.tubbyskingston.com/calendar/living-language-dj-busquelo-fela-kuti-birthday-night",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
-    "time": "7:00 pm",
-    "price": "Free",
-    "free": true
   },
   {
     "id": 164,
@@ -2653,42 +2653,6 @@
   },
   {
     "id": 222,
-    "date": "2026-12-03",
-    "title": "Fonville x Fribush",
-    "venue": "The Falcon",
-    "venueUrl": "https://www.liveatthefalcon.com",
-    "location": "Marlboro, NY",
-    "mapsUrl": "https://maps.google.com/?q=1348+Route+9W+Marlboro+NY",
-    "time": "See website",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 223,
-    "date": "2026-12-03",
-    "title": "Thursday, December 3, 2026Kline, College Room, 11:30 am \u2013 12:30 pmStudent Recital: Antonio Fiorenza, trumpet: The Myth of the Metals",
-    "venue": "Bard College Conservatory",
-    "venueUrl": "https://www.bard.edu/inside/calendar/event/?year=2026&month=12",
-    "location": "Annandale-on-Hudson, NY",
-    "mapsUrl": "https://maps.google.com/?q=61+Blithewood+Ave+Annandale-on-Hudson+NY",
-    "time": "",
-    "price": "Free",
-    "free": true
-  },
-  {
-    "id": 224,
-    "date": "2026-12-03",
-    "title": "Thursday, December 3, 2026Bertelsmann Campus Center, Weis Cinema, 8\u201310 pmMiriam Kagan-Dubrof senior concert",
-    "venue": "Bard College Conservatory",
-    "venueUrl": "https://www.bard.edu/inside/calendar/event/?year=2026&month=12",
-    "location": "Annandale-on-Hudson, NY",
-    "mapsUrl": "https://maps.google.com/?q=61+Blithewood+Ave+Annandale-on-Hudson+NY",
-    "time": "8:30 pm",
-    "price": "Free",
-    "free": true
-  },
-  {
-    "id": 225,
     "date": "2026-12-04",
     "title": "MOON MULLINS + NICK SCHOFIELD",
     "venue": "Tubby's",
@@ -2700,7 +2664,7 @@
     "free": false
   },
   {
-    "id": 226,
+    "id": 223,
     "date": "2026-12-04",
     "title": "Labiahead",
     "venue": "Assembly Kingston",
@@ -2712,115 +2676,7 @@
     "free": false
   },
   {
-    "id": 227,
-    "date": "2026-12-04",
-    "title": "Upstate",
-    "venue": "The Falcon",
-    "venueUrl": "https://www.liveatthefalcon.com",
-    "location": "Marlboro, NY",
-    "mapsUrl": "https://maps.google.com/?q=1348+Route+9W+Marlboro+NY",
-    "time": "See website",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 228,
-    "date": "2026-12-04",
-    "title": "Easy Money",
-    "venue": "Keegan Ales",
-    "venueUrl": "https://www.keeganales.com/event/easy-money/",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.google.com/?q=20+Saint+James+Street+Kingston+NY",
-    "time": "8:00 pm",
-    "price": "Free",
-    "free": true
-  },
-  {
-    "id": 229,
-    "date": "2026-12-04",
-    "title": "Writing Group with Teresa",
-    "venue": "Unicorn Bar",
-    "venueUrl": "https://unicornkingston.com/calendar",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
-    "time": "6:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 230,
-    "date": "2026-12-04",
-    "title": "Queeraoke with Major Mayhem",
-    "venue": "Unicorn Bar",
-    "venueUrl": "https://unicornkingston.com/calendar",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
-    "time": "8:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 231,
-    "date": "2026-12-04",
-    "title": "Karaoke at Castaways Bar and Grill",
-    "venue": "Castaways Bar & Grill",
-    "venueUrl": "https://www.facebook.com/CastawaysMarinaNY/",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.app.goo.gl/gvATHUWZ93QoKnRE7",
-    "time": "7:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 232,
-    "date": "2026-12-04",
-    "title": "Martin Sexton Live Wide Open Tour",
-    "venue": "Bearsville Theater",
-    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
-    "location": "Bearsville, NY",
-    "mapsUrl": "https://maps.google.com/?q=Bearsville%20Theater%20Bearsville%2C%20NY",
-    "time": "7:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 233,
-    "date": "2026-12-04",
-    "title": "The Empty Pockets Holiday Show",
-    "venue": "Towne Crier Caf\u00e9",
-    "venueUrl": "https://townecrier.com/",
-    "location": "Beacon, NY",
-    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
-    "time": "8:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 234,
-    "date": "2026-12-04",
-    "title": "Dave Way\u2019s Annual Island of Misfits Pre-Holiday Get Together featuring the Last Minute Soulmates \u2013 Salon Stage",
-    "venue": "Towne Crier Caf\u00e9",
-    "venueUrl": "https://townecrier.com/",
-    "location": "Beacon, NY",
-    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
-    "time": "6:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 235,
-    "date": "2026-12-04",
-    "title": "Friday, December 4, 2026Campus Center North, Robert Kelly Multipurpose Room, 7\u201310 pmPercussion Studio Recital: \"Steve Reich and His Legacy\"",
-    "venue": "Bard College Conservatory",
-    "venueUrl": "https://www.bard.edu/inside/calendar/event/?year=2026&month=12",
-    "location": "Annandale-on-Hudson, NY",
-    "mapsUrl": "https://maps.google.com/?q=61+Blithewood+Ave+Annandale-on-Hudson+NY",
-    "time": "",
-    "price": "Free",
-    "free": true
-  },
-  {
-    "id": 236,
+    "id": 224,
     "date": "2026-12-04",
     "title": "Show & Event Listings",
     "venue": "The Half Moon",
@@ -2832,7 +2688,7 @@
     "free": false
   },
   {
-    "id": 237,
+    "id": 225,
     "date": "2026-12-04",
     "title": "Los Cumplea\u00f1os (Membership Required)",
     "venue": "Love, Velma",
@@ -2844,7 +2700,7 @@
     "free": false
   },
   {
-    "id": 238,
+    "id": 226,
     "date": "2026-12-05",
     "title": "REAL YOUNG AND LAZY HORSE",
     "venue": "Tubby's",
@@ -2856,7 +2712,7 @@
     "free": false
   },
   {
-    "id": 239,
+    "id": 227,
     "date": "2026-12-05",
     "title": "HVSO Strings | Festive Baroque",
     "venue": "Assembly Kingston",
@@ -2868,7 +2724,7 @@
     "free": false
   },
   {
-    "id": 240,
+    "id": 228,
     "date": "2026-12-05",
     "title": "Friendship & Charlotte Cornfield",
     "venue": "Assembly Kingston",
@@ -2880,7 +2736,7 @@
     "free": false
   },
   {
-    "id": 241,
+    "id": 229,
     "date": "2026-12-05",
     "title": "The Brighton Beat",
     "venue": "The Falcon",
@@ -2892,7 +2748,7 @@
     "free": false
   },
   {
-    "id": 242,
+    "id": 230,
     "date": "2026-12-05",
     "title": "Gratefully Yours",
     "venue": "Keegan Ales",
@@ -2904,7 +2760,7 @@
     "free": true
   },
   {
-    "id": 243,
+    "id": 231,
     "date": "2026-12-05",
     "title": "Upstate + Theater: SCRIPTS & SIPS",
     "venue": "Unicorn Bar",
@@ -2916,7 +2772,7 @@
     "free": false
   },
   {
-    "id": 244,
+    "id": 232,
     "date": "2026-12-05",
     "title": "CHAOTIC GROUP CHAT: Queer Comedy Chaos",
     "venue": "Unicorn Bar",
@@ -2928,33 +2784,9 @@
     "free": false
   },
   {
-    "id": 245,
+    "id": 233,
     "date": "2026-12-05",
-    "title": "Amber Rubarth Single Release Party",
-    "venue": "Tempo Arts",
-    "venueUrl": "https://tempokingston.org/events/",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.google.com/?q=Tempo+Kingston+NY",
-    "time": "8:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 246,
-    "date": "2026-12-05",
-    "title": "Friendship & Charlotte Cornfield w/ More Eaze at Assembly \u2013 Kingston, NY",
-    "venue": "Assembly Kingston",
-    "venueUrl": "https://www.assemblykingston.com/",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.google.com/?q=236+Wall+Street+Kingston+NY",
-    "time": "12:00 am",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 247,
-    "date": "2026-12-05",
-    "title": "David Heckendorn",
+    "title": "SOLD OUT \u2013 David Heckendorn Octet",
     "venue": "Lydia's Cafe",
     "venueUrl": "https://www.lydias-cafe.com/event/david-heckendorn/",
     "location": "Stone Ridge, NY",
@@ -2964,7 +2796,7 @@
     "free": false
   },
   {
-    "id": 248,
+    "id": 234,
     "date": "2026-12-05",
     "title": "SoulShine \u2013 The Allman Brothers Experience",
     "venue": "Towne Crier Caf\u00e9",
@@ -2976,7 +2808,7 @@
     "free": false
   },
   {
-    "id": 249,
+    "id": 235,
     "date": "2026-12-05",
     "title": "Saturday, December 5, 2026Performing Arts Lab, Studio C, 2\u20133 pmGuest Artist Recital: Laurie Smukler, violin\u00a0and Qing Jiang, piano",
     "venue": "Bard College Conservatory",
@@ -2988,7 +2820,7 @@
     "free": true
   },
   {
-    "id": 250,
+    "id": 236,
     "date": "2026-12-05",
     "title": "DJ Ephraim Asili Winter Walk Dance Party",
     "venue": "The Half Moon",
@@ -3000,7 +2832,7 @@
     "free": false
   },
   {
-    "id": 251,
+    "id": 237,
     "date": "2026-12-06",
     "title": "KJ Denhert & The NY Unit",
     "venue": "The Falcon",
@@ -3012,7 +2844,7 @@
     "free": false
   },
   {
-    "id": 252,
+    "id": 238,
     "date": "2026-12-06",
     "title": "Nancy & the Re-Petes",
     "venue": "Keegan Ales",
@@ -3024,23 +2856,11 @@
     "free": true
   },
   {
-    "id": 253,
-    "date": "2026-12-06",
-    "title": "Mid-Hudson Women\u2019s Chorus Winter Concert",
-    "venue": "St. James Methodist Church",
-    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
-    "location": "Hudson, NY",
-    "mapsUrl": "https://maps.google.com/?q=St.%20James%20Methodist%20Church%20Hudson%2C%20NY",
-    "time": "2:00 pm",
-    "price": "See website",
-    "free": false
-  },
-  {
-    "id": 254,
+    "id": 239,
     "date": "2026-12-06",
     "title": "Elise Pittelman Album Release Party for \u201cA Long Way to Travel\u201d",
     "venue": "Arts Society of Kingston (ASK)",
-    "venueUrl": "https://www.rehercenter.org",
+    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
     "location": "Woodstock, NY",
     "mapsUrl": "https://maps.google.com/?q=Arts%20Society%20of%20Kingston%20%28ASK%29%20Woodstock%2C%20NY",
     "time": "7:30 pm",
@@ -3048,7 +2868,19 @@
     "free": false
   },
   {
-    "id": 255,
+    "id": 240,
+    "date": "2026-12-06",
+    "title": "Mid-Hudson Women\u2019s Chorus Winter Concert",
+    "venue": "St. James Methodist Church",
+    "venueUrl": "https://www.rehercenter.org",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.google.com/?q=St.%20James%20Methodist%20Church%20Hudson%2C%20NY",
+    "time": "2:00 pm",
+    "price": "See website",
+    "free": false
+  },
+  {
+    "id": 241,
     "date": "2026-12-06",
     "title": "Mr Sun Plays Duke Ellington\u2019s Nutcracker Suite",
     "venue": "Tempo Arts",
@@ -3060,7 +2892,7 @@
     "free": false
   },
   {
-    "id": 256,
+    "id": 242,
     "date": "2026-12-06",
     "title": "\u2018An Irish Christmas\u2019 featuring John Doyle, Cathie Ryan & Mick McAuley",
     "venue": "Towne Crier Caf\u00e9",
@@ -3072,7 +2904,7 @@
     "free": false
   },
   {
-    "id": 257,
+    "id": 243,
     "date": "2026-12-06",
     "title": "Brunch with EAST COAST JAZZ \u2013 Salon Stage",
     "venue": "Towne Crier Caf\u00e9",
@@ -3084,7 +2916,7 @@
     "free": false
   },
   {
-    "id": 258,
+    "id": 244,
     "date": "2026-12-06",
     "title": "Sunday, December 6, 2026Performing Arts Lab, Studio A, 5\u20136 pmFestival of Lights: Annual interfaith service of prayers, meditations, and music",
     "venue": "Bard College Conservatory",
@@ -3096,7 +2928,7 @@
     "free": true
   },
   {
-    "id": 259,
+    "id": 245,
     "date": "2026-12-07",
     "title": "My 90s Rock Photographs: FOREWORD! w/ author Melissa Auf der Maur",
     "venue": "Upstate Films' Orpheum Theatre",
@@ -3108,7 +2940,7 @@
     "free": false
   },
   {
-    "id": 260,
+    "id": 246,
     "date": "2026-12-07",
     "title": "Monday, December 7, 2026Bit\u00f3 Conservatory Building, Performance Space, 7:30 pmTzedek Fishman moderation concert",
     "venue": "Bard College Conservatory",
@@ -3120,7 +2952,7 @@
     "free": true
   },
   {
-    "id": 261,
+    "id": 247,
     "date": "2026-12-08",
     "title": "LILY SEABIRD + ELIZA NIEMI",
     "venue": "Tubby's",
@@ -3132,7 +2964,7 @@
     "free": false
   },
   {
-    "id": 262,
+    "id": 248,
     "date": "2026-12-08",
     "title": "Welcome to Night Vale: Murder Night in Blood Forest",
     "venue": "Assembly Kingston",
@@ -3144,7 +2976,7 @@
     "free": false
   },
   {
-    "id": 263,
+    "id": 249,
     "date": "2026-12-08",
     "title": "Trivia Break Tuesdays with Andre",
     "venue": "Keegan Ales",
@@ -3156,7 +2988,7 @@
     "free": true
   },
   {
-    "id": 264,
+    "id": 250,
     "date": "2026-12-08",
     "title": "TEMPO Uncharted: The Emergent Improvisers Series",
     "venue": "Tempo Arts",
@@ -3168,7 +3000,7 @@
     "free": false
   },
   {
-    "id": 265,
+    "id": 251,
     "date": "2026-12-08",
     "title": "Tuesday, December 8, 2026Hegeman 105 & Hegeman 107, 7\u20139 pmAdvanced Contemporary Jazz Techniques concert",
     "venue": "Bard College Conservatory",
@@ -3180,7 +3012,7 @@
     "free": true
   },
   {
-    "id": 266,
+    "id": 252,
     "date": "2026-12-09",
     "title": "BCMC + GIFT HORSE",
     "venue": "Tubby's",
@@ -3192,7 +3024,7 @@
     "free": false
   },
   {
-    "id": 267,
+    "id": 253,
     "date": "2026-12-09",
     "title": "Fred Tackett & Scott Sharrard",
     "venue": "Assembly Kingston",
@@ -3204,7 +3036,7 @@
     "free": false
   },
   {
-    "id": 268,
+    "id": 254,
     "date": "2026-12-09",
     "title": "PolyTalk HV: Poly/ENM Salon & Mixer",
     "venue": "Unicorn Bar",
@@ -3216,7 +3048,7 @@
     "free": false
   },
   {
-    "id": 269,
+    "id": 255,
     "date": "2026-12-09",
     "title": "Fred Tackett & Scott Sharrard (From Little Feat) at Assembly",
     "venue": "Assembly Kingston",
@@ -3228,7 +3060,7 @@
     "free": false
   },
   {
-    "id": 270,
+    "id": 256,
     "date": "2026-12-09",
     "title": "Wednesday, December 9, 2026Chapel of the Holy Innocents, 7\u20138 pmSun Ra class concert",
     "venue": "Bard College Conservatory",
@@ -3240,7 +3072,7 @@
     "free": true
   },
   {
-    "id": 271,
+    "id": 257,
     "date": "2026-12-10",
     "title": "Chris O'Leary Band",
     "venue": "The Falcon",
@@ -3252,7 +3084,7 @@
     "free": false
   },
   {
-    "id": 272,
+    "id": 258,
     "date": "2026-12-10",
     "title": "Open Mic Comedy",
     "venue": "Keegan Ales",
@@ -3264,7 +3096,7 @@
     "free": true
   },
   {
-    "id": 273,
+    "id": 259,
     "date": "2026-12-10",
     "title": "Queer Classics Book Club: \"Lucky Red\" by Claudia Cravens",
     "venue": "Unicorn Bar",
@@ -3276,7 +3108,7 @@
     "free": false
   },
   {
-    "id": 274,
+    "id": 260,
     "date": "2026-12-10",
     "title": "MIC MOTHER: A Queer Comedy Open Mic!",
     "venue": "Unicorn Bar",
@@ -3288,7 +3120,7 @@
     "free": false
   },
   {
-    "id": 275,
+    "id": 261,
     "date": "2026-12-10",
     "title": "Unicorn Bar presents: Make the Yuletide Gay!",
     "venue": "Unicorn Bar",
@@ -3300,7 +3132,7 @@
     "free": false
   },
   {
-    "id": 276,
+    "id": 262,
     "date": "2026-12-10",
     "title": "Hansel and Gretel Presented By Bard\u2019s Graduate Vocal Arts Program",
     "venue": "Tempo Arts",
@@ -3312,7 +3144,7 @@
     "free": false
   },
   {
-    "id": 277,
+    "id": 263,
     "date": "2026-12-10",
     "title": "EVERY THURSDAY Open Mic Night",
     "venue": "Towne Crier Caf\u00e9",
@@ -3324,7 +3156,7 @@
     "free": false
   },
   {
-    "id": 278,
+    "id": 264,
     "date": "2026-12-10",
     "title": "Monday, December 14, 2026 \u2013 Friday, December 18, 2026Bard College CampusJust Call it Nature\u00a02026 Fall Senior Dance Concert: Senior Projects in Dance by:\u00a0Alice Crotty\u00a0Zo\u00eb Guzin\u00a0Nyx Hernandez\u00a0Elizabeth Mickens\u00a0Sativa Torres",
     "venue": "Bard College Conservatory",
@@ -3336,7 +3168,7 @@
     "free": true
   },
   {
-    "id": 279,
+    "id": 265,
     "date": "2026-12-10",
     "title": "Thursday, December 10, 2026Blum N211, the Jazz room, 5 pmAbsence/Presence: 30 Years of Day Without Art, 1989\u20132019 with Kyle Croft",
     "venue": "Bard College Conservatory",
@@ -3348,7 +3180,7 @@
     "free": true
   },
   {
-    "id": 280,
+    "id": 266,
     "date": "2026-12-11",
     "title": "MANAS + M WING",
     "venue": "Tubby's",
@@ -3360,7 +3192,7 @@
     "free": true
   },
   {
-    "id": 281,
+    "id": 267,
     "date": "2026-12-11",
     "title": "Ian Hendrickson-Smith's Christmas Blues Band",
     "venue": "The Falcon",
@@ -3372,7 +3204,7 @@
     "free": false
   },
   {
-    "id": 282,
+    "id": 268,
     "date": "2026-12-11",
     "title": "Hudson Valley Queer Speed Friending",
     "venue": "Unicorn Bar",
@@ -3384,7 +3216,7 @@
     "free": false
   },
   {
-    "id": 283,
+    "id": 269,
     "date": "2026-12-11",
     "title": "KNK Night Kingston",
     "venue": "Unicorn Bar",
@@ -3396,7 +3228,7 @@
     "free": false
   },
   {
-    "id": 284,
+    "id": 270,
     "date": "2026-12-11",
     "title": "BEREZA / BERYOZE with Zozulka Trio",
     "venue": "Tempo Arts",
@@ -3408,7 +3240,7 @@
     "free": false
   },
   {
-    "id": 285,
+    "id": 271,
     "date": "2026-12-11",
     "title": "The Tom Prettys \u2013 Tom Petty Tribute",
     "venue": "Towne Crier Caf\u00e9",
@@ -3420,7 +3252,7 @@
     "free": false
   },
   {
-    "id": 286,
+    "id": 272,
     "date": "2026-12-11",
     "title": "Deni Bonet & Chris Flynn / Miles East \u2013 Salon Stage",
     "venue": "Towne Crier Caf\u00e9",
@@ -3432,7 +3264,7 @@
     "free": false
   },
   {
-    "id": 287,
+    "id": 273,
     "date": "2026-12-11",
     "title": "Friday, December 11, 2026Kline Commons, 4\u20135 pmPiano Studio Recital: Featuring the students of Rieko Aizawa",
     "venue": "Bard College Conservatory",
@@ -3444,7 +3276,7 @@
     "free": true
   },
   {
-    "id": 288,
+    "id": 274,
     "date": "2026-12-11",
     "title": "Friday, December 11, 2026The Jazz Room, Blum N211, 7:30 pmCult Classics- Weekly Movie Screening",
     "venue": "Bard College Conservatory",
@@ -3456,7 +3288,7 @@
     "free": true
   },
   {
-    "id": 289,
+    "id": 275,
     "date": "2026-12-11",
     "title": "Friday, December 11, 2026SMOG, 8 pm \u2013 1 amContemporary Jazz Composers",
     "venue": "Bard College Conservatory",
@@ -3468,7 +3300,7 @@
     "free": true
   },
   {
-    "id": 290,
+    "id": 276,
     "date": "2026-12-12",
     "title": "TAPERS CHOICE",
     "venue": "Tubby's",
@@ -3480,7 +3312,7 @@
     "free": false
   },
   {
-    "id": 291,
+    "id": 277,
     "date": "2026-12-12",
     "title": "Hanukkah Special with Michael Winograd & the Honorable Mentshn",
     "venue": "The Falcon",
@@ -3492,7 +3324,7 @@
     "free": false
   },
   {
-    "id": 292,
+    "id": 278,
     "date": "2026-12-12",
     "title": "DIY Kingston Presents: Syncope, Hide and Shine, Photon Beam",
     "venue": "Keegan Ales",
@@ -3504,7 +3336,7 @@
     "free": true
   },
   {
-    "id": 293,
+    "id": 279,
     "date": "2026-12-12",
     "title": "T4T Mixer",
     "venue": "Unicorn Bar",
@@ -3516,7 +3348,7 @@
     "free": false
   },
   {
-    "id": 294,
+    "id": 280,
     "date": "2026-12-12",
     "title": "DYKETACTICS: All Vinyl Brazilian, House, Electronic Dance Party",
     "venue": "Unicorn Bar",
@@ -3528,7 +3360,7 @@
     "free": false
   },
   {
-    "id": 295,
+    "id": 281,
     "date": "2026-12-12",
     "title": "Souls United Gospel Choir and Community Party",
     "venue": "Tompkins Corners Cultural Center",
@@ -3540,7 +3372,7 @@
     "free": false
   },
   {
-    "id": 296,
+    "id": 282,
     "date": "2026-12-12",
     "title": "Taper\u2019s Choice at Tubby\u2019s",
     "venue": "Tubby\u2019s",
@@ -3552,7 +3384,7 @@
     "free": false
   },
   {
-    "id": 297,
+    "id": 283,
     "date": "2026-12-12",
     "title": "Holiday Performance with the Woodstock Brass Quintet",
     "venue": "Town of Ulster Library",
@@ -3564,7 +3396,7 @@
     "free": false
   },
   {
-    "id": 298,
+    "id": 284,
     "date": "2026-12-12",
     "title": "Rachael & Vilray w/ Taylor Ashton at TEMPO \u2013 Kingston, NY",
     "venue": "Tempo Arts",
@@ -3576,7 +3408,7 @@
     "free": false
   },
   {
-    "id": 299,
+    "id": 285,
     "date": "2026-12-12",
     "title": "Hudson Valley Gay Soccer Winter Fundraiser",
     "venue": "Rough Draft Bar & Books",
@@ -3588,11 +3420,11 @@
     "free": false
   },
   {
-    "id": 300,
+    "id": 286,
     "date": "2026-12-12",
     "title": "Levin/McNeal/Siegel",
     "venue": "Lydia's Cafe",
-    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
+    "venueUrl": "https://www.rehercenter.org",
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.google.com/?q=Lydia%27s%20Cafe%20Kingston%2C%20NY",
     "time": "7:00 pm",
@@ -3600,7 +3432,7 @@
     "free": false
   },
   {
-    "id": 301,
+    "id": 287,
     "date": "2026-12-12",
     "title": "Alex Koi \u00d7 Kirin McElwain12 Dec. 2026",
     "venue": "KinoSaito",
@@ -3612,7 +3444,7 @@
     "free": false
   },
   {
-    "id": 302,
+    "id": 288,
     "date": "2026-12-12",
     "title": "Sloan Wainwright & Friends 28th Annual Holiday Celebration!",
     "venue": "Towne Crier Caf\u00e9",
@@ -3624,7 +3456,7 @@
     "free": false
   },
   {
-    "id": 303,
+    "id": 289,
     "date": "2026-12-12",
     "title": "Vito Petroccitto \u2013 Salon Stage",
     "venue": "Towne Crier Caf\u00e9",
@@ -3636,7 +3468,7 @@
     "free": false
   },
   {
-    "id": 304,
+    "id": 290,
     "date": "2026-12-12",
     "title": "Saturday, December 12, 2026Memorial Hall (Old Gym), 1\u20133 pmJust Call It Nature: 2026 Fall Senior Dance Concert",
     "venue": "Bard College Conservatory",
@@ -3648,7 +3480,7 @@
     "free": true
   },
   {
-    "id": 305,
+    "id": 291,
     "date": "2026-12-12",
     "title": "Holiday Sing a long with The CREEKS",
     "venue": "The Half Moon",
@@ -3660,7 +3492,7 @@
     "free": false
   },
   {
-    "id": 306,
+    "id": 292,
     "date": "2026-12-13",
     "title": "Jeremy Baum Trio: Charlie \"Baum\" Christmas",
     "venue": "The Falcon",
@@ -3672,7 +3504,7 @@
     "free": false
   },
   {
-    "id": 307,
+    "id": 293,
     "date": "2026-12-13",
     "title": "Irish Music Sessions",
     "venue": "Keegan Ales",
@@ -3684,7 +3516,7 @@
     "free": true
   },
   {
-    "id": 308,
+    "id": 294,
     "date": "2026-12-13",
     "title": "An Evening of Community, Connection, and Healingwith Alison Jolicoeur and Chris Toland",
     "venue": "Tompkins Corners Cultural Center",
@@ -3696,11 +3528,11 @@
     "free": false
   },
   {
-    "id": 309,
+    "id": 295,
     "date": "2026-12-13",
     "title": "DCxPC Live Punk Benefit for Chris for New Prosthetic Leg",
     "venue": "Snapper Magee's",
-    "venueUrl": "https://www.rehercenter.org",
+    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
     "location": "Hudson, NY",
     "mapsUrl": "https://maps.google.com/?q=Snapper%20Magee%27s%20Hudson%2C%20NY",
     "time": "4:00 pm",
@@ -3708,7 +3540,7 @@
     "free": false
   },
   {
-    "id": 310,
+    "id": 296,
     "date": "2026-12-13",
     "title": "Music Cottage Holiday Showcase",
     "venue": "Towne Crier Caf\u00e9",
@@ -3720,7 +3552,7 @@
     "free": false
   },
   {
-    "id": 311,
+    "id": 297,
     "date": "2026-12-13",
     "title": "Brunch with Marji Zintz & Mike LaRocco \u2013 Salon Stage",
     "venue": "Towne Crier Caf\u00e9",
@@ -3732,7 +3564,7 @@
     "free": false
   },
   {
-    "id": 312,
+    "id": 298,
     "date": "2026-12-13",
     "title": "Sunday, December 13, 2026Sawkill Coffee House, 11 am \u2013 1 pmGilbert Otten senior concert",
     "venue": "Bard College Conservatory",
@@ -3744,7 +3576,7 @@
     "free": true
   },
   {
-    "id": 313,
+    "id": 299,
     "date": "2026-12-14",
     "title": "Monday, December 14, 2026Bertelsmann Campus Center, George Ball Lounge, 6\u20137 pmBard Gamelan Fall concert",
     "venue": "Bard College Conservatory",
@@ -3756,7 +3588,7 @@
     "free": true
   },
   {
-    "id": 314,
+    "id": 300,
     "date": "2026-12-15",
     "title": "NOELE FLOWERS + JESSE IN GREY",
     "venue": "Tubby's",
@@ -3768,7 +3600,7 @@
     "free": false
   },
   {
-    "id": 315,
+    "id": 301,
     "date": "2026-12-15",
     "title": "Tuesday, December 15, 2026Hegeman 105 & Hegeman 107, 7\u20139 pmDouble Bass Studio Recital: Featuring the students of Satoshi Okamoto",
     "venue": "Bard College Conservatory",
@@ -3780,7 +3612,7 @@
     "free": true
   },
   {
-    "id": 316,
+    "id": 302,
     "date": "2026-12-16",
     "title": "The Underground Blues Jam | Hosted by Karl Allweier",
     "venue": "The Falcon",
@@ -3792,7 +3624,19 @@
     "free": false
   },
   {
-    "id": 317,
+    "id": 303,
+    "date": "2026-12-16",
+    "title": "Unicorn Bar presents: OPEN STAGE 6.0",
+    "venue": "Unicorn Bar",
+    "venueUrl": "https://unicornkingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
+    "time": "8:00 pm",
+    "price": "See website",
+    "free": false
+  },
+  {
+    "id": 304,
     "date": "2026-12-16",
     "title": "The Sweetback Sisters Country Christmas Sing Along Spectacular",
     "venue": "Tempo Arts",
@@ -3804,7 +3648,7 @@
     "free": false
   },
   {
-    "id": 318,
+    "id": 305,
     "date": "2026-12-16",
     "title": "Tuesday, December 15, 2026Blum N211, the Jazz room, 8 pmAcupuncture @ Bard",
     "venue": "Bard College Conservatory",
@@ -3816,7 +3660,7 @@
     "free": true
   },
   {
-    "id": 319,
+    "id": 306,
     "date": "2026-12-16",
     "title": "Wednesday, December 16, 2026Hegeman 105 & Hegeman 107, 7\u20139 pmThe Georgian Choir winter concert",
     "venue": "Bard College Conservatory",
@@ -3828,7 +3672,7 @@
     "free": true
   },
   {
-    "id": 320,
+    "id": 307,
     "date": "2026-12-17",
     "title": "Jeremy Baum Trio: Charlie \"Baum\" Christmas",
     "venue": "The Falcon",
@@ -3840,7 +3684,7 @@
     "free": false
   },
   {
-    "id": 321,
+    "id": 308,
     "date": "2026-12-17",
     "title": "Mike & Pete \u2013 An Irish Christmas",
     "venue": "Keegan Ales",
@@ -3852,7 +3696,7 @@
     "free": true
   },
   {
-    "id": 322,
+    "id": 309,
     "date": "2026-12-17",
     "title": "OUTLAW COUNTRY KINGSTON: A Pop-Up Dance Party!",
     "venue": "Unicorn Bar",
@@ -3864,7 +3708,7 @@
     "free": false
   },
   {
-    "id": 323,
+    "id": 310,
     "date": "2026-12-17",
     "title": "Into the Ice with Seamus Egan and Maeve Gilchrist",
     "venue": "Tempo Arts",
@@ -3876,7 +3720,7 @@
     "free": false
   },
   {
-    "id": 324,
+    "id": 311,
     "date": "2026-12-18",
     "title": "SPIRAL EDITIONS ZINE FAIR! + DREAMHOUSE RELEASE",
     "venue": "Tubby's",
@@ -3888,7 +3732,7 @@
     "free": false
   },
   {
-    "id": 325,
+    "id": 312,
     "date": "2026-12-18",
     "title": "Collazo Christmas @ The Falcon Benefit",
     "venue": "The Falcon",
@@ -3900,7 +3744,7 @@
     "free": false
   },
   {
-    "id": 326,
+    "id": 313,
     "date": "2026-12-18",
     "title": "Billy Riker & Ramona Lane Christmas Party",
     "venue": "Keegan Ales",
@@ -3912,7 +3756,7 @@
     "free": true
   },
   {
-    "id": 327,
+    "id": 314,
     "date": "2026-12-18",
     "title": "TODD ALSUP\u00e2\u0080\u0099S Piano Bar",
     "venue": "Unicorn Bar",
@@ -3924,7 +3768,7 @@
     "free": false
   },
   {
-    "id": 328,
+    "id": 315,
     "date": "2026-12-18",
     "title": "Strangehouse presents: NIGHTWAVE with DJ TRYST",
     "venue": "Unicorn Bar",
@@ -3936,7 +3780,7 @@
     "free": false
   },
   {
-    "id": 329,
+    "id": 316,
     "date": "2026-12-18",
     "title": "The Putnam ChoraleSongs of the Season",
     "venue": "Tompkins Corners Cultural Center",
@@ -3948,7 +3792,7 @@
     "free": false
   },
   {
-    "id": 330,
+    "id": 317,
     "date": "2026-12-18",
     "title": "KZE Holiday Benefit Concert for CPCA",
     "venue": "Tempo Arts",
@@ -3960,7 +3804,7 @@
     "free": false
   },
   {
-    "id": 331,
+    "id": 318,
     "date": "2026-12-18",
     "title": "LOTUS Santana Tribute",
     "venue": "Towne Crier Caf\u00e9",
@@ -3972,7 +3816,7 @@
     "free": false
   },
   {
-    "id": 332,
+    "id": 319,
     "date": "2026-12-18",
     "title": "lover\u2019s lounge (Membership Required)",
     "venue": "Love, Velma",
@@ -3984,7 +3828,7 @@
     "free": false
   },
   {
-    "id": 333,
+    "id": 320,
     "date": "2026-12-19",
     "title": "Spencer Zahn presents Vince Guaraldi's A Charlie Brown Christmas",
     "venue": "Tubby's",
@@ -3996,7 +3840,7 @@
     "free": false
   },
   {
-    "id": 334,
+    "id": 321,
     "date": "2026-12-19",
     "title": "The Ed Palermo Big Band",
     "venue": "The Falcon",
@@ -4008,7 +3852,19 @@
     "free": false
   },
   {
-    "id": 335,
+    "id": 322,
+    "date": "2026-12-19",
+    "title": "Soul Purpose",
+    "venue": "Keegan Ales",
+    "venueUrl": "https://www.keeganales.com/event/soul-purpose/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=20+Saint+James+Street+Kingston+NY",
+    "time": "8:00 pm",
+    "price": "Free",
+    "free": true
+  },
+  {
+    "id": 323,
     "date": "2026-12-19",
     "title": "Leather Fetish Night",
     "venue": "Unicorn Bar",
@@ -4020,7 +3876,7 @@
     "free": false
   },
   {
-    "id": 336,
+    "id": 324,
     "date": "2026-12-19",
     "title": "Unicorn Bar presents: DJ Patrick Kyle's DIRTY DISCO",
     "venue": "Unicorn Bar",
@@ -4032,11 +3888,11 @@
     "free": false
   },
   {
-    "id": 337,
+    "id": 325,
     "date": "2026-12-19",
     "title": "Jessica Lynn\u2019s \u2013 A Very Merry Classic Christmas",
     "venue": "Ulster Performing Arts Center (UPAC)",
-    "venueUrl": "https://www.rehercenter.org",
+    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.google.com/?q=Ulster%20Performing%20Arts%20Center%20%28UPAC%29%20Kingston%2C%20NY",
     "time": "7:00 pm",
@@ -4044,7 +3900,7 @@
     "free": false
   },
   {
-    "id": 338,
+    "id": 326,
     "date": "2026-12-19",
     "title": "Slambovian Circus of Dreams: \u2018A Very Slambovian Christmas\u2019",
     "venue": "Towne Crier Caf\u00e9",
@@ -4056,7 +3912,7 @@
     "free": false
   },
   {
-    "id": 339,
+    "id": 327,
     "date": "2026-12-20",
     "title": "CLOSED",
     "venue": "Tubby's",
@@ -4068,7 +3924,7 @@
     "free": false
   },
   {
-    "id": 340,
+    "id": 328,
     "date": "2026-12-20",
     "title": "The Analog Jazz Orchestra\u2019s \u201cChristmas Swing-A-Long\u201d",
     "venue": "The Falcon",
@@ -4080,7 +3936,7 @@
     "free": false
   },
   {
-    "id": 341,
+    "id": 329,
     "date": "2026-12-20",
     "title": "A Golden Girls Drag Show: Sophia Got Run Over by a Reindeer!",
     "venue": "Unicorn Bar",
@@ -4092,7 +3948,7 @@
     "free": false
   },
   {
-    "id": 342,
+    "id": 330,
     "date": "2026-12-20",
     "title": "The Costellos Annual Christmas Show with special guests",
     "venue": "Towne Crier Caf\u00e9",
@@ -4104,7 +3960,7 @@
     "free": false
   },
   {
-    "id": 343,
+    "id": 331,
     "date": "2026-12-24",
     "title": "Closed on Christmas and Christmas Eve",
     "venue": "The Falcon",
@@ -4116,7 +3972,7 @@
     "free": false
   },
   {
-    "id": 344,
+    "id": 332,
     "date": "2026-12-26",
     "title": "Bruce Katz Band",
     "venue": "The Falcon",
@@ -4128,7 +3984,7 @@
     "free": false
   },
   {
-    "id": 345,
+    "id": 333,
     "date": "2026-12-26",
     "title": "Aztec Two-Step 2.0",
     "venue": "Towne Crier Caf\u00e9",
@@ -4140,7 +3996,7 @@
     "free": false
   },
   {
-    "id": 346,
+    "id": 334,
     "date": "2026-12-27",
     "title": "Jerry Vivino\u2019s Jingle Bell Jazz Holiday Show",
     "venue": "The Falcon",
@@ -4152,7 +4008,7 @@
     "free": false
   },
   {
-    "id": 347,
+    "id": 335,
     "date": "2026-12-29",
     "title": "BACKROOM DJ NIGHT: PHOTAY + SAM O.B.",
     "venue": "Tubby's",
@@ -4164,7 +4020,7 @@
     "free": false
   },
   {
-    "id": 348,
+    "id": 336,
     "date": "2026-12-29",
     "title": "Low Cut Connie",
     "venue": "Assembly Kingston",
@@ -4176,7 +4032,7 @@
     "free": false
   },
   {
-    "id": 349,
+    "id": 337,
     "date": "2026-12-30",
     "title": "BEL & STEPHEN BIRTHDAY DJ EXTRAVAGANZA (FREE)",
     "venue": "Tubby's",
@@ -4188,7 +4044,7 @@
     "free": true
   },
   {
-    "id": 350,
+    "id": 338,
     "date": "2026-12-30",
     "title": "Popa Chubby Band",
     "venue": "The Falcon",
@@ -4200,7 +4056,7 @@
     "free": false
   },
   {
-    "id": 351,
+    "id": 339,
     "date": "2026-12-31",
     "title": "Velvet Underground New Year's Eve with LOADED",
     "venue": "Tubby's",
@@ -4212,7 +4068,7 @@
     "free": false
   },
   {
-    "id": 352,
+    "id": 340,
     "date": "2026-12-31",
     "title": "Paper Dolls: Silver Lining",
     "venue": "Assembly Kingston",
@@ -4224,7 +4080,7 @@
     "free": false
   },
   {
-    "id": 353,
+    "id": 341,
     "date": "2026-12-31",
     "title": "The Big Takeover | New Year's Eve Show!",
     "venue": "The Falcon",
@@ -4236,7 +4092,7 @@
     "free": false
   },
   {
-    "id": 354,
+    "id": 342,
     "date": "2026-12-31",
     "title": "MIRRORBALL NYE featuring DJ Jams Bond, Unicorn Brass Band, Marvin the Professor & more!",
     "venue": "Unicorn Bar",
@@ -4248,7 +4104,7 @@
     "free": false
   },
   {
-    "id": 355,
+    "id": 343,
     "date": "2026-12-31",
     "title": "NYE Celebration w/ A Groove Gathering",
     "venue": "Lydia's Cafe",
@@ -4260,7 +4116,7 @@
     "free": false
   },
   {
-    "id": 356,
+    "id": 344,
     "date": "2026-12-31",
     "title": "New Year\u2019s Eve Celebration featuring Willa Vincitore Band, Traveling Riverside Blues Band & Route One",
     "venue": "Towne Crier Caf\u00e9",
@@ -4272,7 +4128,7 @@
     "free": false
   },
   {
-    "id": 357,
+    "id": 345,
     "date": "2026-12-31",
     "title": "New Years Eve",
     "venue": "Glen Falls House",
@@ -4284,7 +4140,7 @@
     "free": false
   },
   {
-    "id": 358,
+    "id": 346,
     "date": "2026-12-31",
     "title": "NYE f/DJ Andre Acosta (Membership Required)",
     "venue": "Love, Velma",
@@ -4296,7 +4152,7 @@
     "free": false
   },
   {
-    "id": 359,
+    "id": 347,
     "date": "2027-01-01",
     "title": "Dylan Doyle Band",
     "venue": "The Falcon",
@@ -4308,7 +4164,7 @@
     "free": false
   },
   {
-    "id": 360,
+    "id": 348,
     "date": "2027-01-01",
     "title": "Buffalo Stack featuring Andy Stack",
     "venue": "Towne Crier Caf\u00e9",
@@ -4320,7 +4176,7 @@
     "free": false
   },
   {
-    "id": 361,
+    "id": 349,
     "date": "2027-01-02",
     "title": "Kevin Farley",
     "venue": "Assembly Kingston",
@@ -4332,7 +4188,7 @@
     "free": false
   },
   {
-    "id": 362,
+    "id": 350,
     "date": "2027-01-02",
     "title": "Little Lies \u2013 A Tribute to Fleetwood Mac",
     "venue": "Towne Crier Caf\u00e9",
@@ -4344,7 +4200,7 @@
     "free": false
   },
   {
-    "id": 363,
+    "id": 351,
     "date": "2027-01-07",
     "title": "M0NOGAMY + ELSA JOINER + HERE JENNY",
     "venue": "Tubby's",
@@ -4356,7 +4212,7 @@
     "free": false
   },
   {
-    "id": 364,
+    "id": 352,
     "date": "2027-01-08",
     "title": "SPAIN + TV SLEEP + BRUISE BATH",
     "venue": "Tubby's",
@@ -4368,7 +4224,7 @@
     "free": false
   },
   {
-    "id": 365,
+    "id": 353,
     "date": "2027-01-08",
     "title": "Robert Hill Band with Kanoa Sims; also Joe Duraes & The Skills",
     "venue": "Towne Crier Caf\u00e9",
@@ -4380,7 +4236,7 @@
     "free": false
   },
   {
-    "id": 366,
+    "id": 354,
     "date": "2027-01-08",
     "title": "Dinner with Elvis",
     "venue": "Glen Falls House",
@@ -4392,7 +4248,7 @@
     "free": false
   },
   {
-    "id": 367,
+    "id": 355,
     "date": "2027-01-09",
     "title": "CLIFFORD TURNS 50 with SAMARA LUBELSKI / BILL NACE (DUO) and PST Trio (Plump / Sargent / Turco)",
     "venue": "Tubby's",
@@ -4404,7 +4260,7 @@
     "free": true
   },
   {
-    "id": 368,
+    "id": 356,
     "date": "2027-01-09",
     "title": "Forever Simon and Garfunkel \u2013 A Tribute",
     "venue": "Towne Crier Caf\u00e9",
@@ -4416,7 +4272,7 @@
     "free": false
   },
   {
-    "id": 369,
+    "id": 357,
     "date": "2027-01-13",
     "title": "DAVE SCANLON + MICHAEL BEHARIE + NICHOLAS MERZ",
     "venue": "Tubby's",
@@ -4428,7 +4284,7 @@
     "free": false
   },
   {
-    "id": 370,
+    "id": 358,
     "date": "2027-01-14",
     "title": "CUMBIA NIGHT: CHICHA LIBRE",
     "venue": "Tubby's",
@@ -4440,9 +4296,9 @@
     "free": false
   },
   {
-    "id": 371,
+    "id": 359,
     "date": "2027-01-15",
-    "title": "DATACHOIR + CAITHLIN DE MARRAIS + HOLOTYPES",
+    "title": "CAITHLIN DE MARRAIS + HOLOTYPES + DATACHOIR",
     "venue": "Tubby's",
     "venueUrl": "https://www.tubbyskingston.com/calendar/datachoir-caithlin-de-marrais-holotypes",
     "location": "Kingston, NY",
@@ -4452,7 +4308,19 @@
     "free": false
   },
   {
-    "id": 372,
+    "id": 360,
+    "date": "2027-01-15",
+    "title": "Slam Allen Band",
+    "venue": "Towne Crier Caf\u00e9",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "time": "8:00 pm",
+    "price": "See website",
+    "free": false
+  },
+  {
+    "id": 361,
     "date": "2027-01-16",
     "title": "DOGO DU TOGO AND THE ALAGAA BEAT BAND",
     "venue": "Tubby's",
@@ -4464,7 +4332,7 @@
     "free": false
   },
   {
-    "id": 373,
+    "id": 362,
     "date": "2027-01-16",
     "title": "Las Migas",
     "venue": "Assembly Kingston",
@@ -4476,7 +4344,7 @@
     "free": false
   },
   {
-    "id": 374,
+    "id": 363,
     "date": "2027-01-22",
     "title": "Goth Night: ANCIENT MY ENEMY + ICEBLYNK with DJs MIDNA MAYHEM & ADORE ME",
     "venue": "Tubby's",
@@ -4488,7 +4356,7 @@
     "free": false
   },
   {
-    "id": 375,
+    "id": 364,
     "date": "2027-01-23",
     "title": "SALSA NIGHT: CHEO Y LOS CONSENTIDOS DE LA CASA",
     "venue": "Tubby's",
@@ -4500,7 +4368,7 @@
     "free": false
   },
   {
-    "id": 376,
+    "id": 365,
     "date": "2027-01-29",
     "title": "WYGALATOR (RECORD RELEASE) + JEM VIOLET",
     "venue": "Tubby's",
@@ -4512,7 +4380,7 @@
     "free": false
   },
   {
-    "id": 377,
+    "id": 366,
     "date": "2027-01-30",
     "title": "HUSH WOODS + EASY SWEETHEART",
     "venue": "Tubby's",
@@ -4524,7 +4392,7 @@
     "free": false
   },
   {
-    "id": 378,
+    "id": 367,
     "date": "2027-02-04",
     "title": "TARA CLERKIN TRIO",
     "venue": "Tubby's",
@@ -4536,7 +4404,7 @@
     "free": false
   },
   {
-    "id": 379,
+    "id": 368,
     "date": "2027-02-09",
     "title": "BLACK LIPS + DREAM PONY",
     "venue": "Tubby's",
@@ -4548,7 +4416,7 @@
     "free": false
   },
   {
-    "id": 380,
+    "id": 369,
     "date": "2027-02-10",
     "title": "BLACK LIPS + PLEASURE DOME",
     "venue": "Tubby's",
@@ -4560,7 +4428,7 @@
     "free": false
   },
   {
-    "id": 381,
+    "id": 370,
     "date": "2027-02-11",
     "title": "Adult DVD",
     "venue": "Tubby's",
@@ -4572,11 +4440,11 @@
     "free": false
   },
   {
-    "id": 382,
+    "id": 371,
     "date": "2027-02-13",
     "title": "Alentine\u2019s Day at UPAC",
     "venue": "Ulster Performing Arts Center (UPAC)",
-    "venueUrl": "https://www.ulstersavings.com/personal/loans/First-Time-Homebuyers-Savers/",
+    "venueUrl": "https://www.rehercenter.org",
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.google.com/?q=Ulster%20Performing%20Arts%20Center%20%28UPAC%29%20Kingston%2C%20NY",
     "time": "12:00 am",
@@ -4584,7 +4452,7 @@
     "free": false
   },
   {
-    "id": 383,
+    "id": 372,
     "date": "2027-02-13",
     "title": "Lady moon & the Eclipse (Membership Required)",
     "venue": "Love, Velma",
@@ -4596,7 +4464,7 @@
     "free": false
   },
   {
-    "id": 384,
+    "id": 373,
     "date": "2027-02-14",
     "title": "Onslaught w/ Profanatica + Void at Assembly",
     "venue": "Assembly Kingston",
@@ -4608,7 +4476,7 @@
     "free": false
   },
   {
-    "id": 385,
+    "id": 374,
     "date": "2027-02-15",
     "title": "Onslaught",
     "venue": "Assembly Kingston",
@@ -4620,7 +4488,7 @@
     "free": false
   },
   {
-    "id": 386,
+    "id": 375,
     "date": "2027-02-19",
     "title": "THE BODY & CEL GENESIS",
     "venue": "Tubby's",
@@ -4632,7 +4500,7 @@
     "free": false
   },
   {
-    "id": 387,
+    "id": 376,
     "date": "2027-02-27",
     "title": "Sal Valentinetti",
     "venue": "Assembly Kingston",
@@ -4644,7 +4512,7 @@
     "free": false
   },
   {
-    "id": 388,
+    "id": 377,
     "date": "2027-02-27",
     "title": "Sal Valentinetti w/ Ginger Winn + Kat James at Assembly \u2013 Kingston, NY",
     "venue": "Assembly Kingston",
@@ -4656,7 +4524,7 @@
     "free": false
   },
   {
-    "id": 389,
+    "id": 378,
     "date": "2027-03-02",
     "title": "JONATHAN RICHMAN featuring TOMMY LARKINS on the drums at Unicorn Bar - 3 Nights!",
     "venue": "Unicorn Bar",
@@ -4668,7 +4536,7 @@
     "free": false
   },
   {
-    "id": 390,
+    "id": 379,
     "date": "2027-03-05",
     "title": "Ladysmith Black Mambazo",
     "venue": "Assembly Kingston",
@@ -4680,7 +4548,7 @@
     "free": false
   },
   {
-    "id": 391,
+    "id": 380,
     "date": "2027-03-07",
     "title": "C\u00e9cilia - Qu\u00e9b\u00e9cois TrioCeltic and Trad MusicTICKETS WILL BE AVAILABLE AT THE DOOR.",
     "venue": "Tompkins Corners Cultural Center",
@@ -4692,7 +4560,7 @@
     "free": false
   },
   {
-    "id": 392,
+    "id": 381,
     "date": "2027-03-08",
     "title": "Bruce Foley & John NolanCelebrating Irish Heritage Month",
     "venue": "Tompkins Corners Cultural Center",
@@ -4704,7 +4572,7 @@
     "free": false
   },
   {
-    "id": 393,
+    "id": 382,
     "date": "2027-03-09",
     "title": "A Celtic Celebrationwith Liz Hanley, Jefferson Hamer and the TC Ceili Band",
     "venue": "Tompkins Corners Cultural Center",
@@ -4716,7 +4584,7 @@
     "free": false
   },
   {
-    "id": 394,
+    "id": 383,
     "date": "2027-03-10",
     "title": "Jerron Paxton + Dennis Lichtman",
     "venue": "Tompkins Corners Cultural Center",
@@ -4728,7 +4596,7 @@
     "free": false
   },
   {
-    "id": 395,
+    "id": 384,
     "date": "2027-03-13",
     "title": "Land of Talk & Soak",
     "venue": "Assembly Kingston",
@@ -4740,7 +4608,7 @@
     "free": false
   },
   {
-    "id": 396,
+    "id": 385,
     "date": "2027-03-13",
     "title": "Bruce Foley and John NolanBack by Popular Demand!",
     "venue": "Tompkins Corners Cultural Center",
@@ -4752,7 +4620,7 @@
     "free": false
   },
   {
-    "id": 397,
+    "id": 386,
     "date": "2027-03-15",
     "title": "ROSE CITY BAND + GLYDERS",
     "venue": "Tubby's",
@@ -4764,7 +4632,7 @@
     "free": false
   },
   {
-    "id": 398,
+    "id": 387,
     "date": "2027-03-19",
     "title": "DUG",
     "venue": "Tubby's",
@@ -4776,7 +4644,7 @@
     "free": false
   },
   {
-    "id": 399,
+    "id": 388,
     "date": "2027-03-19",
     "title": "Heron Valley",
     "venue": "Tompkins Corners Cultural Center",
@@ -4788,7 +4656,7 @@
     "free": false
   },
   {
-    "id": 400,
+    "id": 389,
     "date": "2027-03-20",
     "title": "Fred thomas of the jbs (Membership Required)",
     "venue": "Love, Velma",
@@ -4800,7 +4668,7 @@
     "free": false
   },
   {
-    "id": 401,
+    "id": 390,
     "date": "2027-03-21",
     "title": "HildalandA captivating fusion of folk traditions",
     "venue": "Tompkins Corners Cultural Center",
@@ -4812,7 +4680,7 @@
     "free": false
   },
   {
-    "id": 402,
+    "id": 391,
     "date": "2027-03-23",
     "title": "THIS IS THE KIT",
     "venue": "Tubby's",
@@ -4824,7 +4692,7 @@
     "free": false
   },
   {
-    "id": 403,
+    "id": 392,
     "date": "2027-03-24",
     "title": "RYLEY WALKER",
     "venue": "Tubby's",
@@ -4836,7 +4704,7 @@
     "free": false
   },
   {
-    "id": 404,
+    "id": 393,
     "date": "2027-03-24",
     "title": "Aoife Scott",
     "venue": "Tompkins Corners Cultural Center",
@@ -4848,7 +4716,7 @@
     "free": false
   },
   {
-    "id": 405,
+    "id": 394,
     "date": "2027-04-01",
     "title": "Samoa Wilson",
     "venue": "Tompkins Corners Cultural Center",
@@ -4860,7 +4728,7 @@
     "free": false
   },
   {
-    "id": 406,
+    "id": 395,
     "date": "2027-04-05",
     "title": "Rob Flax's Boom Chick TrioRagtime, Blues, and Songs of the \u201820s",
     "venue": "Tompkins Corners Cultural Center",
@@ -4872,7 +4740,7 @@
     "free": false
   },
   {
-    "id": 407,
+    "id": 396,
     "date": "2027-04-08",
     "title": "ORU\u00c3",
     "venue": "Tubby's",
@@ -4884,7 +4752,7 @@
     "free": false
   },
   {
-    "id": 408,
+    "id": 397,
     "date": "2027-04-11",
     "title": "ALEX CAMERON",
     "venue": "Tubby's",
@@ -4896,7 +4764,7 @@
     "free": false
   },
   {
-    "id": 409,
+    "id": 398,
     "date": "2027-04-13",
     "title": "Mike + Ruthy\u200b(of the Mammals)Americana from alt-country to folk to bluegrass",
     "venue": "Tompkins Corners Cultural Center",
@@ -4908,7 +4776,7 @@
     "free": false
   },
   {
-    "id": 410,
+    "id": 399,
     "date": "2027-04-14",
     "title": "Nicolas Babineau & Alexis ChartrandQu\u00e9b\u00e9cois Concert",
     "venue": "Tompkins Corners Cultural Center",
@@ -4920,7 +4788,7 @@
     "free": false
   },
   {
-    "id": 411,
+    "id": 400,
     "date": "2027-04-18",
     "title": "Too BlueOriginal Bluegrass and Swing",
     "venue": "Tompkins Corners Cultural Center",
@@ -4932,7 +4800,7 @@
     "free": false
   },
   {
-    "id": 412,
+    "id": 401,
     "date": "2027-04-19",
     "title": "On the TrailModern Bluegrass Quartet",
     "venue": "Tompkins Corners Cultural Center",
@@ -4944,7 +4812,7 @@
     "free": false
   },
   {
-    "id": 413,
+    "id": 402,
     "date": "2027-04-24",
     "title": "Dirty Projectors (solo)",
     "venue": "Assembly Kingston",
@@ -4956,7 +4824,7 @@
     "free": false
   },
   {
-    "id": 414,
+    "id": 403,
     "date": "2027-04-24",
     "title": "Big Lazy (Membership Required)",
     "venue": "Love, Velma",
@@ -4968,7 +4836,7 @@
     "free": false
   },
   {
-    "id": 415,
+    "id": 404,
     "date": "2027-04-26",
     "title": "One Earth So Green and RoundWith Lydia Adams Davis",
     "venue": "Tompkins Corners Cultural Center",
@@ -4980,7 +4848,7 @@
     "free": false
   },
   {
-    "id": 416,
+    "id": 405,
     "date": "2027-04-29",
     "title": "Foy Vance World Tour | 2026 & 2027",
     "venue": "Levon Helm Studios",
@@ -4992,7 +4860,7 @@
     "free": false
   },
   {
-    "id": 417,
+    "id": 406,
     "date": "2027-04-29",
     "title": "Cortlandt String Quartet Traditional and contemporary classical chamber music",
     "venue": "Tompkins Corners Cultural Center",
@@ -5004,7 +4872,7 @@
     "free": false
   },
   {
-    "id": 418,
+    "id": 407,
     "date": "2027-05-04",
     "title": "Moved Indoors\u200bPete Seeger Festival",
     "venue": "Tompkins Corners Cultural Center",
@@ -5016,7 +4884,7 @@
     "free": false
   },
   {
-    "id": 419,
+    "id": 408,
     "date": "2027-05-08",
     "title": "The Madison String Quartet\"Voices of Survival\"",
     "venue": "Tompkins Corners Cultural Center",
@@ -5028,7 +4896,7 @@
     "free": false
   },
   {
-    "id": 420,
+    "id": 409,
     "date": "2027-05-09",
     "title": "MeadowlarkSeptember 14th + 15thFor more information and to buy tickets please visit:https://meadowlarkfest.org/Meadowlark Two Day Farmers & Makers Market withVia Viaggio, Carla Colour, Steffi Snyder Art, GormKin (Sat Only), El Azteca, Cave Glow Studio, Sweet Deliverance, Monroe Jewelry, Lone Dame Vintage, LuAnne Vintage, Crispin Dopamine, The Rolling Cones, The Blissful Dragonfly (Sat Only)GratefulGemHead, Morphologically & Stone Blossom Studio",
     "venue": "Stone Ridge Orchard",
@@ -5040,7 +4908,7 @@
     "free": false
   },
   {
-    "id": 421,
+    "id": 410,
     "date": "2027-05-10",
     "title": "Ensemble SanginetoItalian Strings and Voices for World Music",
     "venue": "Tompkins Corners Cultural Center",
@@ -5052,7 +4920,7 @@
     "free": false
   },
   {
-    "id": 422,
+    "id": 411,
     "date": "2027-05-11",
     "title": "#theoutlierinnpresents\u2026 Yoga Sundays",
     "venue": "The Outlier Inn",
@@ -5064,7 +4932,7 @@
     "free": false
   },
   {
-    "id": 423,
+    "id": 412,
     "date": "2027-05-16",
     "title": "Sprig of ThatBoundary-crossing String Band",
     "venue": "Tompkins Corners Cultural Center",
@@ -5076,7 +4944,7 @@
     "free": false
   },
   {
-    "id": 424,
+    "id": 413,
     "date": "2027-05-17",
     "title": "Tim Eriksen Concert - 7:30",
     "venue": "Tompkins Corners Cultural Center",
@@ -5088,7 +4956,7 @@
     "free": false
   },
   {
-    "id": 425,
+    "id": 414,
     "date": "2027-05-18",
     "title": "Circle of SongDeni Bonet to open our Circle!",
     "venue": "Tompkins Corners Cultural Center",
@@ -5100,7 +4968,7 @@
     "free": false
   },
   {
-    "id": 426,
+    "id": 415,
     "date": "2027-05-22",
     "title": "Deni Bonetwith Chris Flynn",
     "venue": "Tompkins Corners Cultural Center",
@@ -5112,7 +4980,19 @@
     "free": false
   },
   {
-    "id": 427,
+    "id": 416,
+    "date": "2027-06-03",
+    "title": "\"Out To Lunch\"Mixed styles from Bluegrass to Jazz to Celtic",
+    "venue": "Tompkins Corners Cultural Center",
+    "venueUrl": "https://www.tompkinscorners.org/music.html",
+    "location": "Putnam Valley, NY",
+    "mapsUrl": "https://maps.google.com/?q=729+Peekskill+Hollow+Rd+Putnam+Valley+NY",
+    "time": "7:30 pm",
+    "price": "$25",
+    "free": false
+  },
+  {
+    "id": 417,
     "date": "2027-09-30",
     "title": "Los Vega Son Jarocho with Pulso de Barro",
     "venue": "Tempo Arts",
