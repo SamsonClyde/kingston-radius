@@ -37555,5 +37555,19 @@
     "price": "$30",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796470170831,
+    "title": "Outlaw Country Kingston",
+    "date": "2026-12-17",
+    "time": "19:00",
+    "venue": "Unicorn Bar",
+    "venueUrl": "https://unicornkingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xxU8VCyMJjTQ4nEY8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796470168922-images.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
