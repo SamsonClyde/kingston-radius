@@ -148,10 +148,6 @@
     "status": "rejected",
     "hiddenAt": 1786963910184
   },
-  "Assembly Kingston||2026-12-05||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787020676559
-  },
   "Assembly Kingston||2026-12-08||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1787020680726
@@ -766,10 +762,6 @@
     "status": "rejected",
     "hiddenAt": 1789478314511
   },
-  "The Egg||2026-12-05||16:00": {
-    "status": "rejected",
-    "hiddenAt": 1789480445015
-  },
   "The Egg||2026-12-19||20:00": {
     "status": "rejected",
     "hiddenAt": 1789480460630
@@ -1141,10 +1133,6 @@
   "Daryl's House Club||2027-01-03||19:00": {
     "status": "rejected",
     "hiddenAt": 1792539548328
-  },
-  "Assembly Kingston||2026-12-05||11:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1792632642450
   },
   "Bard College Conservatory||2026-10-27||19:30": "approved",
   "The Grand||2026-12-10||": {
@@ -2200,10 +2188,6 @@
     "status": "rejected",
     "hiddenAt": 1796210247047
   },
-  "The Half Moon||2026-12-05||9:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796210329380
-  },
   "The Half Moon||2026-12-05||20:00": "approved",
   "Time & Space Limited||2026-12-04||7:00 PM": {
     "status": "rejected",
@@ -2278,10 +2262,6 @@
   "The Grand||2026-12-19||21:00": {
     "status": "rejected",
     "hiddenAt": 1796210952902
-  },
-  "Lark Hall||2026-12-05||18:00": {
-    "status": "rejected",
-    "hiddenAt": 1796212460118
   },
   "Tinker Street Tavern||2026-12-13||20:00": {
     "status": "rejected",
