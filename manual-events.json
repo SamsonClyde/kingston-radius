@@ -37723,5 +37723,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796556522661,
+    "title": "Driftwood Chorus Winter Concert",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "venue": "Morton Memorial Library",
+    "venueUrl": "https://www.facebook.com/MortonMemorialLibraryRhinecliff/",
+    "location": "Rhinecliff, NY",
+    "mapsUrl": "https://maps.app.goo.gl/PPcRgVw8wmYNQGpSA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796556492782-945555797-18387315187236684-201886744437943198-n.jpg",
+    "price": "$15 suggested",
+    "free": false,
+    "_manual": true
   }
 ]
