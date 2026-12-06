@@ -1372,5 +1372,11 @@
     "location": "Hudson, NY",
     "mapsUrl": "https://maps.app.goo.gl/RsNfgSFzbLsyp7Fn7",
     "drive": 37
+  },
+  "Morton Memorial Library": {
+    "venueUrl": "https://www.facebook.com/MortonMemorialLibraryRhinecliff/",
+    "location": "Rhinecliff, NY",
+    "mapsUrl": "https://maps.app.goo.gl/PPcRgVw8wmYNQGpSA",
+    "drive": 0
   }
 }
