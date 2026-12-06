@@ -37751,5 +37751,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796557155061,
+    "title": "Softbits, Kiki Garland, Gray Schiller, Dani Derks",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "venue": "Wayside Cider",
+    "venueUrl": "https://www.instagram.com/wayside_cider/",
+    "location": "Andes, NY",
+    "mapsUrl": "https://maps.app.goo.gl/qcy5UCn2nmuEwn9o9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796557153622-unnamed-12.jpg",
+    "price": "$20",
+    "free": false,
+    "_manual": true
   }
 ]
