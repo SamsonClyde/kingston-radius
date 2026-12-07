@@ -2415,5 +2415,9 @@
   "Unicorn Bar||2026-12-16||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796603546828
+  },
+  "Unicorn Bar||2026-12-16||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796603549999
   }
 }
