@@ -37899,5 +37899,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796605210697,
+    "title": "Grief Group, Stroma, Anthill Annihilator, Angels on the Fourth",
+    "date": "2026-12-10",
+    "time": "",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796605207253-https-3a-2f-2fcdn.webp",
+    "price": "$11",
+    "free": false,
+    "_manual": true
   }
 ]
