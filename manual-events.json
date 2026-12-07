@@ -38012,5 +38012,19 @@
     "price": "$15+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796606125879,
+    "title": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM & RUIN, One Leg One Eye",
+    "date": "2027-03-27",
+    "time": "20:00",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796606124147-tumblr-91a43a49e1a8926d5e71a8f84a7ed70d-799a552e-1280.webp",
+    "price": "$20+",
+    "free": false,
+    "_manual": true
   }
 ]
