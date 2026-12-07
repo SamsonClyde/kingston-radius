@@ -567,10 +567,6 @@
     "status": "rejected",
     "hiddenAt": 1787669272396
   },
-  "Bardavon||2026-12-06||3:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1787699554132
-  },
   "Colony Woodstock||2026-08-26||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1787699566635
@@ -661,10 +657,6 @@
   "Assembly||2026-09-05||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1788271078974
-  },
-  "Bardavon||2026-12-06||": {
-    "status": "rejected",
-    "hiddenAt": 1788284241991
   },
   "Colony Woodstock||2026-09-02||17:30": "approved",
   "Colony Woodstock||2026-09-03||19:00": "approved",
@@ -1164,10 +1156,6 @@
     "status": "rejected",
     "hiddenAt": 1793011235215
   },
-  "Towne Crier Café||2026-12-06||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793011237473
-  },
   "The Falcon||2026-12-16||See website": {
     "status": "rejected",
     "hiddenAt": 1793109897502
@@ -1578,14 +1566,6 @@
     "status": "rejected",
     "hiddenAt": 1794657150912
   },
-  "Tempo Arts||2026-12-06||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794657160925
-  },
-  "The Falcon||2026-12-06||See website": {
-    "status": "rejected",
-    "hiddenAt": 1794657165993
-  },
   "The Falcon||2026-12-18||See website": {
     "status": "rejected",
     "hiddenAt": 1794657168416
@@ -1603,10 +1583,6 @@
     "hiddenAt": 1794657189856
   },
   "The Lace Mill||2026-11-14||15:00": "approved",
-  "The Local Saugerties||2026-12-06||": {
-    "status": "rejected",
-    "hiddenAt": 1794657323918
-  },
   "The Local Saugerties||2026-12-09||": {
     "status": "rejected",
     "hiddenAt": 1794657327814
@@ -1677,10 +1653,6 @@
     "status": "rejected",
     "hiddenAt": 1794742395372
   },
-  "St. James Methodist Church||2026-12-06||2:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794915105367
-  },
   "St. James Methodist Church||2026-12-06||14:00": "approved",
   "Tompkins Corners Cultural Center||2027-05-16||7:30 pm": {
     "status": "rejected",
@@ -1724,10 +1696,6 @@
     "status": "rejected",
     "hiddenAt": 1795001683423
   },
-  "Stissing Center||2026-12-06||3:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795001733485
-  },
   "Tempo Arts||2026-12-10||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795001765180
@@ -1755,10 +1723,6 @@
   "Towne Crier Café||2026-12-31||9:30 pm": {
     "status": "rejected",
     "hiddenAt": 1795001847844
-  },
-  "Bard College Conservatory||2026-12-06||": {
-    "status": "rejected",
-    "hiddenAt": 1795087658102
   },
   "Bard College Conservatory||2026-12-11||8:00 pm": {
     "status": "rejected",
@@ -1834,10 +1798,6 @@
   },
   "Keegan Ales||2026-12-04||20:00": "approved",
   "Keegan Ales||2026-12-05||8:00 pm": "approved",
-  "Keegan Ales||2026-12-06||2:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795605797514
-  },
   "Keegan Ales||2026-12-06||20:00": "approved",
   "Love, Velma||2026-12-18||7:00 pm": {
     "status": "rejected",
@@ -1873,10 +1833,6 @@
   "Tempo Arts||2026-12-04||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1795606525398
-  },
-  "Tempo Arts||2026-12-06||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795606531951
   },
   "Tempo Arts||2026-12-08||8:00 PM": {
     "status": "rejected",
@@ -2091,10 +2047,6 @@
     "status": "rejected",
     "hiddenAt": 1795989251381
   },
-  "Rough Draft Books||2026-12-06||5:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795989376107
-  },
   "Stissing Center||2026-11-29||": {
     "status": "rejected",
     "hiddenAt": 1795989416090
@@ -2114,10 +2066,6 @@
   "Stissing Center||2026-12-18||": {
     "status": "rejected",
     "hiddenAt": 1795989445437
-  },
-  "Towne Crier Café||2026-12-06||11:30 am": {
-    "status": "rejected",
-    "hiddenAt": 1795989448973
   },
   "Towne Crier Café||2027-01-02||8:00 pm": {
     "status": "rejected",
@@ -2201,18 +2149,6 @@
     "status": "rejected",
     "hiddenAt": 1796210477614
   },
-  "Time & Space Limited||2026-12-06||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210480974
-  },
-  "Time & Space Limited||2026-12-06||3:45 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210483702
-  },
-  "Time & Space Limited||2026-12-06||1:45 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210486031
-  },
   "Time & Space Limited||2026-12-07||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796210488877
@@ -2270,10 +2206,6 @@
   "Tinker Street Tavern||2026-12-20||20:00": {
     "status": "rejected",
     "hiddenAt": 1796296667822
-  },
-  "Arts Society of Kingston (ASK)||2026-12-06||7:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796297399591
   },
   "Assembly Kingston||2027-01-02||7:00 pm": {
     "status": "rejected",
