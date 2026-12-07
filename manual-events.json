@@ -37998,5 +37998,19 @@
     "price": "$25",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796606036394,
+    "title": "Temple of Bones, Intrusive, Skull Mason, Pawn of Shame",
+    "date": "2027-01-23",
+    "time": "19:30",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796606033057-https-3a-2f-2fcdn-8.webp",
+    "price": "$15+",
+    "free": false,
+    "_manual": true
   }
 ]
