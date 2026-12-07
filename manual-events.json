@@ -31621,7 +31621,7 @@
   },
   {
     "id": 1793880081827,
-    "title": "Upstate Family Band",
+    "title": "Upstate Family Band, DJ Tryst",
     "date": "2026-12-31",
     "time": "19:30",
     "venue": "Pearl Moon",
@@ -31631,7 +31631,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1793880075544-w926-20.jpeg",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1793880121673,
