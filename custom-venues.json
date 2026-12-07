@@ -1390,5 +1390,11 @@
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.app.goo.gl/priDUhzF3JAGKYEs7",
     "drive": 5
+  },
+  "CITIOT": {
+    "venueUrl": "https://www.instagram.com/nycitiot/",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/TToE57Q13gMeCFHr9",
+    "drive": 29
   }
 }
