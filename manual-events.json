@@ -37871,5 +37871,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796604869260,
+    "title": "Sir Echo",
+    "date": "2026-12-11",
+    "time": "17:00",
+    "venue": "Zumies",
+    "venueUrl": "https://www.instagram.com/sirechoband/",
+    "location": "Middletown, NY",
+    "mapsUrl": "https://maps.app.goo.gl/vThvW9YQHSaJ1ou96",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796604861650-unnamed-5.jpg",
+    "price": "free",
+    "free": false,
+    "_manual": true
   }
 ]
