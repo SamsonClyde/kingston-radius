@@ -38209,5 +38209,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796650626442,
+    "title": "Piano Parlor",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "venue": "Avalon Lounge",
+    "venueUrl": "https://www.theavalonlounge.com/show-calendar",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KxKYfY86NzkhCB4K6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796650624538-img-8720.webp",
+    "price": "$15",
+    "free": false,
+    "_manual": true
   }
 ]
