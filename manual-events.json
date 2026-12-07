@@ -38055,5 +38055,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796648325104,
+    "title": "Pizza Party, Little Slicer",
+    "date": "2026-12-19",
+    "time": "20:30",
+    "venue": "Station Bar & Curio",
+    "venueUrl": "https://www.instagram.com/stationbarandcurio",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=Station+Bar+Curio+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796648302226-unnamed-2.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
