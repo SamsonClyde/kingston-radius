@@ -31665,9 +31665,9 @@
   },
   {
     "id": 1793880179621,
-    "title": "Yukon Cornelius' Holiday Spectacular",
+    "title": "Yukon Cornelius' Holiday Spectacular - Jaybird",
     "date": "2026-12-29",
-    "time": "19:30",
+    "time": "18:00",
     "venue": "Pearl Moon",
     "venueUrl": "https://pearlmoonwoodstock.com/events",
     "location": "Woodstock, NY",
@@ -31675,7 +31675,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1793880176016-logo-new.png",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1793880214643,
