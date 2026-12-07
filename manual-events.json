@@ -37984,5 +37984,19 @@
     "price": "$13",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796605934190,
+    "title": "Messer Chups, Nicky Diamonds",
+    "date": "2027-01-17",
+    "time": "20:00",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796605923487-https-3a-2f-2fcdn-7.webp",
+    "price": "$25",
+    "free": false,
+    "_manual": true
   }
 ]
