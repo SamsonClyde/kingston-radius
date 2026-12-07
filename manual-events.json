@@ -38279,5 +38279,19 @@
     "price": "$15",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796651299139,
+    "title": "Jimmy Blackwell, Imposters",
+    "date": "2027-01-08",
+    "time": "20:00",
+    "venue": "Avalon Lounge",
+    "venueUrl": "https://www.theavalonlounge.com/show-calendar",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KxKYfY86NzkhCB4K6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796651286200-unknown.webp",
+    "price": "$15",
+    "free": false,
+    "_manual": true
   }
 ]
