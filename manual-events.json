@@ -38237,5 +38237,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796650790373,
+    "title": "Upstairs Wednesdays: Dan Blake, Nico Soffiato, Hamir Atwal",
+    "date": "2026-12-16",
+    "time": "19:00",
+    "venue": "Avalon Lounge",
+    "venueUrl": "https://www.theavalonlounge.com/show-calendar",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KxKYfY86NzkhCB4K6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796650788019-upstairs20wednesdays-1.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
