@@ -38195,5 +38195,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796650549281,
+    "title": "Upstairs Wednesdays: Federico Balducci",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venue": "Avalon Lounge",
+    "venueUrl": "https://www.theavalonlounge.com/show-calendar",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KxKYfY86NzkhCB4K6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796650546469-upstairs20wednesdays.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
