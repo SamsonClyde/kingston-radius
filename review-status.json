@@ -2378,5 +2378,9 @@
   "MASS MoCA||2026-12-10||5:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796603369700
+  },
+  "Stissing Center||2026-12-12||7:30 PM": {
+    "status": "rejected",
+    "hiddenAt": 1796603374324
   }
 }
