@@ -38097,5 +38097,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796648920172,
+    "title": "Ars Choralis - Messiah Reimagined",
+    "date": "2026-12-13",
+    "time": "16:00",
+    "venue": "Overlook United Methodist Church",
+    "venueUrl": "https://arschoralis.org/messiah-reimagined/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.app.goo.gl/DkSnWBMqxQeeuPncA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796648909370-web-image-to-crop-e1794068313997.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
