@@ -38307,5 +38307,19 @@
     "price": "$20",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796651432827,
+    "title": "Wealthy Jane, Stella and the Reptillians",
+    "date": "2027-01-21",
+    "time": "",
+    "venue": "Avalon Lounge",
+    "venueUrl": "https://www.theavalonlounge.com/show-calendar",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KxKYfY86NzkhCB4K6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796651428016-unknown-1.webp",
+    "price": "$15",
+    "free": false,
+    "_manual": true
   }
 ]
