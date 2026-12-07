@@ -2374,5 +2374,9 @@
   "Keegan Ales||2026-12-24||12:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796603358797
+  },
+  "MASS MoCA||2026-12-10||5:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1796603369700
   }
 }
