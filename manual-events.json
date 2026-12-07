@@ -37843,5 +37843,19 @@
     "free": false,
     "_manual": true,
     "_source": "manual"
+  },
+  {
+    "id": 1796603680824,
+    "title": "Lake Street Drive, Snacktime",
+    "date": "2027-03-14",
+    "time": "20:00",
+    "venue": "UPAC",
+    "venueUrl": "https://www.bardavon.org/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/jC2VFr3GrpBVxt7h7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796603671994-lakestreetdiveupac-web-1-990x792.jpg",
+    "price": "$50+",
+    "free": false,
+    "_manual": true
   }
 ]
