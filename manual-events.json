@@ -37832,8 +37832,9 @@
     "location": "Catskill, NY",
     "mapsUrl": "https://maps.app.goo.gl/Sngigk66SQkxypmHA",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796602553886-unnamed-2.jpg",
-    "price": "$15",
+    "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   }
 ]
