@@ -31592,7 +31592,7 @@
   },
   {
     "id": 1793879957242,
-    "title": "Yukon Cornelius' Holiday Spectacular",
+    "title": "Yukon Cornelius' Holiday Spectacular - Flash",
     "date": "2026-12-26",
     "time": "19:30",
     "venue": "Pearl Moon",
@@ -31602,7 +31602,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1793879951940-logo-new.png",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1793880030440,
