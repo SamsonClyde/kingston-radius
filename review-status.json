@@ -2367,5 +2367,9 @@
   "Unicorn Bar||2027-01-08||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796648968420
+  },
+  "Colony Woodstock||2026-12-09||7:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1796729760328
   }
 }
