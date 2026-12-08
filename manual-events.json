@@ -38335,5 +38335,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796730061116,
+    "title": "Salsa Night with Cuboricua",
+    "date": "2027-01-08",
+    "time": "19:00",
+    "venue": "Bean Runner Cafe",
+    "venueUrl": "https://www.beanrunnercafe.com/music-events",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/vZjz5gV6k4ZhHTLy5",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796730057085-calentry-72100-dre4a8b47c077ce3-photo.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
