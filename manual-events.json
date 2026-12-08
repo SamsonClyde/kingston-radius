@@ -38489,5 +38489,19 @@
     "price": "$33",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796730872445,
+    "title": "Don Was and the Pan-Detroit Ensemble",
+    "date": "2027-02-05",
+    "time": "20:00",
+    "venue": "Bearsville Theater",
+    "venueUrl": "https://bearsvilletheater.com/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=291+Tinker+St+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796730865742-etix-don-208631795187735.jfif",
+    "price": "$45",
+    "free": false,
+    "_manual": true
   }
 ]
