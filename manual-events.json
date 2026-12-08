@@ -38559,5 +38559,19 @@
     "price": "$27+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796731183583,
+    "title": "The Tom Prettys",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "venue": "Bearsville Theater",
+    "venueUrl": "https://bearsvilletheater.com/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=291+Tinker+St+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796731178236-etix-the-212221796209487.jfif",
+    "price": "$27+",
+    "free": false,
+    "_manual": true
   }
 ]
