@@ -38321,5 +38321,19 @@
     "price": "$15",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796729928321,
+    "title": "George Kilby Jr.",
+    "date": "2026-12-12",
+    "time": "14:30",
+    "venue": "Bean Runner Cafe",
+    "venueUrl": "https://www.beanrunnercafe.com/music-events",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/vZjz5gV6k4ZhHTLy5",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796729925135-calentry-72099-dre4a8b47c077ce3-photo-1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
