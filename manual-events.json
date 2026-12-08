@@ -38517,5 +38517,19 @@
     "price": "$38+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796730998716,
+    "title": "The Weight Band",
+    "date": "2027-02-12",
+    "time": "20:00",
+    "venue": "Bearsville Theater",
+    "venueUrl": "https://bearsvilletheater.com/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=291+Tinker+St+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796730995521-etix-the-208811796199271.jfif",
+    "price": "$56+",
+    "free": false,
+    "_manual": true
   }
 ]
