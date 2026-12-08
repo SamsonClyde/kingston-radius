@@ -38391,5 +38391,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796730411901,
+    "title": "Atomsmasher Unplugged",
+    "date": "2027-01-24",
+    "time": "14:30",
+    "venue": "Bean Runner Cafe",
+    "venueUrl": "https://www.beanrunnercafe.com/music-events",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/vZjz5gV6k4ZhHTLy5",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796730408193-calentry-72158-dre4a8b47c077ce3-photo.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
