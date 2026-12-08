@@ -38447,5 +38447,19 @@
     "price": "$29",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796730693594,
+    "title": "Claudio Sanchez, The Very First Shows",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "venue": "Bearsville Theater",
+    "venueUrl": "https://bearsvilletheater.com/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=291+Tinker+St+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796730690317-etix-sold-208691795430081.jfif",
+    "price": "sold out",
+    "free": false,
+    "_manual": true
   }
 ]
