@@ -38615,5 +38615,19 @@
     "price": "$67+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796731383039,
+    "title": "Cursive, The Casket Lottery",
+    "date": "2027-04-21",
+    "time": "20:00",
+    "venue": "Bearsville Theater",
+    "venueUrl": "https://bearsvilletheater.com/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=291+Tinker+St+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796731380138-etix-cursive-208521794830659.jfif",
+    "price": "$40+",
+    "free": false,
+    "_manual": true
   }
 ]
