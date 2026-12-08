@@ -2383,5 +2383,9 @@
   "Colony Woodstock||2026-12-12||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796729780943
+  },
+  "Colony Woodstock||2026-12-13||7:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1796729790093
   }
 }
