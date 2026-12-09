@@ -38869,5 +38869,19 @@
     "price": "$55+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796859821542,
+    "title": "Victorian Stroll",
+    "date": "2026-12-12",
+    "time": "13:00",
+    "venue": "Village of Athens",
+    "venueUrl": "https://athensculturalcenter.org/athens-victorian-stroll",
+    "location": "Athens, NY",
+    "mapsUrl": "https://maps.app.goo.gl/XLJ74BHdTrqgf9KQ9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796859793962-acc-2026-victorian-stroll-24x36-poster.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
