@@ -38629,5 +38629,19 @@
     "price": "$40+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796815234304,
+    "title": "The Dirt Whisperers, Andhi & The O'Neills",
+    "date": "2026-12-11",
+    "time": "19:30",
+    "venue": "Lucky Dog",
+    "venueUrl": "https://www.instagram.com/luckydogbeacon/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.app.goo.gl/3gipEenY3RjW4ewz7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796815091280-unnamed-3.jpg",
+    "price": "$20",
+    "free": false,
+    "_manual": true
   }
 ]
