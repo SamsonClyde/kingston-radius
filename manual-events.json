@@ -38827,5 +38827,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796817365767,
+    "title": "Bonnie Raitt, Bruce Hornsby & The Noisemakers",
+    "date": "2027-06-18",
+    "time": "",
+    "venue": "Bethel Woods",
+    "venueUrl": "https://www.bethelwoodscenter.org/events",
+    "location": "Bethel, NY",
+    "mapsUrl": "https://maps.google.com/?q=200+Hurd+Rd+Bethel+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796817360591-bonnieraitt-590x375-53f8ce700c.webp",
+    "price": "$45+",
+    "free": false,
+    "_manual": true
   }
 ]
