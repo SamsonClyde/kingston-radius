@@ -1402,5 +1402,11 @@
     "location": "Beacon, NY",
     "mapsUrl": "https://maps.app.goo.gl/3gipEenY3RjW4ewz7",
     "drive": 43
+  },
+  "Gardiner Brewing Co": {
+    "venueUrl": "https://www.instagram.com/gardinerbrewingcompany/",
+    "location": "Gardiner, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9h42YXVYnFNMV5gv6",
+    "drive": 31
   }
 }
