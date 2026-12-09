@@ -38798,5 +38798,20 @@
     "_source": "email",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796816434280-unnamed-11.jpg",
     "_manual": true
+  },
+  {
+    "id": 283,
+    "date": "2026-12-17",
+    "title": "Bob Dylan Entire Studio Discography Dj Nights Vol.3",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar/bob-dylan-entire-studio-discography-dj-nights-vol3",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
+    "time": "16:00",
+    "price": "See website",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796816627086-unnamed-12.jpg",
+    "_manual": true
   }
 ]
