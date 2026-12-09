@@ -2343,5 +2343,10 @@
   "The Living Room at Full Circle||2026-12-13||6:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796816283209
-  }
+  },
+  "The Living Room at Full Circle||2026-12-19||5:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1796816443992
+  },
+  "The Living Room at Full Circle||2026-12-19||17:00": "approved"
 }
