@@ -38727,5 +38727,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796815955124,
+    "title": "Saetia, Daisy Chain, Burial Dance, Easy Blame",
+    "date": "2027-02-06",
+    "time": "20:00",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796815952695-unnamed-7.jpg",
+    "price": "$20+",
+    "free": false,
+    "_manual": true
   }
 ]
