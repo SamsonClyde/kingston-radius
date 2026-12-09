@@ -38783,5 +38783,20 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 49,
+    "date": "2026-12-19",
+    "title": "The Nest Sessions: Holiday Mixer - DJ Marco Benevento",
+    "venue": "The Living Room at Full Circle",
+    "venueUrl": "https://www.fcgardiner.com/events",
+    "location": "Gardiner, NY",
+    "mapsUrl": "https://maps.app.goo.gl/EYvm4H1WQLtFcgL2A",
+    "time": "17:00",
+    "price": "See website",
+    "free": false,
+    "_source": "email",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796816434280-unnamed-11.jpg",
+    "_manual": true
   }
 ]
