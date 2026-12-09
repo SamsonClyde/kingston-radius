@@ -38699,5 +38699,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796815776065,
+    "title": "Violetcrush",
+    "date": "2026-12-19",
+    "time": "15:30",
+    "venue": "Gardiner Brewing Co",
+    "venueUrl": "https://www.instagram.com/gardinerbrewingcompany/",
+    "location": "Gardiner, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9h42YXVYnFNMV5gv6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796815774146-unnamed-6.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
