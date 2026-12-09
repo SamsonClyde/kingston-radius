@@ -148,10 +148,6 @@
     "status": "rejected",
     "hiddenAt": 1786963910184
   },
-  "Assembly Kingston||2026-12-08||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787020680726
-  },
   "The Ashokan Center||2026-08-28||19:00": "approved",
   "The Ashokan Center||2026-09-20||12:00": "approved",
   "The Ashokan Center||2026-10-09||": {
@@ -849,10 +845,6 @@
   "Tubby's||2026-12-03||20:00": "approved",
   "Tubby's||2026-12-04||20:00": "approved",
   "Tubby's||2026-12-05||20:00": "approved",
-  "Tubby's||2026-12-08||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790283866678
-  },
   "Tubby's||2026-12-09||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1790283881585
@@ -958,10 +950,6 @@
   },
   "The Falcon||2026-11-11||19:30": "approved",
   "The Grand||2026-10-11||11:00": "approved",
-  "The Grand||2026-12-08||": {
-    "status": "rejected",
-    "hiddenAt": 1791307991524
-  },
   "The Grand||2026-12-08||20:00": "approved",
   "Bardavon||2027-01-24||17:30": {
     "status": "rejected",
@@ -1206,10 +1194,6 @@
   "Bard College Conservatory||2026-12-04||10:00 am": {
     "status": "rejected",
     "hiddenAt": 1793704938191
-  },
-  "Bard College Conservatory||2026-12-08||": {
-    "status": "rejected",
-    "hiddenAt": 1793704979684
   },
   "Bard College Conservatory||2026-12-09||": {
     "status": "rejected",
@@ -1600,10 +1584,6 @@
     "status": "rejected",
     "hiddenAt": 1794657516094
   },
-  "Tempo Arts||2026-12-08||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794742025096
-  },
   "Towne Crier Café||2026-12-26||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1794742073333
@@ -1789,10 +1769,6 @@
   "Tempo Arts||2026-12-04||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1795606525398
-  },
-  "Tempo Arts||2026-12-08||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795606808035
   },
   "Tempo Arts||2026-12-08||20:00": "approved",
   "Tempo Arts||2026-12-11||7:30 pm": {
@@ -2160,10 +2136,6 @@
     "status": "rejected",
     "hiddenAt": 1796298748056
   },
-  "Keegan Ales||2026-12-08||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796298750127
-  },
   "Keegan Ales||2026-12-12||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796298805900
@@ -2246,10 +2218,6 @@
   "Stissing Center||2026-12-12||7:30 PM": {
     "status": "rejected",
     "hiddenAt": 1796603374324
-  },
-  "Tempo Arts||2026-12-08||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796603384218
   },
   "Tempo Arts||2027-01-01||3:00 pm": {
     "status": "rejected",
