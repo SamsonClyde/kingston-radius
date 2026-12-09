@@ -38841,5 +38841,19 @@
     "price": "$45+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796817466770,
+    "title": "Third Eye Blind, 311, Saves the Day",
+    "date": "2027-07-14",
+    "time": "18:15",
+    "venue": "Bethel Woods",
+    "venueUrl": "https://www.bethelwoodscenter.org/events",
+    "location": "Bethel, NY",
+    "mapsUrl": "https://maps.google.com/?q=200+Hurd+Rd+Bethel+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796817442587-thirdeyeblind-311-590x375-00be624ab6.webp",
+    "price": "$42+",
+    "free": false,
+    "_manual": true
   }
 ]
