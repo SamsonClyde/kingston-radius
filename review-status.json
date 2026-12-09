@@ -2356,5 +2356,9 @@
   "Tompkins Corners Cultural Center||2027-06-06||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796816469822
+  },
+  "Tompkins Corners Cultural Center||2027-06-06||7:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796816472855
   }
 }
