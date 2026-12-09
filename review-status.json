@@ -2352,5 +2352,9 @@
   "The Outlier Inn||2027-06-06||3:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796816465502
+  },
+  "Tompkins Corners Cultural Center||2027-06-06||6:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796816469822
   }
 }
