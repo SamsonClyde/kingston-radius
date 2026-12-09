@@ -1396,5 +1396,11 @@
     "location": "Catskill, NY",
     "mapsUrl": "https://maps.app.goo.gl/TToE57Q13gMeCFHr9",
     "drive": 29
+  },
+  "Lucky Dog": {
+    "venueUrl": "https://www.instagram.com/luckydogbeacon/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.app.goo.gl/3gipEenY3RjW4ewz7",
+    "drive": 43
   }
 }
