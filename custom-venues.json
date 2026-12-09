@@ -1414,5 +1414,11 @@
     "location": "Shandaken, NY",
     "mapsUrl": "https://maps.app.goo.gl/Kjc8gN24Xi8vBZkr7",
     "drive": 44
+  },
+  "Village of Athens": {
+    "venueUrl": "https://athensculturalcenter.org/athens-victorian-stroll",
+    "location": "Athens, NY",
+    "mapsUrl": "https://maps.app.goo.gl/XLJ74BHdTrqgf9KQ9",
+    "drive": 34
   }
 }
