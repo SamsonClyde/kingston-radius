@@ -2360,5 +2360,10 @@
   "Tompkins Corners Cultural Center||2027-06-06||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1796816472855
-  }
+  },
+  "Tubby's||2026-12-17||4:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796816631606
+  },
+  "Tubby's||2026-12-17||16:00": "approved"
 }
