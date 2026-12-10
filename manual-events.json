@@ -39279,5 +39279,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796865523247,
+    "title": "The Wickers Creek Band",
+    "date": "2026-12-12",
+    "time": "19:00",
+    "venue": "Union Street Brewing Hudson",
+    "venueUrl": "https://www.instagram.com/unionstreetbrewing/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/QJfPweTJTHH4pLXw6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796865516062-unnamed-7.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
