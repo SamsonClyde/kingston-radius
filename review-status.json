@@ -2373,5 +2373,9 @@
   "Colony Woodstock||2027-03-10||": {
     "status": "rejected",
     "hiddenAt": 1796863735197
+  },
+  "Assembly Kingston||2027-01-23||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796863875847
   }
 }
