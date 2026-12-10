@@ -39206,5 +39206,19 @@
     "price": "$23",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796863788403,
+    "title": "Jim Keller & Lost Leaders",
+    "date": "2027-02-06",
+    "time": "19:00",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796863785548-https-3a-2f-2fcdn-9.webp",
+    "price": "$23",
+    "free": false,
+    "_manual": true
   }
 ]
