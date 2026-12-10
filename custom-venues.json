@@ -1420,5 +1420,11 @@
     "location": "Athens, NY",
     "mapsUrl": "https://maps.app.goo.gl/XLJ74BHdTrqgf9KQ9",
     "drive": 34
+  },
+  "Union Street Brewing Kingston": {
+    "venueUrl": "https://www.instagram.com/unionstreetbrewingkingston/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/XYcG1fwh2iWA2fQM6",
+    "drive": 4
   }
 }
