@@ -39234,5 +39234,20 @@
     "price": "$34",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 353,
+    "date": "2027-01-29",
+    "title": "Pro Wrestling & Live Music - Grampfather",
+    "venue": "Assembly Kingston",
+    "venueUrl": "https://www.assemblykingston.com/events/pro-wrestling-live-music-1",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=236+Wall+Street+Kingston+NY",
+    "time": "20:00",
+    "price": "$35+",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796863938892-566a4c94-20f9-4d4d-8bec-44c3a93e50b8.jpg",
+    "_manual": true
   }
 ]
