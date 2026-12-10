@@ -39094,5 +39094,19 @@
     "price": "donation",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796862508115,
+    "title": "Halley Neal sings Fleetwood Mac",
+    "date": "2027-01-03",
+    "time": "19:00",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796862482084-https-3a-2f-2fcdn-1.webp",
+    "price": "$23",
+    "free": false,
+    "_manual": true
   }
 ]
