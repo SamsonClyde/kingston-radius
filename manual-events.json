@@ -39503,5 +39503,19 @@
     "price": "$40+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796903492852,
+    "title": "Rumours ATL: A Fleetwood Mac Tribute (Night One)",
+    "date": "2027-07-30",
+    "time": "20:00",
+    "venue": "Daryl's House Club",
+    "venueUrl": "https://darylshouseclub.com/shows/",
+    "location": "Pawling, NY",
+    "mapsUrl": "https://maps.app.goo.gl/agVM241931SfSAoe7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796903491240-43-edp-1.jpg",
+    "price": "$50+",
+    "free": false,
+    "_manual": true
   }
 ]
