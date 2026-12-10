@@ -2399,5 +2399,10 @@
   "Love, Velma||2027-04-10||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796864525138
-  }
+  },
+  "Love, Velma||2027-05-08||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796864546827
+  },
+  "Love, Velma||2027-05-08||20:00": "approved"
 }
