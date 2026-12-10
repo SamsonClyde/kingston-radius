@@ -1426,5 +1426,11 @@
     "location": "Kingston, NY",
     "mapsUrl": "https://maps.app.goo.gl/XYcG1fwh2iWA2fQM6",
     "drive": 4
+  },
+  "Union Street Brewing Hudson": {
+    "venueUrl": "https://www.instagram.com/unionstreetbrewing/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/QJfPweTJTHH4pLXw6",
+    "drive": 37
   }
 }
