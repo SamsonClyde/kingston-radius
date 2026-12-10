@@ -2386,5 +2386,9 @@
   "Assembly Kingston||2027-04-06||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796864112685
+  },
+  "Keegan Ales||2026-12-15||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796864117813
   }
 }
