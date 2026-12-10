@@ -38925,5 +38925,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796861366291,
+    "title": "Adelyne's Apothecary Live Medicine Show Winter Solstice - Live Fiddle",
+    "date": "2026-12-20",
+    "time": "16:00",
+    "venue": "Christ The King Episcopal Church",
+    "venueUrl": "https://www.ctkstoneridge.org/solstice",
+    "location": "Stone Ridge, NY",
+    "mapsUrl": "https://maps.app.goo.gl/q6jtfdbuENU6ZqT36",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796861351415-unsplash-image-dkbzb1qr-fc.webp",
+    "price": "$10",
+    "free": false,
+    "_manual": true
   }
 ]
