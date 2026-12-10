@@ -39250,5 +39250,20 @@
     "_source": "scraped",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796863938892-566a4c94-20f9-4d4d-8bec-44c3a93e50b8.jpg",
     "_manual": true
+  },
+  {
+    "id": 304,
+    "date": "2026-12-20",
+    "title": "Napoli/Shaut Xmas Jazz Concert",
+    "venue": "St. James Methodist Church",
+    "venueUrl": "https://www.instagram.com/saintjameschurch.kingston/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/priDUhzF3JAGKYEs7",
+    "time": "16:00",
+    "price": "$15",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796864941408-unnamed-5.jpg",
+    "_manual": true
   }
 ]
