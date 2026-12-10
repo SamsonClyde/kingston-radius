@@ -1438,5 +1438,11 @@
     "location": "Mt. Tremper, NY",
     "mapsUrl": "https://maps.app.goo.gl/wfPyuaakky3moL22A",
     "drive": 28
+  },
+  "Fleischmanns Village": {
+    "venueUrl": "https://www.instagram.com/visitfleischmannsny/",
+    "location": "Fleischmanns, NY",
+    "mapsUrl": "https://maps.app.goo.gl/aPEM3cxgfb6TsgjM9",
+    "drive": 50
   }
 }
