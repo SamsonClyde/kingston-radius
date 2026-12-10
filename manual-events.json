@@ -39461,5 +39461,19 @@
     "price": "$29+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796903313197,
+    "title": "Kaki King",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "venue": "Daryl's House Club",
+    "venueUrl": "https://darylshouseclub.com/shows/",
+    "location": "Pawling, NY",
+    "mapsUrl": "https://maps.app.goo.gl/agVM241931SfSAoe7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796903312138-33-edp.jpg",
+    "price": "$34+",
+    "free": false,
+    "_manual": true
   }
 ]
