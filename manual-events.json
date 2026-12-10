@@ -39066,5 +39066,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796862245050,
+    "title": "Pat McGann",
+    "date": "2027-04-25",
+    "time": "20:00",
+    "venue": "City Winery HV",
+    "venueUrl": "https://citywinery.com/pages/events/hudson-valley#",
+    "location": "Montgomery, NY",
+    "mapsUrl": "https://maps.app.goo.gl/eaFRDVZgzj3VpTpi8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796862242500-88af3782-1b55-4990-91b8-4ca42d420972.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
