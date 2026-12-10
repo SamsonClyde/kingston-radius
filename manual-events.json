@@ -38996,5 +38996,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796862000646,
+    "title": "PureSoul Presents Soul Brunch: A Tribute to Sade",
+    "date": "2027-01-30",
+    "time": "12:00",
+    "venue": "City Winery HV",
+    "venueUrl": "https://citywinery.com/pages/events/hudson-valley#",
+    "location": "Montgomery, NY",
+    "mapsUrl": "https://maps.app.goo.gl/eaFRDVZgzj3VpTpi8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796861997830-43acd06f-bd65-4bcb-9998-1c3ba1ff0132.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
