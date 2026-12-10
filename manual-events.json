@@ -39038,5 +39038,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796862176930,
+    "title": "A.J. Croce and Friends in Concert",
+    "date": "2027-03-04",
+    "time": "19:30",
+    "venue": "City Winery HV",
+    "venueUrl": "https://citywinery.com/pages/events/hudson-valley#",
+    "location": "Montgomery, NY",
+    "mapsUrl": "https://maps.app.goo.gl/eaFRDVZgzj3VpTpi8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796862170392-395f8691-3612-40d2-af23-676be6974175.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
