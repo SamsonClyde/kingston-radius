@@ -2409,5 +2409,9 @@
     "status": "rejected",
     "hiddenAt": 1796864947489
   },
-  "St. James Methodist Church||2026-12-20||16:00": "approved"
+  "St. James Methodist Church||2026-12-20||16:00": "approved",
+  "Union Street Brewing Co.||2026-12-13||4:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796865578560
+  }
 }
