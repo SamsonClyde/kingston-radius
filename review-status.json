@@ -2404,5 +2404,10 @@
     "status": "rejected",
     "hiddenAt": 1796864546827
   },
-  "Love, Velma||2027-05-08||20:00": "approved"
+  "Love, Velma||2027-05-08||20:00": "approved",
+  "St. James Methodist Church||2026-12-20||6:45 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796864947489
+  },
+  "St. James Methodist Church||2026-12-20||16:00": "approved"
 }
