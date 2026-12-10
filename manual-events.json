@@ -27784,7 +27784,7 @@
   },
   {
     "id": 1792519566696,
-    "title": "Jaimoe & Friends",
+    "title": "Friends of the Brothers",
     "date": "2026-12-13",
     "time": "19:00",
     "venue": "City Winery HV",
@@ -27794,7 +27794,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1792519550827-image-1.jpeg",
     "price": "$31+",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1792535781515,
