@@ -39545,5 +39545,19 @@
     "price": "$50+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1796903761001,
+    "title": "Billy Buono & Oskar Trotta",
+    "date": "2026-12-30",
+    "time": "19:00",
+    "venue": "The Pines",
+    "venueUrl": "https://www.instagram.com/catskillpines",
+    "location": "Mt. Tremper, NY",
+    "mapsUrl": "https://maps.app.goo.gl/wfPyuaakky3moL22A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796903754752-unnamed-1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
