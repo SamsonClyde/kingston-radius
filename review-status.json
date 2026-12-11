@@ -1187,10 +1187,6 @@
     "status": "rejected",
     "hiddenAt": 1793704938191
   },
-  "Bard College Conservatory||2026-12-10||": {
-    "status": "rejected",
-    "hiddenAt": 1793704988430
-  },
   "Bard College Conservatory||2026-12-11||": {
     "status": "rejected",
     "hiddenAt": 1793704992171
@@ -1281,10 +1277,6 @@
   "Unicorn Bar||2026-11-25||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1793706919855
-  },
-  "Unicorn Bar||2026-12-10||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793706952079
   },
   "Green Growler||2026-12-11||19:00": {
     "status": "rejected",
@@ -2053,10 +2045,6 @@
     "status": "rejected",
     "hiddenAt": 1796210495220
   },
-  "Unicorn Bar||2026-12-10||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796210500117
-  },
   "Assembly Kingston||2027-02-14||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796210587421
@@ -2121,10 +2109,6 @@
     "hiddenAt": 1796298805900
   },
   "Keegan Ales||2026-12-12||19:00": "approved",
-  "The Falcon||2026-12-10||See website": {
-    "status": "rejected",
-    "hiddenAt": 1796299354062
-  },
   "The Falcon||2026-12-10||19:00": "approved",
   "Tubby's||2027-02-09||7:00 pm": {
     "status": "rejected",
@@ -2143,10 +2127,6 @@
     "status": "rejected",
     "hiddenAt": 1796299475000
   },
-  "Keegan Ales||2026-12-10||7:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796388027256
-  },
   "Tempo Arts||2026-12-12||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796388038783
@@ -2162,10 +2142,6 @@
   "Tempo Arts||2026-12-18||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796388052825
-  },
-  "Towne Crier Café||2026-12-10||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796388056531
   },
   "Unicorn Bar||2026-12-12||7:30 pm": {
     "status": "rejected",
