@@ -2365,5 +2365,9 @@
   "Daryl's House Club||2027-01-06||19:00": {
     "status": "rejected",
     "hiddenAt": 1796902050593
+  },
+  "Bearsville Theater||2027-06-20||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796997205866
   }
 }
