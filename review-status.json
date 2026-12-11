@@ -2369,5 +2369,9 @@
   "Bearsville Theater||2027-06-20||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796997205866
+  },
+  "Keegan Ales||2026-12-11||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796999434076
   }
 }
