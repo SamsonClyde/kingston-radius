@@ -39687,5 +39687,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797001520211,
+    "title": "DCxPC Live Presents: A Benefit for Punk Rock Saves Lives - Heavy Lean, The Kingston Skanks, Mearth., Hells Teeth",
+    "date": "2026-12-17",
+    "time": "17:00",
+    "venue": "Snapper McGee's",
+    "venueUrl": "https://www.instagram.com/snappermagees/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cjXnAPfsLHZ7XD8c9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797001516608-unnamed-3.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
