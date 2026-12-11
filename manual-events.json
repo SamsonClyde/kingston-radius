@@ -39701,5 +39701,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797001766733,
+    "title": "DCxPC Live: Party Mansion, Killer Film, Xtinguish the Code, Film and Gender, Neckscars",
+    "date": "2027-02-27",
+    "time": "19:30",
+    "venue": "Industrial Arts",
+    "venueUrl": "https://www.industrialartsbrewing.com/pages/visit-us",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.app.goo.gl/SgAFjarmr4HVf61E7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797001745870-2-27-ticket-leap-page.webp",
+    "price": "$10+",
+    "free": false,
+    "_manual": true
   }
 ]
