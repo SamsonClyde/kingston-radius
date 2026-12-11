@@ -39588,5 +39588,20 @@
     "_source": "scraped",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796999521963-gold-1976-ford-thunderbird.webp",
     "_manual": true
+  },
+  {
+    "id": 45,
+    "date": "2026-12-20",
+    "title": "Holiday Concert with Kingston High School Jazz Ensemble",
+    "venue": "Tempo Arts",
+    "venueUrl": "https://tempokingston.org/events/khs_jazz_ensemble/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=Tempo+Kingston+NY",
+    "time": "12:00",
+    "price": "free",
+    "free": true,
+    "_source": "email",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796999767380-khs-viewcy-1-1080x608.webp",
+    "_manual": true
   }
 ]
