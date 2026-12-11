@@ -39573,5 +39573,20 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 357,
+    "date": "2027-02-12",
+    "title": "Lover's Loung - DJ Mikey Post (Membership Required)",
+    "venue": "Love, Velma",
+    "venueUrl": "https://www.lovevelma.com/calendar/lovers-loung-fdj-mikey-post",
+    "location": "Ellenville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/1N7G54TEiuvAWsch9",
+    "time": "19:30",
+    "price": "members only",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796999521963-gold-1976-ford-thunderbird.webp",
+    "_manual": true
   }
 ]
