@@ -2373,5 +2373,10 @@
   "Keegan Ales||2026-12-11||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796999434076
-  }
+  },
+  "Love, Velma||2027-02-12||7:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1796999553726
+  },
+  "Love, Velma||2027-02-12||19:30": "approved"
 }
