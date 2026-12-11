@@ -788,14 +788,6 @@
     "status": "rejected",
     "hiddenAt": 1790204011020
   },
-  "Assembly Kingston||2026-12-05||12:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1790245541939
-  },
-  "Assembly Kingston||2026-12-09||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790245545028
-  },
   "Lydia's Cafe||2026-12-12||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1790245692427
@@ -1027,10 +1019,6 @@
     "hiddenAt": 1792148473195
   },
   "The Falcon||2026-11-29||19:30": "approved",
-  "The Falcon||2026-12-04||See website": {
-    "status": "rejected",
-    "hiddenAt": 1792148679022
-  },
   "The Falcon||2026-12-04||19:30": "approved",
   "The Falcon||2026-12-19||See website": {
     "status": "rejected",
@@ -1095,10 +1083,6 @@
     "hiddenAt": 1792539548328
   },
   "Bard College Conservatory||2026-10-27||19:30": "approved",
-  "The Grand||2026-12-10||": {
-    "status": "rejected",
-    "hiddenAt": 1792666834323
-  },
   "Tompkins Corners Cultural Center||2027-04-19||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1792666966894
@@ -1116,10 +1100,6 @@
     "hiddenAt": 1793010754171
   },
   "Love, Velma||2026-12-31||20:00": "approved",
-  "Towne Crier Café||2026-12-04||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793011234274
-  },
   "The Falcon||2026-12-16||See website": {
     "status": "rejected",
     "hiddenAt": 1793109897502
@@ -1486,10 +1466,6 @@
     "status": "rejected",
     "hiddenAt": 1794657111103
   },
-  "Tempo Arts||2026-12-05||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794657150912
-  },
   "The Falcon||2026-12-18||See website": {
     "status": "rejected",
     "hiddenAt": 1794657168416
@@ -1519,10 +1495,6 @@
     "status": "rejected",
     "hiddenAt": 1794657347071
   },
-  "Time & Space Limited||2026-12-04||": {
-    "status": "rejected",
-    "hiddenAt": 1794657361446
-  },
   "Tompkins Corners Cultural Center||2027-05-10||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1794657365743
@@ -1544,14 +1516,6 @@
     "status": "rejected",
     "hiddenAt": 1794657496708
   },
-  "Unicorn Bar||2026-12-04||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794657507476
-  },
-  "Unicorn Bar||2026-12-04||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794657509396
-  },
   "Unicorn Bar||2027-03-02||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1794657516094
@@ -1561,10 +1525,6 @@
     "hiddenAt": 1794742073333
   },
   "Tremper||2026-11-17||19:00": "approved",
-  "Unicorn Bar||2026-12-10||8:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794742395372
-  },
   "St. James Methodist Church||2026-12-06||14:00": "approved",
   "Tompkins Corners Cultural Center||2027-05-16||7:30 pm": {
     "status": "rejected",
@@ -1600,17 +1560,9 @@
     "hiddenAt": 1795001674016
   },
   "Assembly Kingston||2027-03-13||20:00": "approved",
-  "Bard College Conservatory||2026-12-04||": {
-    "status": "rejected",
-    "hiddenAt": 1795001680240
-  },
   "Bard College Conservatory||2026-12-06||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1795001683423
-  },
-  "Tempo Arts||2026-12-10||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795001765180
   },
   "Tempo Arts||2026-12-16||7:00 pm": {
     "status": "rejected",
@@ -1687,10 +1639,6 @@
     "status": "rejected",
     "hiddenAt": 1795605502754
   },
-  "Bearsville Theater||2026-12-04||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795605520781
-  },
   "Colony Woodstock||2026-11-25||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1795605535701
@@ -1700,10 +1648,6 @@
     "hiddenAt": 1795605556365
   },
   "Keegan Ales||2026-11-27||20:00": "approved",
-  "Keegan Ales||2026-12-04||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795605732826
-  },
   "Keegan Ales||2026-12-04||20:00": "approved",
   "Keegan Ales||2026-12-05||8:00 pm": "approved",
   "Keegan Ales||2026-12-06||20:00": "approved",
@@ -1738,10 +1682,6 @@
     "hiddenAt": 1795606201143
   },
   "Tempo Arts||2026-11-28||23:00": "approved",
-  "Tempo Arts||2026-12-04||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795606525398
-  },
   "Tempo Arts||2026-12-08||20:00": "approved",
   "Tempo Arts||2026-12-11||7:30 pm": {
     "status": "rejected",
@@ -1805,10 +1745,6 @@
     "status": "rejected",
     "hiddenAt": 1795607230994
   },
-  "Time & Space Limited||2026-12-10||6:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795607237490
-  },
   "Time & Space Limited||2026-12-11||": {
     "status": "rejected",
     "hiddenAt": 1795607239930
@@ -1837,10 +1773,6 @@
   "Towne Crier Café||2026-11-28||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795607434673
-  },
-  "Towne Crier Café||2026-12-04||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795607463661
   },
   "Towne Crier Café||2027-01-01||8:00 pm": {
     "status": "rejected",
@@ -1947,14 +1879,6 @@
     "status": "rejected",
     "hiddenAt": 1795989416090
   },
-  "Stissing Center||2026-12-04||": {
-    "status": "rejected",
-    "hiddenAt": 1795989423110
-  },
-  "Stissing Center||2026-12-04||7:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795989438078
-  },
   "Stissing Center||2026-12-13||": {
     "status": "rejected",
     "hiddenAt": 1795989442196
@@ -2028,19 +1952,7 @@
     "hiddenAt": 1796124099809
   },
   "Towne Crier Café||2026-12-12||18:00": "approved",
-  "Castaways Bar & Grill||2026-12-04||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796210247047
-  },
   "The Half Moon||2026-12-05||20:00": "approved",
-  "Time & Space Limited||2026-12-04||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210470917
-  },
-  "Time & Space Limited||2026-12-04||6:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210473693
-  },
   "Time & Space Limited||2026-12-19||1:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796210495220
@@ -2053,10 +1965,6 @@
   "Assembly Kingston||2027-02-14||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796210654123
-  },
-  "The Grand||2026-12-04||9:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210691784
   },
   "The Grand||2026-12-18||": {
     "status": "rejected",
@@ -2100,10 +2008,6 @@
     "hiddenAt": 1796298747261
   },
   "Assembly Kingston||2027-02-27||20:00": "approved",
-  "Bard College Conservatory||2026-12-10||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796298748056
-  },
   "Keegan Ales||2026-12-12||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796298805900
