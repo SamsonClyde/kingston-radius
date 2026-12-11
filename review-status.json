@@ -2382,5 +2382,9 @@
   "NightSwim||2026-12-20||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796999589816
+  },
+  "Stissing Center||2026-12-11||7:30 PM": {
+    "status": "rejected",
+    "hiddenAt": 1796999647392
   }
 }
