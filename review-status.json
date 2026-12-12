@@ -2293,5 +2293,9 @@
   "Westwind Orchard||2027-05-15||4:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797075409735
+  },
+  "Westwind Orchard||2027-06-12||5:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797075412154
   }
 }
