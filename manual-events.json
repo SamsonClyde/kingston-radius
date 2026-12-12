@@ -39801,5 +39801,19 @@
     "_source": "scraped",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797075333988-hudson-poster.webp",
     "_manual": true
+  },
+  {
+    "id": 1797075740882,
+    "title": "Peyton Dix - Papi Juice, Oscar Nn Adam R, Ushka DJPT",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "venue": "Ether Hudson",
+    "venueUrl": "https://www.instagram.com/etherhudson/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/ecPwYio7k5AFK4qs8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797075731726-unnamed-7.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
