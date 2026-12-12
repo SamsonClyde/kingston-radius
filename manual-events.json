@@ -39729,5 +39729,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797074917069,
+    "title": "Ladies of The Valley",
+    "date": "2027-02-10",
+    "time": "",
+    "venue": "The Pines",
+    "venueUrl": "https://www.instagram.com/catskillpines",
+    "location": "Mt. Tremper, NY",
+    "mapsUrl": "https://maps.app.goo.gl/wfPyuaakky3moL22A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797074895849-unnamed-4.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
