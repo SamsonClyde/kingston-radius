@@ -39786,5 +39786,20 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 257,
+    "date": "2026-12-13",
+    "title": "Jim E Brown, Spyrodon",
+    "venue": "The Half Moon",
+    "venueUrl": "https://www.thehalfmoonhudson.com/events/lovers-with-davon-and-uncle-rudy-pwakf-9mxyw-6fynp-fjnfw-k322w-ld4l6",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/2xtXkdDVa2REhf9VA",
+    "time": "20:00",
+    "price": "$20",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797075333988-hudson-poster.webp",
+    "_manual": true
   }
 ]
