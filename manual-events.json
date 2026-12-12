@@ -39771,5 +39771,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797075069177,
+    "title": "Kyle Carlson & Jordan Pacht",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "venue": "Bad Seed",
+    "venueUrl": "https://www.badseedhardcider.com/events/",
+    "location": "Highland, NY",
+    "mapsUrl": "https://maps.google.com/?q=87+Burroughs+Dr+Highland+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797075059753-unnamed-6.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
