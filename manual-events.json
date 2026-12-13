@@ -39829,5 +39829,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797161015867,
+    "title": "Trainspotting, Ko Queen, Deadname, Chaser Bait",
+    "date": "2027-01-16",
+    "time": "19:00",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797160998588-unnamed-9.jpg",
+    "price": "$10+",
+    "free": false,
+    "_manual": true
   }
 ]
