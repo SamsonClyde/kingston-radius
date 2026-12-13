@@ -39843,5 +39843,19 @@
     "price": "$10+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797161515131,
+    "title": "God's Favorite, Shatterhand, Deadline Trip",
+    "date": "2027-01-23",
+    "time": "19:30",
+    "venue": "Green Growler",
+    "venueUrl": "https://www.thegreengrowler.com/calendar",
+    "location": "Croton-On-Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GWWFznRhKUNYef138",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797161508169-unnamed-10.jpg",
+    "price": "$10",
+    "free": false,
+    "_manual": true
   }
 ]
