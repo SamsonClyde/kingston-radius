@@ -39721,7 +39721,7 @@
     "id": 1797074870585,
     "title": "Ladies of The Valley",
     "date": "2026-12-13",
-    "time": "",
+    "time": "15:00",
     "venue": "Hudson Harmonic",
     "venueUrl": "https://www.instagram.com/hudsonharmonic/",
     "location": "Hudson, NY",
@@ -39729,7 +39729,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797074861194-unnamed-4.jpg",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1797074917069,
