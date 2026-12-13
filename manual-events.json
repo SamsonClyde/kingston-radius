@@ -39815,5 +39815,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797160610150,
+    "title": "White Woods",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "venue": "Union Street Brewing Hudson",
+    "venueUrl": "https://www.instagram.com/unionstreetbrewing/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/QJfPweTJTHH4pLXw6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797160609044-unnamed-8.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
