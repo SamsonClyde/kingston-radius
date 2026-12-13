@@ -35900,7 +35900,7 @@
   },
   {
     "id": 1796123940838,
-    "title": "Soul Purpose",
+    "title": "Vinyl Biscuit",
     "date": "2026-12-19",
     "time": "20:00",
     "venue": "Keegan Ales",
@@ -35910,7 +35910,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796123924219-sp-keeganales-1-1024x1024-1.jpg",
     "price": "free",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 48,
