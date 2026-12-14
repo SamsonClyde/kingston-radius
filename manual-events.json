@@ -39873,5 +39873,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797250332440,
+    "title": "Celebrate The Sun - The Gravetenders",
+    "date": "2026-12-21",
+    "time": "16:00",
+    "venue": "The Commons Building",
+    "venueUrl": "https://www.instagram.com/visitmargaretvilleny/",
+    "location": "Margaretville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/8aBETFmc2HLCh7MWA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797250329423-unnamed-5.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
