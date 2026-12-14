@@ -40014,5 +40014,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797260169930,
+    "title": "DJ Nick Neutronz",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "venue": "The Grand",
+    "venueUrl": "https://thegrandcroton.com/happening",
+    "location": "Croton-On-Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/siSD9xiXMswFGDfp8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797260167259-unnamed-16.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
