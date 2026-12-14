@@ -40056,5 +40056,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797281417322,
+    "title": "Eszter Balint",
+    "date": "2027-05-08",
+    "time": "19:00",
+    "venue": "MASS MoCA",
+    "venueUrl": "https://massmoca.org/performances/",
+    "location": "North Adams, MA",
+    "mapsUrl": "https://maps.app.goo.gl/SttEGBLzqFEAu41cA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797281412850-webcuts-wsp27-eszter-balints-i-hate-memory-600-x-364.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
