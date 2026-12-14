@@ -40028,5 +40028,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797278448892,
+    "title": "Paul Spring, Camp Saint Helene",
+    "date": "2027-01-22",
+    "time": "20:00",
+    "venue": "The Half Moon",
+    "venueUrl": "https://www.thehalfmoonhudson.com/events",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/2xtXkdDVa2REhf9VA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797278442214-unnamed-17.jpg",
+    "price": "$15",
+    "free": false,
+    "_manual": true
   }
 ]
