@@ -463,10 +463,6 @@
   "Tempo Arts||2026-10-15||20:00": "approved",
   "Tempo Arts||2026-10-18||16:00": "approved",
   "Tempo Arts||2026-10-30||20:00": "approved",
-  "Tempo Arts||2026-12-12||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787540053514
-  },
   "Tempo Arts||2026-12-12||20:00": "approved",
   "The Falcon||2026-09-12||19:30": "approved",
   "The Falcon||2026-10-08||19:30": "approved",
@@ -828,10 +824,6 @@
     "hiddenAt": 1790283922036
   },
   "Tubby's||2026-12-19||20:00": "approved",
-  "Bardavon||2026-12-12||": {
-    "status": "rejected",
-    "hiddenAt": 1790333136982
-  },
   "Bardavon||2026-12-13||": {
     "status": "rejected",
     "hiddenAt": 1790333146596
@@ -849,10 +841,6 @@
   "Towne Crier Café||2026-10-04||11:30 am": {
     "status": "rejected",
     "hiddenAt": 1790420224821
-  },
-  "Tubby’s||2026-12-12||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790420259163
   },
   "Towne Crier Café||2026-10-09||18:30": "approved",
   "Assembly Kingston||2026-11-04||20:00": "approved",
@@ -1118,10 +1106,6 @@
     "hiddenAt": 1793184952960
   },
   "Bardavon||2026-12-03||19:30": "approved",
-  "Bardavon||2026-12-12||2:00 PM, 7:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1793269360012
-  },
   "Bardavon||2026-12-13||3:00 PM": {
     "status": "rejected",
     "hiddenAt": 1793269371205
@@ -1508,10 +1492,6 @@
     "status": "rejected",
     "hiddenAt": 1795001770051
   },
-  "The Grand||2026-12-12||": {
-    "status": "rejected",
-    "hiddenAt": 1795001801317
-  },
   "The Local Saugerties||2026-12-18||": {
     "status": "rejected",
     "hiddenAt": 1795001806689
@@ -1550,14 +1530,6 @@
     "hiddenAt": 1795605183068
   },
   "Bardavon||2026-12-05||15:00": "approved",
-  "Bardavon||2026-12-12||2:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795605262199
-  },
-  "Bardavon||2026-12-12||7:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795605267151
-  },
   "Bardavon||2027-02-13||7:30 PM": {
     "status": "rejected",
     "hiddenAt": 1795605312412
@@ -1592,10 +1564,6 @@
     "hiddenAt": 1795605893053
   },
   "Love, Velma||2026-12-18||19:00": "approved",
-  "MASS MoCA||2026-12-12||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795605923190
-  },
   "NoFun||2026-11-25||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1795606012846
@@ -1688,10 +1656,6 @@
   "Tompkins Corners Cultural Center||2027-05-22||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1795607250074
-  },
-  "Town of Ulster Library||2026-12-12||11:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1795607389239
   },
   "Town of Ulster Library||2026-12-12||11:00": "approved",
   "Towne Crier Café||2026-11-26||12:00 am": {
@@ -1935,10 +1899,6 @@
     "status": "rejected",
     "hiddenAt": 1796299475000
   },
-  "Tempo Arts||2026-12-12||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796388038783
-  },
   "Tempo Arts||2026-12-13||6:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796388048093
@@ -1966,10 +1926,6 @@
   "Keegan Ales||2026-12-24||12:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796603358797
-  },
-  "Stissing Center||2026-12-12||7:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796603374324
   },
   "Tempo Arts||2027-01-01||3:00 pm": {
     "status": "rejected",
@@ -2032,10 +1988,6 @@
     "status": "rejected",
     "hiddenAt": 1796648968420
   },
-  "Colony Woodstock||2026-12-12||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796729780943
-  },
   "Colony Woodstock||2026-12-13||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796729790093
@@ -2048,17 +2000,9 @@
     "status": "rejected",
     "hiddenAt": 1796816197766
   },
-  "NoFun||2026-12-12||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796816249860
-  },
   "NoFun||2026-12-13||4:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796816258794
-  },
-  "The Living Room at Full Circle||2026-12-12||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796816274705
   },
   "The Living Room at Full Circle||2026-12-13||2:00 PM": {
     "status": "rejected",
