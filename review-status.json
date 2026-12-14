@@ -2153,5 +2153,9 @@
   "NoFun||2026-12-19||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797249597356
+  },
+  "NoFun||2026-12-20||8:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1797249605577
   }
 }
