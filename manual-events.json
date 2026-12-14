@@ -40042,5 +40042,19 @@
     "price": "$15",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797278511362,
+    "title": "The Secret Trio",
+    "date": "2027-01-02",
+    "time": "19:00",
+    "venue": "Dreamland Recording Studio",
+    "venueUrl": "https://www.instagram.com/temenos.center/",
+    "location": "Hurley, NY",
+    "mapsUrl": "https://maps.app.goo.gl/BytB3SwBfc8ec9Ru7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797278501297-unnamed-18.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
