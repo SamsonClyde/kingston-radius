@@ -247,10 +247,6 @@
   "The Falcon||2026-11-27||19:30": "approved",
   "The Falcon||2026-11-28||19:30": "approved",
   "The Falcon||2026-12-05||19:30": "approved",
-  "The Falcon||2026-12-13||See website": {
-    "status": "rejected",
-    "hiddenAt": 1787076939358
-  },
   "The Falcon||2026-12-13||19:30": "approved",
   "The Falcon||2026-12-17||See website": {
     "status": "rejected",
@@ -509,10 +505,6 @@
   "Old Dutch Church||2026-10-25||16:00": "approved",
   "Tompkins Corners Cultural Center||2026-09-12||19:30": "approved",
   "Tompkins Corners Cultural Center||2026-09-27||14:00": "approved",
-  "Tompkins Corners Cultural Center||2026-12-13||7:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787576090422
-  },
   "Tompkins Corners Cultural Center||2026-12-18||3:00 pm": {
     "status": "rejected",
     "hiddenAt": 1787576092693
@@ -824,10 +816,6 @@
     "hiddenAt": 1790283922036
   },
   "Tubby's||2026-12-19||20:00": "approved",
-  "Bardavon||2026-12-13||": {
-    "status": "rejected",
-    "hiddenAt": 1790333146596
-  },
   "Glen Falls House||2026-10-09||23:00": "approved",
   "Bardavon||2026-12-17||7:30 PM": {
     "status": "rejected",
@@ -1106,10 +1094,6 @@
     "hiddenAt": 1793184952960
   },
   "Bardavon||2026-12-03||19:30": "approved",
-  "Bardavon||2026-12-13||3:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1793269371205
-  },
   "Bardavon||2027-01-30||": {
     "status": "rejected",
     "hiddenAt": 1793269412460
@@ -1126,10 +1110,6 @@
   "Bard College Conservatory||2026-12-04||10:00 am": {
     "status": "rejected",
     "hiddenAt": 1793704938191
-  },
-  "Bard College Conservatory||2026-12-13||": {
-    "status": "rejected",
-    "hiddenAt": 1793705525278
   },
   "Bard College Conservatory||2026-12-14||": {
     "status": "rejected",
@@ -1189,10 +1169,6 @@
   "Tompkins Corners Cultural Center||2027-04-29||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1793706790022
-  },
-  "Towne Crier Café||2026-12-13||5:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793706857682
   },
   "Towne Crier Café||2026-12-18||8:00 pm": {
     "status": "rejected",
@@ -1577,14 +1553,6 @@
     "status": "rejected",
     "hiddenAt": 1795606165506
   },
-  "Snapper Magee's||2026-12-13||4:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795606181825
-  },
-  "Stissing Center||2026-12-13||3:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795606201143
-  },
   "Tempo Arts||2026-11-28||23:00": "approved",
   "Tempo Arts||2026-12-08||20:00": "approved",
   "Tempo Arts||2026-12-11||7:30 pm": {
@@ -1644,10 +1612,6 @@
   "Time & Space Limited||2026-11-30||6:30 PM": {
     "status": "rejected",
     "hiddenAt": 1795607230994
-  },
-  "Time & Space Limited||2026-12-13||12:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795607242130
   },
   "Time & Space Limited||2027-02-06||5:00 PM": {
     "status": "rejected",
@@ -1755,17 +1719,9 @@
     "status": "rejected",
     "hiddenAt": 1795608535603
   },
-  "Keegan Ales||2026-12-13||2:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795989251381
-  },
   "Stissing Center||2026-11-29||": {
     "status": "rejected",
     "hiddenAt": 1795989416090
-  },
-  "Stissing Center||2026-12-13||": {
-    "status": "rejected",
-    "hiddenAt": 1795989442196
   },
   "Stissing Center||2026-12-18||": {
     "status": "rejected",
@@ -1855,10 +1811,6 @@
     "status": "rejected",
     "hiddenAt": 1796210952902
   },
-  "Tinker Street Tavern||2026-12-13||20:00": {
-    "status": "rejected",
-    "hiddenAt": 1796296661357
-  },
   "Tinker Street Tavern||2026-12-20||20:00": {
     "status": "rejected",
     "hiddenAt": 1796296667822
@@ -1899,10 +1851,6 @@
     "status": "rejected",
     "hiddenAt": 1796299475000
   },
-  "Tempo Arts||2026-12-13||6:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796388048093
-  },
   "Tempo Arts||2026-12-18||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1796388052825
@@ -1939,10 +1887,6 @@
   "Tompkins Corners Cultural Center||2027-06-03||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1796603532358
-  },
-  "Towne Crier Café||2026-12-13||11:30 am": {
-    "status": "rejected",
-    "hiddenAt": 1796603536710
   },
   "Towne Crier Café||2027-01-08||8:00 pm": {
     "status": "rejected",
@@ -1988,10 +1932,6 @@
     "status": "rejected",
     "hiddenAt": 1796648968420
   },
-  "Colony Woodstock||2026-12-13||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796729790093
-  },
   "Bard College Conservatory||2026-12-15||9:00 am": {
     "status": "rejected",
     "hiddenAt": 1796816194073
@@ -1999,18 +1939,6 @@
   "Keegan Ales||2026-12-25||7:00 am": {
     "status": "rejected",
     "hiddenAt": 1796816197766
-  },
-  "NoFun||2026-12-13||4:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796816258794
-  },
-  "The Living Room at Full Circle||2026-12-13||2:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796816279554
-  },
-  "The Living Room at Full Circle||2026-12-13||6:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796816283209
   },
   "The Living Room at Full Circle||2026-12-19||5:00 PM": {
     "status": "rejected",
@@ -2078,10 +2006,6 @@
     "hiddenAt": 1796864947489
   },
   "St. James Methodist Church||2026-12-20||16:00": "approved",
-  "Union Street Brewing Co.||2026-12-13||4:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796865578560
-  },
   "Daryl's House Club||2027-01-06||19:00": {
     "status": "rejected",
     "hiddenAt": 1796902050593
@@ -2133,10 +2057,6 @@
     "hiddenAt": 1797075274021
   },
   "Tempo Arts||2027-01-22||20:00": "approved",
-  "The Half Moon||2026-12-13||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797075360677
-  },
   "The Half Moon||2026-12-13||20:00": "approved",
   "The Half Moon||2026-12-16||8:00 pm": {
     "status": "rejected",
