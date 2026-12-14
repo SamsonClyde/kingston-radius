@@ -38904,7 +38904,7 @@
   },
   {
     "id": 1796860181774,
-    "title": "Catskill Winter Solstice",
+    "title": "Catskill Winter Solstice - Catskill Mountain String Band",
     "date": "2026-12-21",
     "time": "16:00",
     "venue": "Village of Catskill",
@@ -38914,7 +38914,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796860177425-unnamed-1.jpg",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1796860499801,
