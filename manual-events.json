@@ -40168,5 +40168,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797335039166,
+    "title": "NYE Bash",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "venue": "NoFun",
+    "venueUrl": "https://www.nofuntroy.com/events",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/GRbCRRS7txtQCFU37",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797335035572-images.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
