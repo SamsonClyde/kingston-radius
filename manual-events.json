@@ -40126,5 +40126,33 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797334800067,
+    "title": "Andy Stott",
+    "date": "2027-01-31",
+    "time": "20:00",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797334796871-unnamed-20.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
+  },
+  {
+    "id": 1797334889464,
+    "title": "Andy Stott",
+    "date": "2027-01-31",
+    "time": "20:00",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797334886387-unnamed-20.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
