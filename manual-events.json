@@ -40380,5 +40380,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797422071945,
+    "title": "Rayn, Josh The Profit, Dub",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "venue": "Snug Harbor",
+    "venueUrl": "https://www.instagram.com/snugsnpz_38main/",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://maps.app.goo.gl/UxtL3uvDoYHidUS4A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797422068633-unnamed-27.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
