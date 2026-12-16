@@ -15988,18 +15988,18 @@
   },
   {
     "id": 400,
-    "date": "2026-11-01",
-    "title": "Marvin \"Bugalu\" Smith",
-    "venue": "The Falcon",
-    "venueUrl": "https://www.liveatthefalcon.com",
-    "location": "Marlboro, NY",
-    "mapsUrl": "https://maps.google.com/?q=1348+Route+9W+Marlboro+NY",
-    "time": "19:30",
+    "date": "2027-06-19",
+    "title": "James Jorge & One of His Bands",
+    "venue": "Westwind Orchard",
+    "venueUrl": "https://www.westwindorchard.com/events/2026/7/25/james-jorge-amp-one-of-his-bands-fgkbr-gha7d-x5l4n",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/i58bW9eeGFi6RZy18",
+    "time": "17:00",
     "price": "See website",
     "free": false,
     "_source": "scraped",
-    "_manual": true,
-    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1791975052003-6a9f2392b585368624e75e6f-mbs.jpg"
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797420392768-james-maldonado.webp",
+    "_manual": true
   },
   {
     "id": 412,
