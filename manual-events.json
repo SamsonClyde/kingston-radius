@@ -40425,7 +40425,7 @@
   },
   {
     "id": 1797464128911,
-    "title": "PS21 The Dark - Annea Lockwood Piano Burning",
+    "title": "PS21 The Dark | Annea Lockwood - Piano Burning",
     "date": "2027-02-12",
     "time": "17:00",
     "venue": "PS21 Chatham",
@@ -40435,7 +40435,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797464116868-27dark-annealockwood-piano-burning-select1-cr-tylerkidder.jpg",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1797464416948,
