@@ -40497,7 +40497,7 @@
   {
     "id": 1797465252647,
     "title": "PS21 The Dark | Eternal September - William Brittelle and Collaborators",
-    "date": "2027-01-15",
+    "date": "2027-02-15",
     "time": "10:00",
     "venue": "Rewraps",
     "venueUrl": "https://ps21chatham.org/",
@@ -40506,7 +40506,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465243403-27dark-eternalseptember-digitalriptide-etc-select.jpg",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1797465297797,
