@@ -4728,18 +4728,18 @@
   },
   {
     "id": 402,
-    "date": "2026-10-15",
-    "title": "Love Deluxe: a SADE tribute | Natalie Forteza",
-    "venue": "The Falcon",
-    "venueUrl": "https://www.liveatthefalcon.com",
-    "location": "Marlboro, NY",
-    "mapsUrl": "https://maps.google.com/?q=1348+Route+9W+Marlboro+NY",
-    "time": "19:30",
+    "date": "2027-07-03",
+    "title": "Anatole Trio",
+    "venue": "Westwind Orchard",
+    "venueUrl": "https://www.westwindorchard.com/events/2026/5/24/anatole-trio-b5n45-3pedl-ts289",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/i58bW9eeGFi6RZy18",
+    "time": "17:00",
     "price": "See website",
     "free": false,
-    "_source": "manual",
-    "_manual": true,
-    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1791974714420-6a62a3494d0a82e668fe9824-4-19-natalie-forteza-rogwalker-013-.jpeg"
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797420427475-anatole-trio-new.webp",
+    "_manual": true
   },
   {
     "id": 411,
