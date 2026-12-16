@@ -40295,5 +40295,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797420823976,
+    "title": "Limited Release Trio",
+    "date": "2027-10-23",
+    "time": "16:00",
+    "venue": "Westwind Orchard",
+    "venueUrl": "https://www.westwindorchard.com/events",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/i58bW9eeGFi6RZy18",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797420821430-nicosoffiato.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
