@@ -40210,5 +40210,20 @@
     "price": "$15+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 408,
+    "date": "2027-09-05",
+    "title": "Mario Rincon",
+    "venue": "Westwind Orchard",
+    "venueUrl": "https://www.westwindorchard.com/events/2025/5/3/live-music-with-mario-rincon-sdnts-nlmap-zr9n7-shydb",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/i58bW9eeGFi6RZy18",
+    "time": "17:00",
+    "price": "See website",
+    "free": false,
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797420512185-mario-rincon-photo-6.webp",
+    "_manual": true
   }
 ]
