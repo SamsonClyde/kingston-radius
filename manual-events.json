@@ -40578,5 +40578,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465520420,
+    "title": "PS21 The Dark | Adam Tendler - Winter Music",
+    "date": "2027-02-15",
+    "time": "14:00",
+    "venue": "Hudson Harmonic",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cf4gKpApEsoxXPM28",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465514692-27dark-adam-tendler.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
