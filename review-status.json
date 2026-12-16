@@ -2157,5 +2157,9 @@
   "Unicorn Bar||2027-01-09||4:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797420021662
+  },
+  "Westwind Orchard||2027-05-22||5:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797420025531
   }
 }
