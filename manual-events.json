@@ -40394,5 +40394,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797422149547,
+    "title": "Winter Concert",
+    "date": "2026-12-17",
+    "time": "19:00",
+    "venue": "Hudson Hall",
+    "venueUrl": "https://hudsonhall.org/events/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.google.com/?q=327+Warren+St+Hudson+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797422126334-unnamed-28.jpg",
+    "price": "free",
+    "free": false,
+    "_manual": true
   }
 ]
