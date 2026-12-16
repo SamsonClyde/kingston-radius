@@ -5856,18 +5856,18 @@
   },
   {
     "id": 410,
-    "date": "2026-10-17",
-    "title": "Westerlund, Hagen",
-    "venue": "Tubby's",
-    "venueUrl": "https://www.tubbyskingston.com/calendar/westerlund-hagen",
-    "location": "Kingston, NY",
-    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
-    "time": "20:00",
+    "date": "2027-09-25",
+    "title": "James Jorge & One of His Bands",
+    "venue": "Westwind Orchard",
+    "venueUrl": "https://www.westwindorchard.com/events/2026/7/25/james-jorge-amp-one-of-his-bands-fgkbr-gha7d-x5l4n-yzrd6-rybp8-3tjxb",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/i58bW9eeGFi6RZy18",
+    "time": "17:00",
     "price": "See website",
     "free": false,
-    "_source": "manual",
-    "_manual": true,
-    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1792191494850-1000090052.jpg"
+    "_source": "scraped",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797420552459-james-maldonado.webp",
+    "_manual": true
   },
   {
     "id": 418,
