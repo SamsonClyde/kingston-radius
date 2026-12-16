@@ -2189,5 +2189,9 @@
   "St. James Methodist Church||2027-01-04||6:45 pm": {
     "status": "rejected",
     "hiddenAt": 1797420258181
+  },
+  "St. James Methodist Church||2027-01-11||6:45 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797420264724
   }
 }
