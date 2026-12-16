@@ -1431,10 +1431,6 @@
     "hiddenAt": 1794915310315
   },
   "Tubby's||2027-01-16||20:00": "approved",
-  "Tubby's||2026-12-15||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794915551068
-  },
   "Tubby's||2026-12-15||20:00": "approved",
   "Tubby's||2027-04-11||7:00 pm": {
     "status": "rejected",
@@ -1483,10 +1479,6 @@
   "Bard College Conservatory||2026-12-11||11:00 am": {
     "status": "rejected",
     "hiddenAt": 1795087666998
-  },
-  "Bard College Conservatory||2026-12-15||": {
-    "status": "rejected",
-    "hiddenAt": 1795087671462
   },
   "NoFun||2026-11-20||19:00": "approved",
   "Tompkins Corners Cultural Center||2027-05-18||7:00 pm": {
@@ -1979,10 +1971,6 @@
     "status": "rejected",
     "hiddenAt": 1796864112685
   },
-  "Keegan Ales||2026-12-15||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796864117813
-  },
   "Love, Velma||2027-03-19||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796864432560
@@ -2129,10 +2117,6 @@
   "Towne Crier Café||2027-01-22||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797160502783
-  },
-  "NoFun||2026-12-15||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797249547098
   },
   "NoFun||2026-12-16||8:00 PM": {
     "status": "rejected",
