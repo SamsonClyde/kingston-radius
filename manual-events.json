@@ -40309,5 +40309,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797421102089,
+    "title": "Eugene Tyler Band",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "venue": "Windham Local",
+    "venueUrl": "https://www.instagram.com/thewindhamlocal/",
+    "location": "Windham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9cMYk3BLQ5vDbWTD8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797421068651-unnamed-21.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
