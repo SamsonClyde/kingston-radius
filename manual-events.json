@@ -40592,5 +40592,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465577131,
+    "title": "PS21 The Dark | El Khat",
+    "date": "2027-02-15",
+    "time": "20:30",
+    "venue": "Hudson Harmonic",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cf4gKpApEsoxXPM28",
+    "posterUrl": "",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
