@@ -38314,7 +38314,7 @@
   },
   {
     "id": 1796651432827,
-    "title": "Wealthy Jane, Stella and the Reptillians",
+    "title": "Wealthy Jane, The Kissing Well, Stella and the Reptillians",
     "date": "2027-01-21",
     "time": "",
     "venue": "Avalon Lounge",
@@ -38324,7 +38324,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796651428016-unknown-1.webp",
     "price": "$15",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1796729928321,
