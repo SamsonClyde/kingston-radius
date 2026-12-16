@@ -40451,5 +40451,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797464804789,
+    "title": "PS21 The Dark | Peni Candra Rini with Andy McGraw, Shahzad Ismaily, Sebastian Rochford - Bising! Experimental Macapat",
+    "date": "2027-02-13",
+    "time": "20:30",
+    "venue": "Crandell Theatre",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KjLufZSUxPnMUzTh8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797464780285-27dark-penicandrarini-select1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
