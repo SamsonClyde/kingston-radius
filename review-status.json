@@ -2161,5 +2161,9 @@
   "Westwind Orchard||2027-05-22||5:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797420149386
+  },
+  "Bardavon||2027-02-11||10:00 AM": {
+    "status": "rejected",
+    "hiddenAt": 1797420187715
   }
 }
