@@ -40549,5 +40549,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465365044,
+    "title": "PS21 The Dark | Eternal September - William Brittelle and Collaborators",
+    "date": "2027-02-19",
+    "time": "10:00",
+    "venue": "Rewraps",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/DhwWJAuHd1aoSUEj6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465356328-27dark-eternalseptember-digitalriptide-etc-select.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
