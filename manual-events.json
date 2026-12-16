@@ -40365,5 +40365,19 @@
     "price": "$10",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797421945589,
+    "title": "Matt Evans, Robbie Wing, Dan Schwartz, Michael Montgomery, Adam Siegel",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "venue": "Avalon Lounge",
+    "venueUrl": "https://www.theavalonlounge.com/show-calendar",
+    "location": "Catskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KxKYfY86NzkhCB4K6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797421939904-unnamed-25.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
