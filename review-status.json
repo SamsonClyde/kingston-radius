@@ -2169,5 +2169,9 @@
   "Bardavon||2027-03-17||10:00 AM": {
     "status": "rejected",
     "hiddenAt": 1797420191428
+  },
+  "Bardavon||2027-03-30||10:00 AM": {
+    "status": "rejected",
+    "hiddenAt": 1797420194226
   }
 }
