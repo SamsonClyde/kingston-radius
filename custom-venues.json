@@ -1456,5 +1456,11 @@
     "location": "Wappinger, NY",
     "mapsUrl": "https://maps.app.goo.gl/MhnfUME4taneA8rw5",
     "drive": 49
+  },
+  "Windham Local": {
+    "venueUrl": "https://www.instagram.com/thewindhamlocal/",
+    "location": "Windham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9cMYk3BLQ5vDbWTD8",
+    "drive": 52
   }
 }
