@@ -2205,5 +2205,9 @@
   "Stockade Tavern||2026-12-19||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797420281150
+  },
+  "The Grand||2026-12-17||8:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1797420292295
   }
 }
