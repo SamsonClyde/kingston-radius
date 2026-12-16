@@ -2272,5 +2272,10 @@
     "status": "rejected",
     "hiddenAt": 1797420542283
   },
-  "Westwind Orchard||2027-08-21||17:00": "approved"
+  "Westwind Orchard||2027-08-21||17:00": "approved",
+  "Westwind Orchard||2027-09-25||5:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797420560080
+  },
+  "Westwind Orchard||2027-09-25||17:00": "approved"
 }
