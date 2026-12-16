@@ -40436,5 +40436,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797464416948,
+    "title": "PS21 The Dark | Nadia Sirota & Ensemble W - Keep in Touch",
+    "date": "2027-02-13",
+    "time": "15:00",
+    "venue": "Hudson Harmonic",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cf4gKpApEsoxXPM28",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797464408982-nadia-sirota-by-luz-gallardo.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
