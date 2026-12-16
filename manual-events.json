@@ -40408,5 +40408,19 @@
     "price": "free",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797422309249,
+    "title": "Zoë Aqua and her Transylvanian Band",
+    "date": "2027-01-14",
+    "time": "19:00",
+    "venue": "Morton Memorial Library",
+    "venueUrl": "https://www.zoeaqua.com/",
+    "location": "Rhinecliff, NY",
+    "mapsUrl": "https://maps.app.goo.gl/PPcRgVw8wmYNQGpSA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797422304202-poster-copy.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
