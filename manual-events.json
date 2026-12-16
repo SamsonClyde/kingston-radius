@@ -40479,5 +40479,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465064452,
+    "title": "PS21 The Dark | Peni Candra Rini - The Wheel with BlackBox Ensemble and Andy McGraw",
+    "date": "2027-02-14",
+    "time": "19:30",
+    "venue": "Hudson Harmonic",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cf4gKpApEsoxXPM28",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465049429-gaudeamus-20260909-julian-tjon-sack-kie-and-laurence-gaudrea.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
