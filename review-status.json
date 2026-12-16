@@ -2181,5 +2181,9 @@
   "Castaways Bar & Grill||2026-12-18||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797420203549
+  },
+  "Lace Mill||2026-12-17||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797420253823
   }
 }
