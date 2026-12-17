@@ -2296,5 +2296,9 @@
   "Tempo Arts||2027-01-28||8:15 pm": {
     "status": "rejected",
     "hiddenAt": 1797507905827
+  },
+  "Tempo Arts||2027-01-29||8:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797507908502
   }
 }
