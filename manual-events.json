@@ -40844,5 +40844,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797467942247,
+    "title": "Bel & Stephen's Birthday Bash - DJs: Leo, Morgan, Chris, Cory, David, Gonzalo, Jo",
+    "date": "2026-12-30",
+    "time": "16:00",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797467911452-unnamed-31.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
