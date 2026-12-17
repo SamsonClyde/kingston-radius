@@ -1504,5 +1504,11 @@
     "location": "Peekskill, NY",
     "mapsUrl": "https://maps.app.goo.gl/h5bzGSHN7jf1LniJ7",
     "drive": 73
+  },
+  "Mothership": {
+    "venueUrl": "https://www.viewcy.com/event/the_winter_of_our_dis",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.app.goo.gl/PFC2wyJwd9CgQ1oZ6",
+    "drive": 18
   }
 }
