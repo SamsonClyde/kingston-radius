@@ -40732,5 +40732,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797466304243,
+    "title": "PS21 The Dark | Aja Monet - The Color of Rain",
+    "date": "2027-02-20",
+    "time": "20:30",
+    "venue": "Crandell Theatre",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KjLufZSUxPnMUzTh8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797466294984-27dark-aja-monet-the-color-of-rain-select1-cr-daniel-n-johns.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
