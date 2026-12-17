@@ -41027,5 +41027,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797507671433,
+    "title": "The Winter of Our Disco Tent - DJ Avinash",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "venue": "Mothership",
+    "venueUrl": "https://www.viewcy.com/event/the_winter_of_our_dis",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.app.goo.gl/PFC2wyJwd9CgQ1oZ6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797507655974-unnamed-3.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
