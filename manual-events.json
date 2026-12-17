@@ -40956,5 +40956,19 @@
     "price": "$78+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797475578974,
+    "title": "Revival (CCR Cover Band)",
+    "date": "2027-04-11",
+    "time": "19:00",
+    "venue": "Palace Theater",
+    "venueUrl": "https://www.palacealbany.org/events/all",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/kQjYwCKcZSeJRCbd8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797475562560-revival-albany-540x540-final-11c889cf23-t.webp",
+    "price": "$43+",
+    "free": false,
+    "_manual": true
   }
 ]
