@@ -40872,5 +40872,19 @@
     "price": "$10+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797471512545,
+    "title": "Swing Social with Krisha & the Krew",
+    "date": "2027-01-28",
+    "time": "20:15",
+    "venue": "Tempo Arts",
+    "venueUrl": "https://tempokingston.org/events/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=Tempo+Kingston+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797471503468-k-and-k-photo-1080x720.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
