@@ -40816,5 +40816,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797467548295,
+    "title": "Frank Migliorelli",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "Rock Da Casbah",
+    "venueUrl": "https://www.instagram.com/andaluciaprojectny/",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/hxwRzV1LDWkGx3gL8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797467543168-unnamed-29.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
