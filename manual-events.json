@@ -41013,5 +41013,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797507211593,
+    "title": "Snowdown Ski Club - House DJs",
+    "date": "2027-01-30",
+    "time": "16:00",
+    "venue": "Factoria at Charles Point",
+    "venueUrl": "https://www.instagram.com/snowdownapresparty/",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/h5bzGSHN7jf1LniJ7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797507209770-unnamed-2.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
