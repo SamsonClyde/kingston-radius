@@ -1052,10 +1052,6 @@
     "hiddenAt": 1793010754171
   },
   "Love, Velma||2026-12-31||20:00": "approved",
-  "The Falcon||2026-12-16||See website": {
-    "status": "rejected",
-    "hiddenAt": 1793109897502
-  },
   "The Half Moon||2026-11-14||20:00": "approved",
   "Basilica Hudson||2026-11-13||See website": {
     "status": "rejected",
@@ -1110,10 +1106,6 @@
   "Bard College Conservatory||2026-12-04||10:00 am": {
     "status": "rejected",
     "hiddenAt": 1793704938191
-  },
-  "Bard College Conservatory||2026-12-16||": {
-    "status": "rejected",
-    "hiddenAt": 1793705531233
   },
   "Keegan Ales||2026-11-06||9:00 pm": {
     "status": "rejected",
@@ -1256,10 +1248,6 @@
   "The Grand||2026-11-14||": {
     "status": "rejected",
     "hiddenAt": 1794310359679
-  },
-  "The Grand||2026-12-16||": {
-    "status": "rejected",
-    "hiddenAt": 1794310365314
   },
   "The Local Saugerties||2026-11-14||8:00 PM": {
     "status": "rejected",
@@ -1546,10 +1534,6 @@
   "Tempo Arts||2026-12-11||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1795606821025
-  },
-  "Tempo Arts||2026-12-16||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1795606826693
   },
   "Tempo Arts||2026-12-17||7:00 pm": {
     "status": "rejected",
@@ -1884,14 +1868,6 @@
     "status": "rejected",
     "hiddenAt": 1796603542894
   },
-  "Unicorn Bar||2026-12-16||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796603546828
-  },
-  "Unicorn Bar||2026-12-16||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796603549999
-  },
   "Tompkins Corners Cultural Center||2027-06-05||4:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796648943482
@@ -2042,10 +2018,6 @@
   },
   "Tempo Arts||2027-01-22||20:00": "approved",
   "The Half Moon||2026-12-13||20:00": "approved",
-  "The Half Moon||2026-12-16||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797075373487
-  },
   "Tompkins Corners Cultural Center||2027-06-09||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797075377971
@@ -2117,10 +2089,6 @@
   "Towne Crier Café||2027-01-22||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797160502783
-  },
-  "NoFun||2026-12-16||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797249555153
   },
   "NoFun||2026-12-18||8:00 PM": {
     "status": "rejected",
@@ -2283,10 +2251,6 @@
     "hiddenAt": 1797420579138
   },
   "Westwind Orchard||2027-10-16||17:00": "approved",
-  "Colony Woodstock||2026-12-16||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797468182464
-  },
   "Colony Woodstock||2026-12-17||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797468309998
