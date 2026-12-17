@@ -2282,5 +2282,9 @@
     "status": "rejected",
     "hiddenAt": 1797420579138
   },
-  "Westwind Orchard||2027-10-16||17:00": "approved"
+  "Westwind Orchard||2027-10-16||17:00": "approved",
+  "Colony Woodstock||2026-12-16||7:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1797468182464
+  }
 }
