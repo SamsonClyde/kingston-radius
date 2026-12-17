@@ -40942,5 +40942,19 @@
     "price": "$46+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797475453469,
+    "title": "STYX",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "venue": "Palace Theater",
+    "venueUrl": "https://www.palacealbany.org/events/all",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/kQjYwCKcZSeJRCbd8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797475421248-styx-alb-1080x1080-a0899f3fa5-t.webp",
+    "price": "$78+",
+    "free": false,
+    "_manual": true
   }
 ]
