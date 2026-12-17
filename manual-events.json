@@ -40928,5 +40928,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797475363912,
+    "title": "High Society - DJ Legend, DJ Kingbully",
+    "date": "2027-01-30",
+    "time": "21:00",
+    "venue": "Palace Theater",
+    "venueUrl": "https://www.palacealbany.org/events/all",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/kQjYwCKcZSeJRCbd8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797475282044-highsociety27-thumb-c3fe0a16a7-t.webp",
+    "price": "$46+",
+    "free": false,
+    "_manual": true
   }
 ]
