@@ -1486,5 +1486,11 @@
     "location": "Chatham, NY",
     "mapsUrl": "https://maps.app.goo.gl/fad45CtJENqFj8eX8",
     "drive": 56
+  },
+  "Main Street Chatham": {
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/PQnwRgKDhMgUdXYWA",
+    "drive": 57
   }
 }
