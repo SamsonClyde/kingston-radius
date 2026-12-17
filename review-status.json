@@ -2288,5 +2288,9 @@
     "status": "rejected",
     "hiddenAt": 1797476070425
   },
-  "Tubby's||2027-01-02||20:00": "approved"
+  "Tubby's||2027-01-02||20:00": "approved",
+  "Keegan Ales||2026-12-22||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797507903449
+  }
 }
