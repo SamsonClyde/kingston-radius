@@ -40606,5 +40606,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465649744,
+    "title": "PS21 The Dark | Thomas Feng - Prayer and Despair",
+    "date": "2027-02-16",
+    "time": "17:00",
+    "venue": "Hudson Harmonic",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cf4gKpApEsoxXPM28",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465641309-27dark-thomasfeng-prayeranddespair-select.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
