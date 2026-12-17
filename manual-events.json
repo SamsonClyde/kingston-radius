@@ -40690,5 +40690,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797466085849,
+    "title": "PS21 The Dark | Half Waif - A Night on Earth",
+    "date": "2027-02-16",
+    "time": "20:30",
+    "venue": "Crandell Theatre",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KjLufZSUxPnMUzTh8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797466078658-27dark-half-waif.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
