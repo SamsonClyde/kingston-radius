@@ -40620,5 +40620,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465692985,
+    "title": "PS21 The Dark | Elori Saxl and Henry Solomon",
+    "date": "2027-02-17",
+    "time": "19:30",
+    "venue": "Hudson Harmonic",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cf4gKpApEsoxXPM28",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465684358-27dark-elorisaxl-henrysolomon-select-cr-elsagottvall.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
