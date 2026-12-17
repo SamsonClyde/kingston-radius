@@ -1474,5 +1474,11 @@
     "location": "Chatham, NY",
     "mapsUrl": "https://maps.app.goo.gl/DhwWJAuHd1aoSUEj6",
     "drive": 57
+  },
+  "EMPAC": {
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/H6XLFqxaxxLxcFJL9",
+    "drive": 61
   }
 }
