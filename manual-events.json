@@ -40788,5 +40788,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797466893403,
+    "title": "PS21 The Dark | Luminol",
+    "date": "2027-02-20",
+    "time": "19:00",
+    "venue": "Stonykill Coffee & Records",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/fad45CtJENqFj8eX8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797466850673-27dark-luminol-select1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
