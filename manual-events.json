@@ -40718,5 +40718,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797466231464,
+    "title": "PS21 The Dark | Order of the Illusive - Tetsuo: The Iron Man",
+    "date": "2027-02-19",
+    "time": "21:30",
+    "venue": "Crandell Theatre",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Chatham, NY",
+    "mapsUrl": "https://maps.app.goo.gl/KjLufZSUxPnMUzTh8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797466226258-orderofillusive-tetsuothe-iron-man-select1-cr-richard-loveri.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
