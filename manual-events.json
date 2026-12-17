@@ -40676,5 +40676,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797465934348,
+    "title": "PS21 The Dark | Paul de Jong and Matthew Gold - The Fall of the House of Usher",
+    "date": "2027-02-15",
+    "time": "16:00",
+    "venue": "Time & Space Limited",
+    "venueUrl": "https://ps21chatham.org/",
+    "location": "Hudson, NY",
+    "mapsUrl": "https://maps.app.goo.gl/1yKdQW8g696zu6v68",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797465918902-27dark-pauldejong-matthewgold-fallofthehouseofusher-select.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
