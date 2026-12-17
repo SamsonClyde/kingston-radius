@@ -40985,5 +40985,19 @@
     "price": "$132+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797506863988,
+    "title": "Slip Groove, AM Gold, The Jowls",
+    "date": "2026-12-18",
+    "time": "22:00",
+    "venue": "Snug Harbor",
+    "venueUrl": "https://www.instagram.com/snugsnpz_38main/",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://maps.app.goo.gl/UxtL3uvDoYHidUS4A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797506861055-unnamed.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
