@@ -40970,5 +40970,19 @@
     "price": "$43+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797475650519,
+    "title": "Beck",
+    "date": "2027-04-15",
+    "time": "19:30",
+    "venue": "Palace Theater",
+    "venueUrl": "https://www.palacealbany.org/events/all",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/kQjYwCKcZSeJRCbd8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797475642712-arthouse-beck-2027-instagram-1080x1080-regional-generic-647d.webp",
+    "price": "$132+",
+    "free": false,
+    "_manual": true
   }
 ]
