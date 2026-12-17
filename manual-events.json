@@ -40999,5 +40999,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797506927297,
+    "title": "Holiday Party - DJ Lemonade",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "venue": "Skate Time",
+    "venueUrl": "https://www.instagram.com/skatetimeny/",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/sWfqCHJUHo4hJMdJ6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797506921348-unnamed-1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
