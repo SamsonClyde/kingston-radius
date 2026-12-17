@@ -40830,5 +40830,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797467770627,
+    "title": "Let's Skate - DJ June",
+    "date": "2027-01-09",
+    "time": "17:00",
+    "venue": "Skate Time",
+    "venueUrl": "https://www.instagram.com/skatetimeny/",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/sWfqCHJUHo4hJMdJ6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797467719008-unnamed-30.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
