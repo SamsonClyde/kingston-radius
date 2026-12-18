@@ -41239,5 +41239,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797594630236,
+    "title": "Three Dog Night",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "venue": "Paramount Theater",
+    "venueUrl": "https://paramounthudsonvalley.com/events/",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/K4BUTXiZQQFsneUD7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797594628084-27-04-02-1920x1080-almostqueen.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
