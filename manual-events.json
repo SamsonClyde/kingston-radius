@@ -41111,5 +41111,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797593477663,
+    "title": "Fred Gillen Jr.",
+    "date": "2027-01-10",
+    "time": "14:30",
+    "venue": "Bean Runner Cafe",
+    "venueUrl": "https://www.beanrunnercafe.com/music-events",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/vZjz5gV6k4ZhHTLy5",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797593473320-unnamed-14.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
