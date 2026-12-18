@@ -1510,5 +1510,11 @@
     "location": "Woodstock, NY",
     "mapsUrl": "https://maps.app.goo.gl/PFC2wyJwd9CgQ1oZ6",
     "drive": 18
+  },
+  "Foxfire Mountain House": {
+    "venueUrl": "https://www.instagram.com/foxfiremountainhouse/",
+    "location": "Mount Tremper, NY",
+    "mapsUrl": "https://maps.app.goo.gl/MshjjTdhvxQ1QZAHA",
+    "drive": 29
   }
 }
