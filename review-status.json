@@ -2244,5 +2244,9 @@
   "Tompkins Corners Cultural Center||2027-06-15||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797507912528
+  },
+  "Assembly Kingston||2027-03-12||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797593736605
   }
 }
