@@ -9197,7 +9197,7 @@
   {
     "id": 322,
     "date": "2026-12-18",
-    "title": "Billy Riker & Ramona Lane Christmas Party",
+    "title": "Billy Riker & Ramona Lane Holiday Party",
     "venue": "Keegan Ales",
     "venueUrl": "https://www.keeganales.com/event/billy-riker-christmas-party/",
     "location": "Kingston, NY",
@@ -9205,7 +9205,7 @@
     "time": "20:00",
     "price": "free",
     "free": true,
-    "_source": "scraped",
+    "_source": "manual",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797593268297-unnamed-13.jpg",
     "_manual": true
   },
