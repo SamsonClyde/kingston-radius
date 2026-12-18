@@ -41097,5 +41097,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797593375796,
+    "title": "Billy Riker & Ramona Lane Holiday Party",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "venue": "Snug Harbor",
+    "venueUrl": "https://www.instagram.com/snugsnpz_38main/",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://maps.app.goo.gl/UxtL3uvDoYHidUS4A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797593367611-unnamed-13.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
