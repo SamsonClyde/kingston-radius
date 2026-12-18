@@ -41309,5 +41309,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797594929749,
+    "title": "Jessica Lynn’s A Very Merry Classic Christmas",
+    "date": "2027-12-11",
+    "time": "19:00",
+    "venue": "Paramount Theater",
+    "venueUrl": "https://paramounthudsonvalley.com/events/",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/K4BUTXiZQQFsneUD7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797594927510-a-very-merry-classic-christmas-poster-paramount-2027-sized-1.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
