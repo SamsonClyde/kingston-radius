@@ -41155,5 +41155,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797594273080,
+    "title": "Benise - Spanish Nights by Candlelight",
+    "date": "2027-03-04",
+    "time": "19:00",
+    "venue": "Paramount Theater",
+    "venueUrl": "https://paramounthudsonvalley.com/events/",
+    "location": "Peekskill, NY",
+    "mapsUrl": "https://maps.app.goo.gl/K4BUTXiZQQFsneUD7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797594260942-27-03-04-1920x1080-benise.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
