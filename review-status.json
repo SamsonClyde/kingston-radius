@@ -501,10 +501,6 @@
   "Old Dutch Church||2026-10-25||16:00": "approved",
   "Tompkins Corners Cultural Center||2026-09-12||19:30": "approved",
   "Tompkins Corners Cultural Center||2026-09-27||14:00": "approved",
-  "Tompkins Corners Cultural Center||2026-12-18||3:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1787576092693
-  },
   "Town of Ulster Library||2026-08-29||10:30 am": {
     "status": "rejected",
     "hiddenAt": 1787576094743
@@ -717,10 +713,6 @@
   "Create x Wave Farm x Soundshare||2026-09-29||18:00": {
     "status": "rejected",
     "hiddenAt": 1789413343710
-  },
-  "The Egg||2026-12-18||20:00": {
-    "status": "rejected",
-    "hiddenAt": 1789478314511
   },
   "The Egg||2026-12-19||20:00": {
     "status": "rejected",
@@ -1142,10 +1134,6 @@
     "status": "rejected",
     "hiddenAt": 1793706790022
   },
-  "Towne Crier Café||2026-12-18||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793706867056
-  },
   "Unicorn Bar||2026-11-21||9:00 pm": {
     "status": "rejected",
     "hiddenAt": 1793706913293
@@ -1334,10 +1322,6 @@
     "status": "rejected",
     "hiddenAt": 1794657111103
   },
-  "The Falcon||2026-12-18||See website": {
-    "status": "rejected",
-    "hiddenAt": 1794657168416
-  },
   "The Falcon||2026-12-20||See website": {
     "status": "rejected",
     "hiddenAt": 1794657170724
@@ -1428,10 +1412,6 @@
     "status": "rejected",
     "hiddenAt": 1795001683423
   },
-  "The Local Saugerties||2026-12-18||": {
-    "status": "rejected",
-    "hiddenAt": 1795001806689
-  },
   "Tompkins Corners Cultural Center||2027-05-17||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1795001810995
@@ -1491,10 +1471,6 @@
   "Keegan Ales||2026-12-04||20:00": "approved",
   "Keegan Ales||2026-12-05||8:00 pm": "approved",
   "Keegan Ales||2026-12-06||20:00": "approved",
-  "Love, Velma||2026-12-18||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795605893053
-  },
   "Love, Velma||2026-12-18||19:00": "approved",
   "NoFun||2026-11-25||8:00 PM": {
     "status": "rejected",
@@ -1518,10 +1494,6 @@
   "Tempo Arts||2026-12-17||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795606833355
-  },
-  "Tempo Arts||2026-12-18||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795606842622
   },
   "Tempo Arts||2027-01-01||3:00 PM": {
     "status": "rejected",
@@ -1671,10 +1643,6 @@
     "status": "rejected",
     "hiddenAt": 1795989416090
   },
-  "Stissing Center||2026-12-18||": {
-    "status": "rejected",
-    "hiddenAt": 1795989445437
-  },
   "Towne Crier Café||2027-01-02||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795989476452
@@ -1699,10 +1667,6 @@
   },
   "Tubby's||2027-02-10||20:00": "approved",
   "Unicorn Bar||2026-12-12||21:00": "approved",
-  "Unicorn Bar||2026-12-18||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795990107446
-  },
   "Unicorn Bar||2026-12-18||18:30": "approved",
   "Unicorn Bar||2026-12-19||6:00 pm": {
     "status": "rejected",
@@ -1713,10 +1677,6 @@
     "hiddenAt": 1796123648485
   },
   "Keegan Ales||2026-12-17||18:00": "approved",
-  "Keegan Ales||2026-12-18||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796123827215
-  },
   "Keegan Ales||2026-12-18||20:00": "approved",
   "The Local Saugerties||2026-12-20||": {
     "status": "rejected",
@@ -1737,10 +1697,6 @@
   "Assembly Kingston||2027-02-14||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796210654123
-  },
-  "The Grand||2026-12-18||": {
-    "status": "rejected",
-    "hiddenAt": 1796210809730
   },
   "The Grand||2026-12-19||": {
     "status": "rejected",
@@ -1787,14 +1743,6 @@
     "hiddenAt": 1796299467909
   },
   "Tubby's||2027-04-08||20:00": "approved",
-  "Unicorn Bar||2026-12-18||9:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796299475000
-  },
-  "Tempo Arts||2026-12-18||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796388052825
-  },
   "Bardavon||2027-03-17||": {
     "status": "rejected",
     "hiddenAt": 1796603275472
@@ -1839,10 +1787,6 @@
   "Tompkins Corners Cultural Center||2027-06-05||4:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796648943482
-  },
-  "Towne Crier Café||2026-12-18||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796648950013
   },
   "Towne Crier Café||2027-01-17||7:00 pm": {
     "status": "rejected",
@@ -1978,10 +1922,6 @@
     "status": "rejected",
     "hiddenAt": 1797075386142
   },
-  "Unicorn Bar||2026-12-18||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797075393160
-  },
   "Unicorn Bar||2026-12-26||5:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797075396680
@@ -2018,10 +1958,6 @@
     "status": "rejected",
     "hiddenAt": 1797075448586
   },
-  "Stissing Center||2026-12-18||7:30 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797160486276
-  },
   "Tompkins Corners Cultural Center||2027-06-10||2:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797160492518
@@ -2033,10 +1969,6 @@
   "Towne Crier Café||2027-01-22||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797160502783
-  },
-  "NoFun||2026-12-18||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797249586935
   },
   "NoFun||2026-12-19||8:00 PM": {
     "status": "rejected",
@@ -2089,10 +2021,6 @@
   "Bardavon||2027-04-03||": {
     "status": "rejected",
     "hiddenAt": 1797420199910
-  },
-  "Castaways Bar & Grill||2026-12-18||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797420203549
   },
   "St. James Methodist Church||2027-01-04||6:45 pm": {
     "status": "rejected",
@@ -2187,10 +2115,6 @@
     "hiddenAt": 1797420579138
   },
   "Westwind Orchard||2027-10-16||17:00": "approved",
-  "Colony Woodstock||2026-12-18||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797468317125
-  },
   "Colony Woodstock||2026-12-19||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797468329561
@@ -2215,10 +2139,6 @@
   "Towne Crier Café||2027-01-29||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797475830170
-  },
-  "Tubby's||2026-12-18||": {
-    "status": "rejected",
-    "hiddenAt": 1797475931281
   },
   "Tubby's||2027-01-02||7:00 pm": {
     "status": "rejected",
