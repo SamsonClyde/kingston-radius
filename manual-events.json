@@ -41464,5 +41464,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797680760175,
+    "title": "A Jolly Dolly Christmas",
+    "date": "2026-12-19",
+    "time": "18:00",
+    "venue": "Phoenicia Playhouse",
+    "venueUrl": "https://phoeniciaplayhouse.com/",
+    "location": "Phoenicia, NY",
+    "mapsUrl": "https://maps.app.goo.gl/XHuDXJoBDG96mf8K8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797680756029-jolly-dolly-christmas-poster.webp",
+    "price": "free",
+    "free": false,
+    "_manual": true
   }
 ]
