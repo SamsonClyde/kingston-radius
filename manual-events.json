@@ -41407,5 +41407,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797680208058,
+    "title": "Dino Martinez's Birthday Party - Jimmy Blackwell, Atabeya, RBAX, DJ Dookz",
+    "date": "2026-12-20",
+    "time": "15:00",
+    "venue": "Snug Harbor",
+    "venueUrl": "https://www.instagram.com/snugsnpz_38main/",
+    "location": "New Paltz, NY",
+    "mapsUrl": "https://maps.app.goo.gl/UxtL3uvDoYHidUS4A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797680149702-unnamed-4.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
