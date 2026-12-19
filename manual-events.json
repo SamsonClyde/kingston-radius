@@ -41365,5 +41365,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797643041321,
+    "title": "Showband",
+    "date": "2026-12-20",
+    "time": "16:00",
+    "venue": "Ralph's Bar & Bowling",
+    "venueUrl": "https://www.instagram.com/ralphsbarandbowling/",
+    "location": "Big Indian, NY",
+    "mapsUrl": "https://maps.app.goo.gl/8MMHni1Fzn6CMKDJ8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797643037610-unnamed-1.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
