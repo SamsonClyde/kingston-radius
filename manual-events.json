@@ -41435,5 +41435,19 @@
     "price": "$10",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797680391701,
+    "title": "Wednesday Piano Sessions: Featuring Brendan Bartow & Lindsey Webster",
+    "date": "2026-12-23",
+    "time": "16:00",
+    "venue": "Pearl Moon",
+    "venueUrl": "https://pearlmoonwoodstock.com/events",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.app.goo.gl/K1Kn6KSA3NmTLcRy8",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797680373293-w926-1.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
