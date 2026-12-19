@@ -41379,5 +41379,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797679755224,
+    "title": "Heel Up: Faith is a Dance Floor",
+    "date": "2027-01-10",
+    "time": "13:00",
+    "venue": "Old Dutch Church",
+    "venueUrl": "https://maverickconcerts.org/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yuvCVGBQVs4zNbK3A",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797679746236-unnamed-2.jpg",
+    "price": "free",
+    "free": false,
+    "_manual": true
   }
 ]
