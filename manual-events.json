@@ -41506,5 +41506,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797681538521,
+    "title": "Holly Jolly Christmas Party - (Music Canceled)",
+    "date": "2026-12-19",
+    "time": "17:00",
+    "venue": "Rhinecellar",
+    "venueUrl": "https://www.instagram.com/rhinecellarlounge/",
+    "location": "Rhinebeck, NY",
+    "mapsUrl": "https://maps.app.goo.gl/v4BDpm5adaczzA947",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797681535560-unnamed-6.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
