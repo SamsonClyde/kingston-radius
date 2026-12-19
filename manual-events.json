@@ -31598,7 +31598,7 @@
   },
   {
     "id": 1793879957242,
-    "title": "Yukon Cornelius' Holiday Spectacular - Flash",
+    "title": "Skylark",
     "date": "2026-12-26",
     "time": "19:30",
     "venue": "Pearl Moon",
@@ -31606,7 +31606,7 @@
     "location": "Woodstock, NY",
     "mapsUrl": "https://maps.app.goo.gl/K1Kn6KSA3NmTLcRy8",
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1796602921112-unnamed-3.jpg",
-    "price": "See website",
+    "price": "$10",
     "free": false,
     "_manual": true,
     "_source": "manual"
