@@ -41356,7 +41356,7 @@
     "id": 1797643004844,
     "title": "The Music of The Talking Heads",
     "date": "2026-12-19",
-    "time": "",
+    "time": "19:00",
     "venue": "Hutton Brickyards",
     "venueUrl": "https://www.huttonbrickyards.com/events-happenings",
     "location": "Kingston, NY",
@@ -41364,7 +41364,8 @@
     "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797643001832-unnamed.jpg",
     "price": "See website",
     "free": false,
-    "_manual": true
+    "_manual": true,
+    "_source": "manual"
   },
   {
     "id": 1797643041321,
