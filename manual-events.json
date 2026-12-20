@@ -41592,5 +41592,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797767310689,
+    "title": "The True North Jazz Project presents Sonny Rollins: Saxophone Colossus",
+    "date": "2027-02-06",
+    "time": "19:30",
+    "venue": "Stissing Center",
+    "venueUrl": "https://stissingcenter.org/events/",
+    "location": "Pine Plains, NY",
+    "mapsUrl": "https://maps.google.com/?q=3023+Route+199+Pine+Plains+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797767306868-img-7251-joe-north.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
