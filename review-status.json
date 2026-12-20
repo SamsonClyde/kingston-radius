@@ -2149,5 +2149,10 @@
   "Tompkins Corners Cultural Center||2027-06-18||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797765903617
-  }
+  },
+  "Towne Crier Café||2027-01-01||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1797766015711
+  },
+  "Towne Crier Café||2027-01-01||18:30": "approved"
 }
