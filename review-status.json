@@ -648,14 +648,6 @@
   "Tompkins Corners Cultural Center||2026-10-09||19:30": "approved",
   "Towne Crier Café||2026-09-11||18:30": "approved",
   "Towne Crier Café||2026-09-19||20:00": "approved",
-  "Bardavon||2026-12-19||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1788345270005
-  },
-  "Bardavon||2026-12-19||": {
-    "status": "rejected",
-    "hiddenAt": 1788656954103
-  },
   "Pearl Moon||2026-09-06||11:00 am": {
     "status": "rejected",
     "hiddenAt": 1788657013708
@@ -713,10 +705,6 @@
   "Create x Wave Farm x Soundshare||2026-09-29||18:00": {
     "status": "rejected",
     "hiddenAt": 1789413343710
-  },
-  "The Egg||2026-12-19||20:00": {
-    "status": "rejected",
-    "hiddenAt": 1789480460630
   },
   "Rail Trail Cafe||2026-09-27||1:00 am": {
     "status": "rejected",
@@ -795,10 +783,6 @@
   "Tubby's||2026-12-05||20:00": "approved",
   "Tubby's||2026-12-09||20:00": "approved",
   "Tubby's||2026-12-11||20:00": "approved",
-  "Tubby's||2026-12-19||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790283922036
-  },
   "Tubby's||2026-12-19||20:00": "approved",
   "Glen Falls House||2026-10-09||23:00": "approved",
   "The Falcon||2026-12-12||19:30": "approved",
@@ -952,10 +936,6 @@
   },
   "The Falcon||2026-11-29||19:30": "approved",
   "The Falcon||2026-12-04||19:30": "approved",
-  "The Falcon||2026-12-19||See website": {
-    "status": "rejected",
-    "hiddenAt": 1792148746002
-  },
   "The Falcon||2026-12-19||19:30": "approved",
   "The Grand||2026-10-17||4:30 PM": {
     "status": "rejected",
@@ -1241,17 +1221,9 @@
     "status": "rejected",
     "hiddenAt": 1794310401305
   },
-  "Towne Crier Café||2026-12-19||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794310406749
-  },
   "Tubby's||2026-12-20||": {
     "status": "rejected",
     "hiddenAt": 1794310418260
-  },
-  "Ulster Performing Arts Center (UPAC)||2026-12-19||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794310421201
   },
   "Unicorn Bar||2026-11-21||5:30 pm": {
     "status": "rejected",
@@ -1631,10 +1603,6 @@
     "status": "rejected",
     "hiddenAt": 1795608525638
   },
-  "Unicorn Bar||2026-12-19||9:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795608532510
-  },
   "Unicorn Bar||2026-12-31||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795608535603
@@ -1668,10 +1636,6 @@
   "Tubby's||2027-02-10||20:00": "approved",
   "Unicorn Bar||2026-12-12||21:00": "approved",
   "Unicorn Bar||2026-12-18||18:30": "approved",
-  "Unicorn Bar||2026-12-19||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795990119785
-  },
   "Glen Falls House||2026-12-31||": {
     "status": "rejected",
     "hiddenAt": 1796123648485
@@ -1685,10 +1649,6 @@
   "The Local Saugerties||2026-12-20||19:30": "approved",
   "Towne Crier Café||2026-12-12||18:00": "approved",
   "The Half Moon||2026-12-05||20:00": "approved",
-  "Time & Space Limited||2026-12-19||1:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796210495220
-  },
   "Assembly Kingston||2027-02-14||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796210587421
@@ -1698,19 +1658,11 @@
     "status": "rejected",
     "hiddenAt": 1796210654123
   },
-  "The Grand||2026-12-19||": {
-    "status": "rejected",
-    "hiddenAt": 1796210819665
-  },
   "The Grand||2027-02-11||": {
     "status": "rejected",
     "hiddenAt": 1796210911946
   },
   "The Grand||2027-02-11||20:00": "approved",
-  "The Grand||2026-12-19||21:00": {
-    "status": "rejected",
-    "hiddenAt": 1796210952902
-  },
   "Tinker Street Tavern||2026-12-20||20:00": {
     "status": "rejected",
     "hiddenAt": 1796296667822
@@ -1754,10 +1706,6 @@
   "Bardavon||2027-03-30||": {
     "status": "rejected",
     "hiddenAt": 1796603292894
-  },
-  "Keegan Ales||2026-12-19||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796603354363
   },
   "Keegan Ales||2026-12-24||12:00 pm": {
     "status": "rejected",
@@ -1811,10 +1759,6 @@
   "Keegan Ales||2026-12-25||7:00 am": {
     "status": "rejected",
     "hiddenAt": 1796816197766
-  },
-  "The Living Room at Full Circle||2026-12-19||5:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796816443992
   },
   "The Living Room at Full Circle||2026-12-19||17:00": "approved",
   "The Outlier Inn||2027-06-06||3:00 pm": {
@@ -1970,17 +1914,9 @@
     "status": "rejected",
     "hiddenAt": 1797160502783
   },
-  "NoFun||2026-12-19||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797249597356
-  },
   "NoFun||2026-12-20||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797249605577
-  },
-  "The Local Saugerties||2026-12-19||": {
-    "status": "rejected",
-    "hiddenAt": 1797249626888
   },
   "Towne Crier Café||2026-12-27||11:30 am": {
     "status": "rejected",
@@ -2037,18 +1973,6 @@
   "Colony Woodstock||2026-12-21||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797420271658
-  },
-  "Stockade Tavern||2026-12-19||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797420281150
-  },
-  "The Grand||2026-12-19||5:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797420296341
-  },
-  "The Grand||2026-12-19||9:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797420299638
   },
   "The Grand||2026-12-20||11:00 AM": {
     "status": "rejected",
@@ -2115,10 +2039,6 @@
     "hiddenAt": 1797420579138
   },
   "Westwind Orchard||2027-10-16||17:00": "approved",
-  "Colony Woodstock||2026-12-19||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797468329561
-  },
   "Colony Woodstock||2026-12-20||7:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797468334919
