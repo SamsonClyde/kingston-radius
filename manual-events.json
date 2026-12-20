@@ -41732,5 +41732,19 @@
     "price": "$15+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797768039717,
+    "title": "Bluegrass Open House",
+    "date": "2027-08-05",
+    "time": "19:30",
+    "venue": "The Ashokan Center",
+    "venueUrl": "https://ashokancenter.org/events/",
+    "location": "Olivebridge, NY",
+    "mapsUrl": "https://maps.app.goo.gl/dA1kEJHCycFXjV6DA",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797768038970-event-squares-2024-202511.webp",
+    "price": "$15+",
+    "free": false,
+    "_manual": true
   }
 ]
