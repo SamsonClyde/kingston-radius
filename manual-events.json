@@ -41536,5 +41536,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797766749847,
+    "title": "NYE Party",
+    "date": "2026-12-31",
+    "time": "17:00",
+    "venue": "Skate Time",
+    "venueUrl": "https://www.instagram.com/skatetimeny/",
+    "location": "Accord, NY",
+    "mapsUrl": "https://maps.app.goo.gl/sWfqCHJUHo4hJMdJ6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797766747969-unnamed-7.jpg",
+    "price": "$20",
+    "free": false,
+    "_manual": true
   }
 ]
