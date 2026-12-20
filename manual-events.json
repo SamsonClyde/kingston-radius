@@ -41550,5 +41550,19 @@
     "price": "$20",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797767138921,
+    "title": "Misfit Xmas Songs with Nick & Lon",
+    "date": "2026-12-24",
+    "time": "20:00",
+    "venue": "Station Bar & Curio",
+    "venueUrl": "https://www.stationbarandcurio.com/events/",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=Station+Bar+Curio+Woodstock+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797767136990-unnamed-8.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
