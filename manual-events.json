@@ -41520,5 +41520,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797765745982,
+    "title": "Mick Lynch",
+    "date": "2026-12-23",
+    "time": "19:00",
+    "venue": "Roe Jan Brewing Co",
+    "venueUrl": "https://roejanbrewing.com/",
+    "location": "Hillsdale, NY",
+    "mapsUrl": "https://maps.app.goo.gl/gFZHMJd4BnhB6pwZ6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797765744593-mick-lynch-ig-1-768x768.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
