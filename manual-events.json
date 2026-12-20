@@ -41676,5 +41676,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797767562310,
+    "title": "Cold Chocolate",
+    "date": "2027-04-30",
+    "time": "19:30",
+    "venue": "Stissing Center",
+    "venueUrl": "https://stissingcenter.org/events/",
+    "location": "Pine Plains, NY",
+    "mapsUrl": "https://maps.google.com/?q=3023+Route+199+Pine+Plains+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797767560918-ea60feb7-977a-414b-aa96-c67f7b951413.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
