@@ -466,10 +466,6 @@
     "hiddenAt": 1787541411536
   },
   "The Outlier Inn||2026-09-10||19:30": "approved",
-  "Bardavon||2026-12-20||": {
-    "status": "rejected",
-    "hiddenAt": 1787572635646
-  },
   "Colony Woodstock||2026-08-26||5:30 PM": {
     "status": "rejected",
     "hiddenAt": 1787572649614
@@ -1221,10 +1217,6 @@
     "status": "rejected",
     "hiddenAt": 1794310401305
   },
-  "Tubby's||2026-12-20||": {
-    "status": "rejected",
-    "hiddenAt": 1794310418260
-  },
   "Unicorn Bar||2026-11-21||5:30 pm": {
     "status": "rejected",
     "hiddenAt": 1794310432547
@@ -1294,10 +1286,6 @@
     "status": "rejected",
     "hiddenAt": 1794657111103
   },
-  "The Falcon||2026-12-20||See website": {
-    "status": "rejected",
-    "hiddenAt": 1794657170724
-  },
   "The Falcon||2026-12-24||See website": {
     "status": "rejected",
     "hiddenAt": 1794657187169
@@ -1322,10 +1310,6 @@
   "Tompkins Corners Cultural Center||2027-05-10||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1794657365743
-  },
-  "Towne Crier Café||2026-12-20||5:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794657377067
   },
   "Tubby's||2027-02-19||7:00 pm": {
     "status": "rejected",
@@ -1642,10 +1626,6 @@
   },
   "Keegan Ales||2026-12-17||18:00": "approved",
   "Keegan Ales||2026-12-18||20:00": "approved",
-  "The Local Saugerties||2026-12-20||": {
-    "status": "rejected",
-    "hiddenAt": 1796124015827
-  },
   "The Local Saugerties||2026-12-20||19:30": "approved",
   "Towne Crier Café||2026-12-12||18:00": "approved",
   "The Half Moon||2026-12-05||20:00": "approved",
@@ -1663,10 +1643,6 @@
     "hiddenAt": 1796210911946
   },
   "The Grand||2027-02-11||20:00": "approved",
-  "Tinker Street Tavern||2026-12-20||20:00": {
-    "status": "rejected",
-    "hiddenAt": 1796296667822
-  },
   "Assembly Kingston||2027-01-02||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1796298467703
@@ -1809,10 +1785,6 @@
     "hiddenAt": 1796864546827
   },
   "Love, Velma||2027-05-08||20:00": "approved",
-  "St. James Methodist Church||2026-12-20||6:45 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796864947489
-  },
   "St. James Methodist Church||2026-12-20||16:00": "approved",
   "Daryl's House Club||2027-01-06||19:00": {
     "status": "rejected",
@@ -1827,19 +1799,7 @@
     "hiddenAt": 1796999553726
   },
   "Love, Velma||2027-02-12||19:30": "approved",
-  "NightSwim||2026-12-20||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1796999589816
-  },
-  "Tempo Arts||2026-12-20||12:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796999788414
-  },
   "Tempo Arts||2026-12-20||12:00": "approved",
-  "Tempo Arts||2026-12-20||4:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1796999798329
-  },
   "Tempo Arts||2027-01-07||7:30 PM": {
     "status": "rejected",
     "hiddenAt": 1796999802428
@@ -1861,10 +1821,6 @@
   "Tompkins Corners Cultural Center||2027-06-09||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797075377971
-  },
-  "Towne Crier Café||2026-12-20||11:30 am": {
-    "status": "rejected",
-    "hiddenAt": 1797075386142
   },
   "Unicorn Bar||2026-12-26||5:30 pm": {
     "status": "rejected",
@@ -1913,10 +1869,6 @@
   "Towne Crier Café||2027-01-22||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797160502783
-  },
-  "NoFun||2026-12-20||8:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797249605577
   },
   "Towne Crier Café||2026-12-27||11:30 am": {
     "status": "rejected",
@@ -1973,14 +1925,6 @@
   "Colony Woodstock||2026-12-21||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797420271658
-  },
-  "The Grand||2026-12-20||11:00 AM": {
-    "status": "rejected",
-    "hiddenAt": 1797420302351
-  },
-  "The Grand||2026-12-20||": {
-    "status": "rejected",
-    "hiddenAt": 1797420305312
   },
   "The Half Moon||2027-01-22||7:00 pm": {
     "status": "rejected",
@@ -2039,10 +1983,6 @@
     "hiddenAt": 1797420579138
   },
   "Westwind Orchard||2027-10-16||17:00": "approved",
-  "Colony Woodstock||2026-12-20||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797468334919
-  },
   "Tempo Arts||2027-01-22||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797468367521
@@ -2088,10 +2028,6 @@
   "Assembly Kingston||2027-04-23||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797593753489
-  },
-  "Keegan Ales||2026-12-20||11:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1797593757150
   },
   "Towne Crier Café||2026-12-31||7:00 pm": {
     "status": "rejected",
