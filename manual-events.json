@@ -7544,17 +7544,17 @@
   },
   {
     "id": 259,
-    "date": "2027-01-01",
-    "title": "Russ St. George – Salon Stage",
+    "date": "2027-01-02",
+    "title": "The Toland Brothers – Salon Stage",
     "venue": "Towne Crier Café",
     "venueUrl": "https://townecrier.com/",
     "location": "Beacon, NY",
     "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
-    "time": "18:30",
+    "time": "18:00",
     "price": "See website",
     "free": false,
     "_source": "scraped",
-    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797766005836-russ-stgeorge-for-6-1-salon-web.jpg",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797938377032-toland-bros-new.jpg",
     "_manual": true
   },
   {
