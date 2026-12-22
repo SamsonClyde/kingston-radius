@@ -41762,5 +41762,19 @@
     "price": "$15+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797938479325,
+    "title": "$500, Guyscrapers, Waste",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "venue": "Tubby's",
+    "venueUrl": "https://www.tubbyskingston.com/calendar",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/9NwYaQgiCuChwZJ47",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797938476780-unnamed-9.jpg",
+    "price": "$15",
+    "free": false,
+    "_manual": true
   }
 ]
