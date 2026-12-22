@@ -41790,5 +41790,19 @@
     "price": "$9+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797938686078,
+    "title": "Pain of Truth, Gemstar, Recycled Earth, Bring The Pain, Leap Year, Decayoftheangel",
+    "date": "2027-03-13",
+    "time": "19:00",
+    "venue": "Reason & Ruckus",
+    "venueUrl": "https://www.instagram.com/reasonandruckus/?hl=en",
+    "location": "Poughkeepsie, NY",
+    "mapsUrl": "https://maps.app.goo.gl/enGb3PBDiSP7GR1j9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797938684097-unnamed-11.jpg",
+    "price": "$25",
+    "free": false,
+    "_manual": true
   }
 ]
