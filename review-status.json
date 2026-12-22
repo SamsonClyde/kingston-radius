@@ -2167,5 +2167,9 @@
   "Rough Draft Books||2027-02-04||6:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797938080680
+  },
+  "Rough Draft Books||2027-02-18||6:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1797938084280
   }
 }
