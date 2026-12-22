@@ -41930,5 +41930,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797940615878,
+    "title": "The Wildwoods",
+    "date": "2027-04-05",
+    "time": "20:00",
+    "venue": "The Egg",
+    "venueUrl": "https://theegg.org/events/",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/yqnSr2KY4AQYXPuM6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797940613998-f7d3a4c0bd12e97b16d391ff8ca7e03a877f67fa-1232x1540.avif",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
