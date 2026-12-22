@@ -1,19 +1,6 @@
 [
   {
     "id": 1,
-    "date": "2026-12-21",
-    "title": "World Famous Open Mic Night",
-    "venue": "Colony Woodstock",
-    "venueUrl": "https://www.colonywoodstock.com/shows",
-    "location": "Woodstock, NY",
-    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
-    "time": "8:00 PM",
-    "price": "See website",
-    "free": false,
-    "_source": "email"
-  },
-  {
-    "id": 2,
     "date": "2026-12-22",
     "title": "The Debut",
     "venue": "Time & Space Limited",
@@ -26,20 +13,72 @@
     "_source": "email"
   },
   {
+    "id": 2,
+    "date": "2026-12-23",
+    "title": "The Kids' Table Holiday Potluck",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "time": "7:00 PM",
+    "price": "$20",
+    "free": false,
+    "_source": "email"
+  },
+  {
     "id": 3,
-    "date": "2026-12-28",
-    "title": "School Break Kidspace Workshops",
-    "venue": "MASS MoCA",
-    "venueUrl": "https://massmoca.org/performances/",
-    "location": "North Adams, MA",
-    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
-    "time": "11:00 AM",
+    "date": "2026-12-24",
+    "title": "A Colony Christmas Eve",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "time": "5:00 PM",
     "price": "Free",
     "free": true,
     "_source": "email"
   },
   {
     "id": 4,
+    "date": "2026-12-26",
+    "title": "Rick Danko Birthday ft. Prof. Louie & The Crowmatix",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "time": "7:00 PM",
+    "price": "$20",
+    "free": false,
+    "_source": "email"
+  },
+  {
+    "id": 5,
+    "date": "2026-12-27",
+    "title": "Honky Tonk Last Sunday",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "time": "7:00 PM",
+    "price": "$15",
+    "free": false,
+    "_source": "email"
+  },
+  {
+    "id": 6,
+    "date": "2026-12-28",
+    "title": "School Break Kidspace Workshops",
+    "venue": "MASS MoCA",
+    "venueUrl": "https://massmoca.org/performances/",
+    "location": "North Adams, MA",
+    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
+    "time": "11:00 AM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 7,
     "date": "2026-12-28",
     "title": "School Break Kidspace Workshops",
     "venue": "MASS MoCA",
@@ -52,60 +91,21 @@
     "_source": "email"
   },
   {
-    "id": 5,
-    "date": "2026-12-29",
-    "title": "School Break Kidspace Workshops",
-    "venue": "MASS MoCA",
-    "venueUrl": "https://massmoca.org/performances/",
-    "location": "North Adams, MA",
-    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
-    "time": "11:00 AM",
-    "price": "Free",
-    "free": true,
-    "_source": "email"
-  },
-  {
-    "id": 6,
-    "date": "2026-12-29",
-    "title": "School Break Kidspace Workshops",
-    "venue": "MASS MoCA",
-    "venueUrl": "https://massmoca.org/performances/",
-    "location": "North Adams, MA",
-    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
-    "time": "1:00 PM",
-    "price": "Free",
-    "free": true,
-    "_source": "email"
-  },
-  {
-    "id": 7,
-    "date": "2026-12-30",
-    "title": "School Break Kidspace Workshops",
-    "venue": "MASS MoCA",
-    "venueUrl": "https://massmoca.org/performances/",
-    "location": "North Adams, MA",
-    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
-    "time": "11:00 AM",
-    "price": "Free",
-    "free": true,
-    "_source": "email"
-  },
-  {
     "id": 8,
-    "date": "2026-12-30",
-    "title": "School Break Kidspace Workshops",
-    "venue": "MASS MoCA",
-    "venueUrl": "https://massmoca.org/performances/",
-    "location": "North Adams, MA",
-    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
-    "time": "1:00 PM",
-    "price": "Free",
-    "free": true,
+    "date": "2026-12-28",
+    "title": "World Famous Open Mic Night",
+    "venue": "Colony Woodstock",
+    "venueUrl": "https://www.colonywoodstock.com/shows",
+    "location": "Woodstock, NY",
+    "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
+    "time": "8:00 PM",
+    "price": "See website",
+    "free": false,
     "_source": "email"
   },
   {
     "id": 9,
-    "date": "2026-12-31",
+    "date": "2026-12-29",
     "title": "School Break Kidspace Workshops",
     "venue": "MASS MoCA",
     "venueUrl": "https://massmoca.org/performances/",
@@ -118,7 +118,7 @@
   },
   {
     "id": 10,
-    "date": "2026-12-31",
+    "date": "2026-12-29",
     "title": "School Break Kidspace Workshops",
     "venue": "MASS MoCA",
     "venueUrl": "https://massmoca.org/performances/",
@@ -131,6 +131,58 @@
   },
   {
     "id": 11,
+    "date": "2026-12-30",
+    "title": "School Break Kidspace Workshops",
+    "venue": "MASS MoCA",
+    "venueUrl": "https://massmoca.org/performances/",
+    "location": "North Adams, MA",
+    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
+    "time": "11:00 AM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 12,
+    "date": "2026-12-30",
+    "title": "School Break Kidspace Workshops",
+    "venue": "MASS MoCA",
+    "venueUrl": "https://massmoca.org/performances/",
+    "location": "North Adams, MA",
+    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
+    "time": "1:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 13,
+    "date": "2026-12-31",
+    "title": "School Break Kidspace Workshops",
+    "venue": "MASS MoCA",
+    "venueUrl": "https://massmoca.org/performances/",
+    "location": "North Adams, MA",
+    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
+    "time": "11:00 AM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 14,
+    "date": "2026-12-31",
+    "title": "School Break Kidspace Workshops",
+    "venue": "MASS MoCA",
+    "venueUrl": "https://massmoca.org/performances/",
+    "location": "North Adams, MA",
+    "mapsUrl": "https://maps.google.com/?q=1040+Mass+MoCA+Way+North+Adams+MA",
+    "time": "1:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 15,
     "date": "2027-01-01",
     "title": "Medicine Disco",
     "venue": "Tempo Arts",
@@ -143,7 +195,7 @@
     "_source": "email"
   },
   {
-    "id": 12,
+    "id": 16,
     "date": "2027-01-01",
     "title": "School Break Kidspace Workshops",
     "venue": "MASS MoCA",
@@ -156,7 +208,7 @@
     "_source": "email"
   },
   {
-    "id": 13,
+    "id": 17,
     "date": "2027-01-01",
     "title": "School Break Kidspace Workshops",
     "venue": "MASS MoCA",
@@ -169,7 +221,7 @@
     "_source": "email"
   },
   {
-    "id": 14,
+    "id": 18,
     "date": "2027-01-07",
     "title": "Balkan Dance Night with Live Music & Instruction",
     "venue": "Tempo Arts",
@@ -182,7 +234,20 @@
     "_source": "email"
   },
   {
-    "id": 15,
+    "id": 19,
+    "date": "2027-01-07",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 20,
     "date": "2027-01-16",
     "title": "Hay Fever",
     "venue": "Time & Space Limited",
@@ -195,7 +260,20 @@
     "_source": "email"
   },
   {
-    "id": 16,
+    "id": 21,
+    "date": "2027-01-21",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 22,
     "date": "2027-01-22",
     "title": "Honky Tonk Dance Party with The Slide Stops",
     "venue": "Tempo Arts",
@@ -208,7 +286,7 @@
     "_source": "email"
   },
   {
-    "id": 17,
+    "id": 23,
     "date": "2027-01-23",
     "title": "Chanticleer",
     "venue": "Bardavon",
@@ -221,7 +299,7 @@
     "_source": "email"
   },
   {
-    "id": 18,
+    "id": 24,
     "date": "2027-01-24",
     "title": "Puppy Pals Live - The Action-Packed Comedic Stunt Dog Show",
     "venue": "Bardavon",
@@ -234,7 +312,7 @@
     "_source": "email"
   },
   {
-    "id": 19,
+    "id": 25,
     "date": "2027-01-29",
     "title": "De Fez a Jerez: A night of Flamenco/North African with Seffarine",
     "venue": "Tempo Arts",
@@ -247,7 +325,7 @@
     "_source": "email"
   },
   {
-    "id": 20,
+    "id": 26,
     "date": "2027-01-30",
     "title": "MET ENCORE: La Fanciulla del West (Puccini)",
     "venue": "Bardavon",
@@ -260,7 +338,7 @@
     "_source": "email"
   },
   {
-    "id": 21,
+    "id": 27,
     "date": "2027-01-30",
     "title": "Gibney Company: Another Look",
     "venue": "MASS MoCA",
@@ -273,7 +351,7 @@
     "_source": "email"
   },
   {
-    "id": 22,
+    "id": 28,
     "date": "2027-02-01",
     "title": "The Dark",
     "venue": "PS21 Chatham",
@@ -286,7 +364,20 @@
     "_source": "email"
   },
   {
-    "id": 23,
+    "id": 29,
+    "date": "2027-02-04",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 30,
     "date": "2027-02-06",
     "title": "Perfume Genius & Kate Wallich",
     "venue": "MASS MoCA",
@@ -299,7 +390,7 @@
     "_source": "email"
   },
   {
-    "id": 24,
+    "id": 31,
     "date": "2027-02-06",
     "title": "Stories in Stages: Paintings 1983–2023 (Opening Reception)",
     "venue": "Time & Space Limited",
@@ -312,7 +403,7 @@
     "_source": "email"
   },
   {
-    "id": 25,
+    "id": 32,
     "date": "2027-02-11",
     "title": "Lucy Woodward & Juliet Lloyd",
     "venue": "The Grand",
@@ -325,7 +416,7 @@
     "_source": "email"
   },
   {
-    "id": 26,
+    "id": 33,
     "date": "2027-02-11",
     "title": "EDUCATION: Step Afrika!",
     "venue": "Bardavon",
@@ -338,7 +429,7 @@
     "_source": "email"
   },
   {
-    "id": 27,
+    "id": 34,
     "date": "2027-02-12",
     "title": "The Dark Festival",
     "venue": "PS21 Chatham",
@@ -351,7 +442,7 @@
     "_source": "email"
   },
   {
-    "id": 28,
+    "id": 35,
     "date": "2027-02-13",
     "title": "A Taste of Ireland",
     "venue": "Bardavon",
@@ -364,7 +455,7 @@
     "_source": "email"
   },
   {
-    "id": 29,
+    "id": 36,
     "date": "2027-02-13",
     "title": "A Taste of Ireland",
     "venue": "Bardavon",
@@ -377,7 +468,7 @@
     "_source": "email"
   },
   {
-    "id": 30,
+    "id": 37,
     "date": "2027-02-15",
     "title": "Touki Delphine: SUPERDRUM",
     "venue": "MASS MoCA",
@@ -390,7 +481,20 @@
     "_source": "email"
   },
   {
-    "id": 31,
+    "id": 38,
+    "date": "2027-02-18",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 39,
     "date": "2027-02-20",
     "title": "Zebra",
     "venue": "Bardavon",
@@ -403,7 +507,7 @@
     "_source": "email"
   },
   {
-    "id": 32,
+    "id": 40,
     "date": "2027-02-21",
     "title": "The Dark Festival",
     "venue": "PS21 Chatham",
@@ -416,7 +520,7 @@
     "_source": "email"
   },
   {
-    "id": 33,
+    "id": 41,
     "date": "2027-02-25",
     "title": "Open Studios",
     "venue": "MASS MoCA",
@@ -429,7 +533,7 @@
     "_source": "email"
   },
   {
-    "id": 34,
+    "id": 42,
     "date": "2027-02-26",
     "title": "Handle with Care",
     "venue": "MASS MoCA",
@@ -442,7 +546,20 @@
     "_source": "email"
   },
   {
-    "id": 35,
+    "id": 43,
+    "date": "2027-03-04",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 44,
     "date": "2027-03-06",
     "title": "Vijay Iyer Quartet",
     "venue": "MASS MoCA",
@@ -455,7 +572,7 @@
     "_source": "email"
   },
   {
-    "id": 36,
+    "id": 45,
     "date": "2027-03-17",
     "title": "Ocean Blue",
     "venue": "Bardavon",
@@ -468,7 +585,7 @@
     "_source": "email"
   },
   {
-    "id": 37,
+    "id": 46,
     "date": "2027-03-17",
     "title": "EDUCATION: Ocean Blue",
     "venue": "Bardavon",
@@ -481,7 +598,20 @@
     "_source": "email"
   },
   {
-    "id": 38,
+    "id": 47,
+    "date": "2027-03-18",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 48,
     "date": "2027-03-19",
     "title": "Iron & Wine Solo Acoustic 2027",
     "venue": "Bardavon",
@@ -494,7 +624,7 @@
     "_source": "email"
   },
   {
-    "id": 39,
+    "id": 49,
     "date": "2027-03-19",
     "title": "Iron & Wine Solo Acoustic 2027",
     "venue": "Bardavon",
@@ -507,7 +637,7 @@
     "_source": "email"
   },
   {
-    "id": 40,
+    "id": 50,
     "date": "2027-03-20",
     "title": "MET: Silent Night (Puts/Campbell)",
     "venue": "Bardavon",
@@ -520,7 +650,7 @@
     "_source": "email"
   },
   {
-    "id": 41,
+    "id": 51,
     "date": "2027-03-30",
     "title": "Dino-Light",
     "venue": "Bardavon",
@@ -533,7 +663,7 @@
     "_source": "email"
   },
   {
-    "id": 42,
+    "id": 52,
     "date": "2027-03-30",
     "title": "EDUCATION: Dino-Light",
     "venue": "Bardavon",
@@ -546,7 +676,20 @@
     "_source": "email"
   },
   {
-    "id": 43,
+    "id": 53,
+    "date": "2027-04-01",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
+    "_source": "email"
+  },
+  {
+    "id": 54,
     "date": "2027-04-03",
     "title": "MET: Manon (Massenet)",
     "venue": "Bardavon",
@@ -556,6 +699,19 @@
     "time": "",
     "price": "See website",
     "free": false,
+    "_source": "email"
+  },
+  {
+    "id": 55,
+    "date": "2027-04-15",
+    "title": "Bar Trivia",
+    "venue": "Rough Draft Books",
+    "venueUrl": "https://www.roughdraftny.com/events",
+    "location": "Red Hook, NY",
+    "mapsUrl": "https://maps.app.goo.gl/LLZ4sLnaNhZtSSar9",
+    "time": "6:00 PM",
+    "price": "Free",
+    "free": true,
     "_source": "email"
   }
 ]
