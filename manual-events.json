@@ -41860,5 +41860,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1797939224006,
+    "title": "NYE",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "venue": "Peekamoose Restaurant",
+    "venueUrl": "https://www.instagram.com/peekamooserestaurant/",
+    "location": "Big Indian, NY",
+    "mapsUrl": "https://maps.app.goo.gl/B6LN59LUF1yJKD2Z7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797939216457-unnamed-16.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
