@@ -2111,5 +2111,9 @@
   "Colony Woodstock||2026-12-28||8:00 PM": {
     "status": "rejected",
     "hiddenAt": 1797937980241
+  },
+  "Keegan Ales||2026-12-27||11:00 am": {
+    "status": "rejected",
+    "hiddenAt": 1797937984004
   }
 }
