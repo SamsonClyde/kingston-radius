@@ -935,16 +935,17 @@
   },
   {
     "id": 3,
-    "date": "2026-09-03",
-    "title": "Peter Einhorn Jazz Duo",
+    "date": "2026-12-24",
+    "title": "A Colony Christmas Eve",
     "venue": "Colony Woodstock",
     "venueUrl": "https://www.colonywoodstock.com/shows",
     "location": "Woodstock, NY",
     "mapsUrl": "https://maps.google.com/?q=22+Rock+City+Rd+Woodstock+NY",
-    "time": "17:30",
-    "price": "See website",
-    "free": false,
+    "time": "17:00",
+    "price": "free",
+    "free": true,
     "_source": "email",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1797938260038-https-3a-2f-2fcdn-1.webp",
     "_manual": true
   },
   {
