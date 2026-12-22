@@ -2135,5 +2135,9 @@
   "MASS MoCA||2026-12-30||11:00 AM": {
     "status": "rejected",
     "hiddenAt": 1797938049818
+  },
+  "MASS MoCA||2026-12-30||1:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1797938053074
   }
 }
