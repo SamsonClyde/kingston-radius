@@ -1522,5 +1522,11 @@
     "location": "Livingston Manor, NY",
     "mapsUrl": "https://maps.app.goo.gl/yTY5ySZ1SxkUUFdz9",
     "drive": 78
+  },
+  "Peekamoose Restaurant": {
+    "venueUrl": "https://www.instagram.com/peekamooserestaurant/",
+    "location": "Big Indian, NY",
+    "mapsUrl": "https://maps.app.goo.gl/B6LN59LUF1yJKD2Z7",
+    "drive": 39
   }
 }
