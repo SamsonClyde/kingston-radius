@@ -2191,5 +2191,10 @@
   "Tompkins Corners Cultural Center||2027-06-19||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1797938105902
-  }
+  },
+  "Colony Woodstock||2026-12-23||7:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1797938223427
+  },
+  "Colony Woodstock||2026-12-23||19:00": "approved"
 }
