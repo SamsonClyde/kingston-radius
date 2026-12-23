@@ -41972,5 +41972,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798025607540,
+    "title": "Another Side Featuring Kimyon Huggins",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "venue": "Mirador",
+    "venueUrl": "https://www.instagram.com/miradorkingston/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/fFdKACjcf86gXeXj6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798025597644-unnamed-6.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
