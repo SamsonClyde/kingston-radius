@@ -42000,5 +42000,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798025943190,
+    "title": "Andy & Friends: Celebrating the Music of the Grateful Dead & Beyond",
+    "date": "2027-01-29",
+    "time": "20:00",
+    "venue": "Lark Hall",
+    "venueUrl": "https://www.eventbrite.com/o/lark-hall-albany-32943154085",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xmUcCF8obWJwHGXz5",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798025925058-https-cdn-evbuc-com-images-1200035618-449002030048-1-origina.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
