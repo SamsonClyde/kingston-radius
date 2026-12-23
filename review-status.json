@@ -2206,5 +2206,9 @@
   "Towne Crier Café||2027-02-06||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797938404778
+  },
+  "Keegan Ales||2026-12-29||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798025092370
   }
 }
