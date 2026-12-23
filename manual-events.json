@@ -42014,5 +42014,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798026023037,
+    "title": "HEX: Xenmorph",
+    "date": "2027-01-30",
+    "time": "21:00",
+    "venue": "Lark Hall",
+    "venueUrl": "https://www.eventbrite.com/o/lark-hall-albany-32943154085",
+    "location": "Albany, NY",
+    "mapsUrl": "https://maps.app.goo.gl/xmUcCF8obWJwHGXz5",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798026009323-https-cdn-evbuc-com-images-1199863272-449002030048-1-origina.jpeg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
