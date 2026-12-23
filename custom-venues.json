@@ -1528,5 +1528,11 @@
     "location": "Big Indian, NY",
     "mapsUrl": "https://maps.app.goo.gl/B6LN59LUF1yJKD2Z7",
     "drive": 39
+  },
+  "Hotel Tivoli": {
+    "venueUrl": "https://www.instagram.com/hoteltivoli",
+    "location": "Tivoli, NY",
+    "mapsUrl": "https://maps.app.goo.gl/8sC1FQebijEr8nj4A",
+    "drive": 23
   }
 }
