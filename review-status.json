@@ -2218,5 +2218,10 @@
   "Tubby's||2027-01-12||5:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798025110916
-  }
+  },
+  "Tubby's||2027-02-01||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798025170808
+  },
+  "Tubby's||2027-02-01||20:00": "approved"
 }
