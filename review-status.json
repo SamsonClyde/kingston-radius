@@ -249,10 +249,6 @@
   "The Falcon||2026-12-05||19:30": "approved",
   "The Falcon||2026-12-13||19:30": "approved",
   "The Falcon||2026-12-17||19:30": "approved",
-  "The Falcon||2026-12-26||See website": {
-    "status": "rejected",
-    "hiddenAt": 1787076980142
-  },
   "The Falcon||2026-12-26||19:30": "approved",
   "Glen Falls House||2026-12-30||": {
     "status": "rejected",
@@ -1324,10 +1320,6 @@
     "status": "rejected",
     "hiddenAt": 1794657516094
   },
-  "Towne Crier Café||2026-12-26||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1794742073333
-  },
   "Tremper||2026-11-17||19:00": "approved",
   "St. James Methodist Church||2026-12-06||14:00": "approved",
   "Tompkins Corners Cultural Center||2027-05-16||7:30 pm": {
@@ -1810,14 +1802,6 @@
     "status": "rejected",
     "hiddenAt": 1797075377971
   },
-  "Unicorn Bar||2026-12-26||5:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797075396680
-  },
-  "Unicorn Bar||2026-12-26||8:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797075401559
-  },
   "Unicorn Bar||2027-01-02||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797075404591
@@ -1849,10 +1833,6 @@
   "Tompkins Corners Cultural Center||2027-06-10||2:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797160492518
-  },
-  "Towne Crier Café||2026-12-26||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797160498636
   },
   "Towne Crier Café||2027-01-22||8:00 pm": {
     "status": "rejected",
@@ -2079,10 +2059,6 @@
   "Unicorn Bar||2027-01-02||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797766089448
-  },
-  "Colony Woodstock||2026-12-26||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797937968051
   },
   "Colony Woodstock||2026-12-28||8:00 PM": {
     "status": "rejected",
