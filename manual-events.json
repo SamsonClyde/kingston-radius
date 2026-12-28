@@ -42182,5 +42182,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798457362848,
+    "title": "East Kill Gypsies",
+    "date": "2027-01-02",
+    "time": "19:30",
+    "venue": "Last Chance Tavern",
+    "venueUrl": "https://www.instagram.com/lastchancenow/",
+    "location": "Tannersville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/pjhYEMeRwEP535uq9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798457316098-unnamed-8.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
