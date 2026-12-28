@@ -42224,5 +42224,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798457539689,
+    "title": "No Politics Band",
+    "date": "2027-01-23",
+    "time": "19:30",
+    "venue": "Last Chance Tavern",
+    "venueUrl": "https://www.instagram.com/lastchancenow/",
+    "location": "Tannersville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/pjhYEMeRwEP535uq9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798457493575-unnamed-8.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
