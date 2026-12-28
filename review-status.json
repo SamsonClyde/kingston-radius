@@ -1173,10 +1173,6 @@
     "status": "rejected",
     "hiddenAt": 1794310331124
   },
-  "The Falcon||2026-12-27||See website": {
-    "status": "rejected",
-    "hiddenAt": 1794310340709
-  },
   "The Falcon||2026-12-31||See website": {
     "status": "rejected",
     "hiddenAt": 1794310344318
@@ -1838,10 +1834,6 @@
     "status": "rejected",
     "hiddenAt": 1797160502783
   },
-  "Towne Crier Café||2026-12-27||11:30 am": {
-    "status": "rejected",
-    "hiddenAt": 1797249668934
-  },
   "Towne Crier Café||2027-01-23||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797249678368
@@ -1955,10 +1947,6 @@
     "status": "rejected",
     "hiddenAt": 1797468411106
   },
-  "Towne Crier Café||2026-12-27||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797475764335
-  },
   "Towne Crier Café||2026-12-27||18:30": "approved",
   "Towne Crier Café||2027-01-29||8:00 pm": {
     "status": "rejected",
@@ -2064,10 +2052,6 @@
     "status": "rejected",
     "hiddenAt": 1797937980241
   },
-  "Keegan Ales||2026-12-27||11:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1797937984004
-  },
   "MASS MoCA||2026-12-28||11:00 AM": {
     "status": "rejected",
     "hiddenAt": 1797937990655
@@ -2150,10 +2134,6 @@
   },
   "Colony Woodstock||2026-12-23||19:00": "approved",
   "Colony Woodstock||2026-12-24||17:00": "approved",
-  "Colony Woodstock||2026-12-27||7:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797938281536
-  },
   "Unicorn Bar||2027-01-02||9:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797938287767
