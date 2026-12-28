@@ -2183,5 +2183,9 @@
   "Keegan Ales||2027-01-24||11:00 am": {
     "status": "rejected",
     "hiddenAt": 1798456722463
+  },
+  "Round Barn at Churchtown Dairy||2027-02-14||5:00 PM": {
+    "status": "rejected",
+    "hiddenAt": 1798459372496
   }
 }
