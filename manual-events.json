@@ -42308,5 +42308,19 @@
     "price": "$10",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798458082355,
+    "title": "(dm & rsvp for address) Shaun Couture, Rodeo Parade",
+    "date": "2027-01-14",
+    "time": "19:30",
+    "venue": "HO+USE",
+    "venueUrl": "https://www.instagram.com/opositivefest/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://www.instagram.com/opositivefest/",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798458035215-unnamed-10.jpg",
+    "price": "$20",
+    "free": false,
+    "_manual": true
   }
 ]
