@@ -42196,5 +42196,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798457398769,
+    "title": "Waldorf and Statler",
+    "date": "2027-01-09",
+    "time": "19:30",
+    "venue": "Last Chance Tavern",
+    "venueUrl": "https://www.instagram.com/lastchancenow/",
+    "location": "Tannersville, NY",
+    "mapsUrl": "https://maps.app.goo.gl/pjhYEMeRwEP535uq9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798457353421-unnamed-8.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
