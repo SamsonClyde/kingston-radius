@@ -42364,5 +42364,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798458549841,
+    "title": "Eastern Parkway",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "venue": "The Ellis",
+    "venueUrl": "https://www.theellisnewburgh.com/",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/r8BMC6j6N8u7Y8Y97",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798458499880-epj-timeline-4x5.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
