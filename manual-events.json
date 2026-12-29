@@ -42624,5 +42624,19 @@
     "price": "$35+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798544571073,
+    "title": "East x West Slide Guitar Summit: Scott Sharrard, Pt Debashish Bhattacharya & Cindy Cashdollar",
+    "date": "2027-04-18",
+    "time": "17:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798544569056-d44fbcce-d1a4-4be1-86ad-4e3505e763a7.jpg",
+    "price": "$35+",
+    "free": false,
+    "_manual": true
   }
 ]
