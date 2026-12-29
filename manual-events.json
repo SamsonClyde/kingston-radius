@@ -42708,5 +42708,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798545188403,
+    "title": "Back In Black (AC/DC Cover Band)",
+    "date": "2027-02-05",
+    "time": "20:00",
+    "venue": "The Silk Factory",
+    "venueUrl": "https://www.silkfcty.com/event-list",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/H5x6iXtWrSQHFo5q6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798545185903-bbe815-10b7894d8c8c4cf9aa5caf52a3f6b93f-mv2.avif",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
