@@ -42666,5 +42666,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798545024980,
+    "title": "Silk Brunch | Tony DePaolo",
+    "date": "2027-01-03",
+    "time": "11:00",
+    "venue": "The Silk Factory",
+    "venueUrl": "https://www.silkfcty.com/event-list",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/H5x6iXtWrSQHFo5q6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798545023885-bbe815-9c3237379354491789069315409750c9-mv2.avif",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
