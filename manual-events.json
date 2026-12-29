@@ -42638,5 +42638,19 @@
     "price": "$35+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798544766383,
+    "title": "NYE - DJ Jimmy Fingers",
+    "date": "2026-12-31",
+    "time": "18:00",
+    "venue": "The Parlour",
+    "venueUrl": "https://www.instagram.com/theparlouron1main/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/ZQZqCGA7gysXWpmi7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798544761524-screen-shot-2026-12-29-at-6-44-23-am.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
