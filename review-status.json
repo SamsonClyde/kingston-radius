@@ -2211,5 +2211,9 @@
   "Keegan Ales||2027-01-02||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798543229549
+  },
+  "Salt Box Bar||2026-12-31||9:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798543246544
   }
 }
