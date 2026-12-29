@@ -42610,5 +42610,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798544521595,
+    "title": "Indian Slide Guitar: Pandit Debashish Bhattacharya & Suryadipta Bhattacharya",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "venue": "The Local Saugerties",
+    "venueUrl": "https://www.thelocalsaugerties.com/calendar",
+    "location": "Saugerties, NY",
+    "mapsUrl": "https://maps.app.goo.gl/w8FxcfHYNpgkccUD9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798544514849-34fb983a-a814-4ea0-9f1c-473abaa8c710.png",
+    "price": "$35+",
+    "free": false,
+    "_manual": true
   }
 ]
