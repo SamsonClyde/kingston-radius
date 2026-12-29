@@ -42546,5 +42546,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798543000735,
+    "title": "Still Wind Band",
+    "date": "2027-01-22",
+    "time": "20:00",
+    "venue": "Keegan Ales",
+    "venueUrl": "https://www.keeganales.com/events/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=20+Saint+James+Street+Kingston+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798542998316-screenshot-562.png",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
