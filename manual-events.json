@@ -42680,5 +42680,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798545078373,
+    "title": "Shut Up And Dance: Line Dance Night",
+    "date": "2027-01-16",
+    "time": "19:00",
+    "venue": "The Silk Factory",
+    "venueUrl": "https://www.silkfcty.com/event-list",
+    "location": "Newburgh, NY",
+    "mapsUrl": "https://maps.app.goo.gl/H5x6iXtWrSQHFo5q6",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798545076443-1796158930shut-up-and-dance-january-16-1x1-1.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
