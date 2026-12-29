@@ -42596,5 +42596,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798544040854,
+    "title": "Elvis Birthday Bash with Johnny Rabb & the Tichy Boys",
+    "date": "2027-01-09",
+    "time": "19:30",
+    "venue": "The Hangar",
+    "venueUrl": "https://www.thehangaronthehudson.com/",
+    "location": "Troy, NY",
+    "mapsUrl": "https://maps.app.goo.gl/agP4ptppoZV8vK1h9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798544038568-elvis-pres.webp",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
