@@ -2216,5 +2216,9 @@
   "The Local Saugerties||2027-02-04||19:00": {
     "status": "rejected",
     "hiddenAt": 1798544409135
+  },
+  "Keegan Ales||2027-01-05||6:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798630998002
   }
 }
