@@ -2279,5 +2279,10 @@
     "status": "rejected",
     "hiddenAt": 1798631670265
   },
-  "Unicorn Bar||2027-01-16||21:00": "approved"
+  "Unicorn Bar||2027-01-16||21:00": "approved",
+  "Unicorn Bar||2027-01-23||5:30 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798631739142
+  },
+  "Unicorn Bar||2027-01-23||17:30": "approved"
 }
