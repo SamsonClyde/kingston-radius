@@ -2220,5 +2220,9 @@
   "Keegan Ales||2027-01-05||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1798630998002
+  },
+  "The Grand||2026-12-30||": {
+    "status": "rejected",
+    "hiddenAt": 1798631184756
   }
 }
