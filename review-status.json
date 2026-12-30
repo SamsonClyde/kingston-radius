@@ -2040,14 +2040,6 @@
     "status": "rejected",
     "hiddenAt": 1797766089448
   },
-  "MASS MoCA||2026-12-29||11:00 AM": {
-    "status": "rejected",
-    "hiddenAt": 1797938041930
-  },
-  "MASS MoCA||2026-12-29||1:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797938047426
-  },
   "MASS MoCA||2026-12-30||11:00 AM": {
     "status": "rejected",
     "hiddenAt": 1797938049818
@@ -2126,10 +2118,6 @@
   "Towne Crier Café||2027-02-06||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797938404778
-  },
-  "Keegan Ales||2026-12-29||6:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1798025092370
   },
   "Tubby's||2027-01-06||5:00 pm": {
     "status": "rejected",
