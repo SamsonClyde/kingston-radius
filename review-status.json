@@ -2228,5 +2228,9 @@
   "The Grand||2026-12-31||": {
     "status": "rejected",
     "hiddenAt": 1798631189115
+  },
+  "The Grand||2027-01-01||": {
+    "status": "rejected",
+    "hiddenAt": 1798631252458
   }
 }
