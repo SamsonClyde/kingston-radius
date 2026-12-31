@@ -2260,5 +2260,10 @@
   "Towne Crier Café||2027-01-07||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1798717159180
-  }
+  },
+  "Tubby's||2027-01-27||7:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798717258889
+  },
+  "Tubby's||2027-01-27||20:00": "approved"
 }
