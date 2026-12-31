@@ -1436,10 +1436,6 @@
     "hiddenAt": 1795606922700
   },
   "Tempo Arts||2027-01-01||15:00": "approved",
-  "The Falcon||2026-12-30||See website": {
-    "status": "rejected",
-    "hiddenAt": 1795607017316
-  },
   "The Falcon||2026-12-30||19:30": "approved",
   "The Grand||2026-11-25||5:00 PM": {
     "status": "rejected",
@@ -1495,10 +1491,6 @@
     "hiddenAt": 1795607488898
   },
   "Tubby's||2026-12-29||19:00": "approved",
-  "Tubby's||2026-12-30||4:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795607917229
-  },
   "Tubby's||2026-12-30||16:00": "approved",
   "Tubby's||2027-01-07||7:00 pm": {
     "status": "rejected",
@@ -1834,10 +1826,6 @@
     "status": "rejected",
     "hiddenAt": 1797420009631
   },
-  "Unicorn Bar||2026-12-30||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797420017382
-  },
   "Unicorn Bar||2027-01-09||4:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797420021662
@@ -2040,14 +2028,6 @@
     "status": "rejected",
     "hiddenAt": 1797766089448
   },
-  "MASS MoCA||2026-12-30||11:00 AM": {
-    "status": "rejected",
-    "hiddenAt": 1797938049818
-  },
-  "MASS MoCA||2026-12-30||1:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797938053074
-  },
   "MASS MoCA||2026-12-31||11:00 AM": {
     "status": "rejected",
     "hiddenAt": 1797938058584
@@ -2168,10 +2148,6 @@
     "status": "rejected",
     "hiddenAt": 1798459388926
   },
-  "Unicorn Bar||2026-12-30||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1798459404150
-  },
   "Unicorn Bar||2027-01-02||5:30 pm": {
     "status": "rejected",
     "hiddenAt": 1798459409236
@@ -2208,10 +2184,6 @@
   "Keegan Ales||2027-01-05||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1798630998002
-  },
-  "The Grand||2026-12-30||": {
-    "status": "rejected",
-    "hiddenAt": 1798631184756
   },
   "The Grand||2026-12-31||": {
     "status": "rejected",
