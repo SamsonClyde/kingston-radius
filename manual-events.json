@@ -42864,5 +42864,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798717721238,
+    "title": "Oneness-World Band",
+    "date": "2027-04-02",
+    "time": "20:00",
+    "venue": "Towne Crier Café",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798717720474-oneness-world-april-2027-web.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
