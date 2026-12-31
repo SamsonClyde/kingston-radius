@@ -42808,5 +42808,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798717013334,
+    "title": "NYE - DJ Eddie Parker",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "venue": "The Cornell",
+    "venueUrl": "https://www.instagram.com/cornellkingstonny/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/htTusoTeRvmPD7aa7",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798717011572-unnamed-6.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
