@@ -2252,5 +2252,9 @@
   "Keegan Ales||2027-01-01||3:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798717144015
+  },
+  "Tompkins Corners Cultural Center||2027-06-29||6:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798717156119
   }
 }
