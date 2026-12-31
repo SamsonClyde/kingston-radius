@@ -2248,5 +2248,9 @@
   "Unicorn Bar||2027-02-04||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798631742580
+  },
+  "Keegan Ales||2027-01-01||3:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798717144015
   }
 }
