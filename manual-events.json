@@ -42766,5 +42766,19 @@
     "price": "$55+",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798679689451,
+    "title": "NYE - DJ Cranked Jukebox",
+    "date": "2026-12-31",
+    "time": "22:00",
+    "venue": "Snapper McGee's",
+    "venueUrl": "https://www.instagram.com/snappermagees/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.app.goo.gl/cjXnAPfsLHZ7XD8c9",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798679689296-unnamed-13.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
