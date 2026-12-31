@@ -2265,5 +2265,9 @@
     "status": "rejected",
     "hiddenAt": 1798717258889
   },
-  "Tubby's||2027-01-27||20:00": "approved"
+  "Tubby's||2027-01-27||20:00": "approved",
+  "Unicorn Bar||2027-01-14||6:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798717288693
+  }
 }
