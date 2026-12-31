@@ -42836,5 +42836,19 @@
     "price": "$30",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798717532733,
+    "title": "Chris O'Leary Band",
+    "date": "2027-01-30",
+    "time": "20:00",
+    "venue": "Towne Crier Café",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798717527901-chris-o-leary-comp-web.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
