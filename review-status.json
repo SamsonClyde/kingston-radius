@@ -2269,5 +2269,9 @@
   "Unicorn Bar||2027-01-14||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798717288693
+  },
+  "WildHeart Center||2027-01-03||4:00 pm": {
+    "status": "rejected",
+    "hiddenAt": 1798717833375
   }
 }
