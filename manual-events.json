@@ -42990,5 +42990,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798718195927,
+    "title": "Sunday Brunch with Jim Pospisil – Salon Stage",
+    "date": "2027-01-17",
+    "time": "11:30",
+    "venue": "Towne Crier Café",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798718191461-jim-pospisil-2025-crop-web.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
