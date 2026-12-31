@@ -42751,5 +42751,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798679051471,
+    "title": "Paper Dolls: Silver Lining NYE Nightclub Party",
+    "date": "2026-12-31",
+    "time": "22:00",
+    "venue": "Assembly Kingston",
+    "venueUrl": "https://www.assemblykingston.com/",
+    "location": "Kingston, NY",
+    "mapsUrl": "https://maps.google.com/?q=236+Wall+Street+Kingston+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798679050804-8c9c06e3-2ea8-4493-99a4-cc41105f8163.jpg",
+    "price": "$55+",
+    "free": false,
+    "_manual": true
   }
 ]
