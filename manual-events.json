@@ -43004,5 +43004,19 @@
     "price": "See website",
     "free": false,
     "_manual": true
+  },
+  {
+    "id": 1798718236645,
+    "title": "The Downside Up – Salon Stage",
+    "date": "2027-01-22",
+    "time": "18:30",
+    "venue": "Towne Crier Café",
+    "venueUrl": "https://townecrier.com/",
+    "location": "Beacon, NY",
+    "mapsUrl": "https://maps.google.com/?q=379+Main+St+Beacon+NY",
+    "posterUrl": "https://raw.githubusercontent.com/SamsonClyde/kingston-radius/data/posters/1798718235855-downside-up-collage-web.jpg",
+    "price": "See website",
+    "free": false,
+    "_manual": true
   }
 ]
