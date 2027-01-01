@@ -965,10 +965,6 @@
   },
   "Unicorn Bar||2026-10-29||19:30": "approved",
   "Unicorn Bar||2026-11-14||16:00": "approved",
-  "Unicorn Bar||2026-12-20||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1792149516649
-  },
   "Keegan Ales||2026-10-30||20:00": "approved",
   "Tompkins Corners Cultural Center||2027-04-18||7:30 pm": {
     "status": "rejected",
@@ -1360,10 +1356,6 @@
     "status": "rejected",
     "hiddenAt": 1795001847844
   },
-  "Bard College Conservatory||2026-12-11||11:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1795087666998
-  },
   "NoFun||2026-11-20||19:00": "approved",
   "Tompkins Corners Cultural Center||2027-05-18||7:00 pm": {
     "status": "rejected",
@@ -1372,10 +1364,6 @@
   "Assembly Kingston||2026-12-31||10:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795605176399
-  },
-  "Bard College Conservatory||2026-12-16||9:00 am": {
-    "status": "rejected",
-    "hiddenAt": 1795605183068
   },
   "Bardavon||2026-12-05||15:00": "approved",
   "Bardavon||2027-02-13||7:30 PM": {
@@ -1423,14 +1411,6 @@
   },
   "Tempo Arts||2026-11-28||23:00": "approved",
   "Tempo Arts||2026-12-08||20:00": "approved",
-  "Tempo Arts||2026-12-11||7:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795606821025
-  },
-  "Tempo Arts||2026-12-17||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795606833355
-  },
   "Tempo Arts||2027-01-01||3:00 PM": {
     "status": "rejected",
     "hiddenAt": 1795606922700
@@ -1576,10 +1556,6 @@
     "hiddenAt": 1795989567395
   },
   "Towne Crier Café||2027-01-15||20:00": "approved",
-  "Tubby's||2026-12-18||3:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795989711165
-  },
   "Tubby's||2026-12-18||15:00": "approved",
   "Tubby's||2027-02-10||7:00 pm": {
     "status": "rejected",
