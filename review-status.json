@@ -733,10 +733,6 @@
     "hiddenAt": 1790204011020
   },
   "Lydia's Cafe||2026-12-12||19:00": "approved",
-  "Lydia's Cafe||2026-12-31||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1790245696535
-  },
   "Tempo Arts||2027-09-30||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1790245753510
@@ -980,17 +976,9 @@
     "hiddenAt": 1792666966894
   },
   "Tubby's||2026-11-25||16:00": "approved",
-  "Tubby's||2026-12-31||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1792667352163
-  },
   "Tubby's||2026-12-31||19:00": "approved",
   "The Lace Mill||2026-10-26||19:00": "approved",
   "Keegan Ales||2026-11-07||20:00": "approved",
-  "Love, Velma||2026-12-31||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1793010754171
-  },
   "Love, Velma||2026-12-31||20:00": "approved",
   "The Half Moon||2026-11-14||20:00": "approved",
   "Basilica Hudson||2026-11-13||See website": {
@@ -1164,10 +1152,6 @@
   "Tempo Arts||2026-11-14||7:30 pm": {
     "status": "rejected",
     "hiddenAt": 1794310331124
-  },
-  "The Falcon||2026-12-31||See website": {
-    "status": "rejected",
-    "hiddenAt": 1794310344318
   },
   "The Grand||2026-11-11||": {
     "status": "rejected",
@@ -1352,18 +1336,10 @@
     "status": "rejected",
     "hiddenAt": 1795001830860
   },
-  "Towne Crier Café||2026-12-31||9:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795001847844
-  },
   "NoFun||2026-11-20||19:00": "approved",
   "Tompkins Corners Cultural Center||2027-05-18||7:00 pm": {
     "status": "rejected",
     "hiddenAt": 1795087885916
-  },
-  "Assembly Kingston||2026-12-31||10:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795605176399
   },
   "Bardavon||2026-12-05||15:00": "approved",
   "Bardavon||2027-02-13||7:30 PM": {
@@ -1535,10 +1511,6 @@
     "status": "rejected",
     "hiddenAt": 1795608525638
   },
-  "Unicorn Bar||2026-12-31||8:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1795608535603
-  },
   "Stissing Center||2026-11-29||": {
     "status": "rejected",
     "hiddenAt": 1795989416090
@@ -1564,10 +1536,6 @@
   "Tubby's||2027-02-10||20:00": "approved",
   "Unicorn Bar||2026-12-12||21:00": "approved",
   "Unicorn Bar||2026-12-18||18:30": "approved",
-  "Glen Falls House||2026-12-31||": {
-    "status": "rejected",
-    "hiddenAt": 1796123648485
-  },
   "Keegan Ales||2026-12-17||18:00": "approved",
   "Keegan Ales||2026-12-18||20:00": "approved",
   "The Local Saugerties||2026-12-20||19:30": "approved",
@@ -1933,10 +1901,6 @@
     "status": "rejected",
     "hiddenAt": 1797593753489
   },
-  "Towne Crier Café||2026-12-31||7:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1797593780002
-  },
   "Unicorn Bar||2026-12-23||6:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797593784095
@@ -2003,14 +1967,6 @@
   "Unicorn Bar||2027-01-02||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1797766089448
-  },
-  "MASS MoCA||2026-12-31||11:00 AM": {
-    "status": "rejected",
-    "hiddenAt": 1797938058584
-  },
-  "MASS MoCA||2026-12-31||1:00 PM": {
-    "status": "rejected",
-    "hiddenAt": 1797938063001
   },
   "MASS MoCA||2027-01-01||11:00 AM": {
     "status": "rejected",
@@ -2128,14 +2084,6 @@
     "status": "rejected",
     "hiddenAt": 1798459409236
   },
-  "Keegan Ales||2026-12-31||6:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1798543213154
-  },
-  "Keegan Ales||2026-12-31||10:30 pm": {
-    "status": "rejected",
-    "hiddenAt": 1798543221398
-  },
   "Keegan Ales||2027-01-01||2:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798543225616
@@ -2143,10 +2091,6 @@
   "Keegan Ales||2027-01-02||8:00 pm": {
     "status": "rejected",
     "hiddenAt": 1798543229549
-  },
-  "Salt Box Bar||2026-12-31||9:00 pm": {
-    "status": "rejected",
-    "hiddenAt": 1798543246544
   },
   "Stissing Center||2027-01-30||": {
     "status": "rejected",
@@ -2160,10 +2104,6 @@
   "Keegan Ales||2027-01-05||6:30 pm": {
     "status": "rejected",
     "hiddenAt": 1798630998002
-  },
-  "The Grand||2026-12-31||": {
-    "status": "rejected",
-    "hiddenAt": 1798631189115
   },
   "The Grand||2027-01-01||": {
     "status": "rejected",
